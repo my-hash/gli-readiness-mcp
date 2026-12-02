@@ -122,6 +122,13 @@ def require_valid(lib, findings, scope, third_party_documents) -> dict:
 
 
 # ----------------------------------------------------------------- package
+def _clip(text: str, n: int) -> str:
+    """Shorten text to about n characters at a word boundary, marking the cut."""
+    if len(text) <= n:
+        return text
+    return text[:n].rsplit(" ", 1)[0].rstrip(" ,;:") + " …"
+
+
 def _cell(s) -> str:
     return re.sub(r"\s+", " ", str(s or "")).replace("|", "/").strip()
 
@@ -318,6 +325,10 @@ def build_pdf(lib, sc, lines, by_id, docs, outstanding, product, rep, change, co
     para(f"The documents below have {len(lines)} clauses: {req} need a response and {len(lines) - req} are "
          "informative (quoted, with no response needed). Every clause is listed in the line-by-line response with "
          "the regulator's text word for word and where it is met.")
+    if product.get("description"):
+        para(f"What was reviewed: {product['description']}")
+    if product.get("scope_note"):
+        para(f"Scope of this response: {product['scope_note']}")
     rows = [[_p(h, S.cellb) for h in ("Document", "Version", "Source SHA-256", "Records SHA-256")]]
     for s in stds:
         rows.append([_p(f"{s.jurisdiction}: {s.title}", S.cell), _p(s.version, S.cell),
@@ -460,7 +471,7 @@ def build_pdf(lib, sc, lines, by_id, docs, outstanding, product, rep, change, co
             rows = [[_p(h, S.cellb) for h in ("Requirement", "Result", "Note")]]
             sts = []
             for o in gli["open_items"]:
-                rows.append([_p(o["requirement_id"], S.cell), _badge(o["status"], S), _p((o.get("note") or "")[:300], S.cell)])
+                rows.append([_p(o["requirement_id"], S.cell), _badge(o["status"], S), _p(_clip(o.get("note") or "", 300), S.cell)])
                 sts.append(o["status"])
             story.append(_table(rows, [40 * mm, 32 * mm, 106 * mm], status_col=1, statuses=sts))
         para("The full GLI package, with the GLI text for each item, is a separate set of files.", S.small)

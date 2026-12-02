@@ -10,15 +10,16 @@ import shutil
 from pathlib import Path
 
 import pytest
+from mcp import Client
+from reportlab.lib.pagesizes import A4
+from reportlab.pdfgen import canvas
+
 from gli_mcp import assessment as A
 from gli_mcp import mics_reports as MR
 from gli_mcp.catalogue import Catalogue
 from gli_mcp.mics import load_mics
 from gli_mcp.mics_import import import_mics
 from gli_mcp.server import build_server
-from mcp import Client
-from reportlab.lib.pagesizes import A4
-from reportlab.pdfgen import canvas
 
 CAT = Catalogue()
 SIGNER = A.Signer("t:secret")
@@ -133,7 +134,8 @@ def test_third_party_requests_and_regulator_package(library):
     bad = MR.validate(lib, findings, scope, [{"name": "x", "covers": ["MICS-EXAMPLELAND-SYS:9.9"]}])
     assert not bad["ok"]
 
-    pkg = MR.build_package(lib, SIGNER, v, scope, {"name": "Demo", "version": "1"}, None)
+    pkg = MR.build_package(lib, SIGNER, v, scope, {"name": "Demo", "version": "1", "description": "A demo system",
+                                                     "scope_note": "Only the host side"}, None)
     names = [f["path"].split("/")[-1] for f in pkg["files"]]
     assert names == [MR.PDF_NAME, "01-response-matrix.csv", "01-response-matrix.md", "02-third-party-documents.md",
                      "03-open-items-and-remediation.md", MR.REPORT_NAME]
@@ -160,9 +162,12 @@ def test_pdf_template_wording(library):
                            "note": "n"}], scope, [])
     sc = A.normalise_scope(lib, scope)
     by_id = {f["requirement_id"]: f for f in v["clean_findings"]}
-    _, text = MR.build_pdf(lib, sc, list(lib.records), by_id, [], [], {"name": "Demo"}, {"report_id": "x"}, None,
-                           A.counts(v["clean_findings"]), ["a"])
+    _, text = MR.build_pdf(lib, sc, list(lib.records), by_id, [], [],
+                           {"name": "Demo", "description": "A demo system", "scope_note": "Only the host side"},
+                           {"report_id": "x"}, None, A.counts(v["clean_findings"]), ["a"])
     assert MR.MICS_DISCLAIMER in text
+    assert "What was reviewed: A demo system" in text and "Scope of this response: Only the host side" in text
+    assert MR._clip("one two three", 7) == "one …" and MR._clip("short", 10) == "short"
     assert not BANNED.search(text.replace(MR.MICS_DISCLAIMER, ""))
 
 
