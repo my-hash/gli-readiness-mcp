@@ -45,6 +45,11 @@ claude mcp add gli-readiness \
   -- python3 -m gli_mcp.server
 ```
 
+`build_submission_package` writes `00-readiness-report.pdf` (the presentation-ready report) with the other files,
+and returns `folder` and `key_files` (the PDF, `report.json`, and what a re-check needs) as full paths so the
+client can tell the user exactly where everything is. In hosted mode the PDF comes back base64-encoded
+(`"encoding": "base64"`) for the client to decode and save.
+
 Size check: a full online-casino scope (GLI-19, GLI-16, GSF-1 to GIG3, GSF-2, GSF-5; 818
 requirements) writes a 2.1 MB package locally, and the tool response is about 1 KB. Re-checks are paged
 (40 items per call by default).

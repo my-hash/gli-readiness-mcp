@@ -104,6 +104,7 @@ re-checking only open items misses regressions. Mode `open_only` is available fo
 
 | File | Contents |
 | --- | --- |
+| `00-readiness-report.pdf` | Presentation-ready report (`pdf_report.py`, ReportLab): results at a glance, by standard, open items in detail with the GLI text quoted, remediation plan, appears-to-meet and evidence-needed tables, files and re-check steps. Sent base64-encoded (`"encoding": "base64"`) in hosted mode |
 | `01-cover-summary.md` | Product, scope and basis clauses, counts by status, disclaimer |
 | `02-traceability-matrix.csv` / `.md` | One row per requirement: clause, status, evidence, note |
 | `03-gap-report-and-remediation.md` | Open items, with GLI's text quoted and suggested fixes |
@@ -111,6 +112,14 @@ re-checking only open items misses regressions. Mode `open_only` is available fo
 | `05-recheck-history.md` | Change labels against the earlier report, and the report chain |
 | `06-outside-this-review.md` | MICS, referenced external standards, and anything not reviewed |
 | `report.json` | Signed, machine-readable record of the whole review; the input to the next re-check |
+
+The PDF uses readiness wording mapped from the statuses: appears_addressed is "Appears to meet", partial is
+"Partly meets", gap is "Does not meet yet", needs_evidence is "Evidence needed". It never says pass, fail,
+compliant or certified. A test checks the template's own text for those words.
+
+Every build tool tells the client to give the user the full path of the folder, the PDF and `report.json`. In
+local mode the response carries them (`folder`, `key_files.presentation_pdf`, `key_files.recheck_report_json`,
+`key_files.recheck_how`).
 
 GLI text is quoted in the Markdown files for open items only, and left out of the CSVs by default, to keep the
 package a manageable size.

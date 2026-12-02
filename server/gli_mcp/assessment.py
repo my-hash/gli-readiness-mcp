@@ -180,7 +180,9 @@ CLIENT_INSTRUCTIONS = (
     "note (what you found, in plain words), and suggested_fix where there is a gap. Rules: never call anything "
     "compliant, passed or certified; do not mark hardware or process requirements appears_addressed from code alone; "
     "use needs_evidence when it cannot be judged from what you can see; give a reason for not_applicable. "
-    "When done, call validate_findings, fix anything rejected, then build_gap_report or build_submission_package."
+    "When done, call validate_findings, fix anything rejected, then build_submission_package (it includes the "
+    "presentation PDF and the signed report.json) or build_gap_report. After saving, always tell the user the full "
+    "path of the folder and of the PDF and report.json, so they don't have to look for them."
 )
 
 

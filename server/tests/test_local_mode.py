@@ -30,7 +30,12 @@ def test_local_mode_writes_package_and_rechecks_from_file(tmp_path):
                                                       "product": {"name": "T"}, "output_dir": "pkg"})
     assert not err, out
     res = json.loads(out)
-    assert len(res["written"]) == 9 and "content" not in out
+    assert len(res["written"]) == 10 and "content" not in out
+    import os
+    pdf = res["key_files"]["presentation_pdf"]
+    assert os.path.isabs(pdf) and pdf in res["written"] and open(pdf, "rb").read(5) == b"%PDF-"
+    assert os.path.isabs(res["folder"]) and res["key_files"]["recheck_report_json"] in res["written"]
+    assert "full path" in res["tell_user"]
     report = [p for p in res["written"] if p.endswith("report.json")][0]
     rel = str(__import__("pathlib").Path(report).relative_to(tmp_path))
     err, out = call(srv, "start_recheck", {"previous_report_path": rel})

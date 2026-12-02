@@ -5,7 +5,8 @@ gaming operators get ready for a GLI audit. Your AI assistant (for example Claud
 
 1. **Look up GLI requirements**, quoted word for word with clause number, page and version.
 2. **Review your code and documents** against them and record gaps, with suggested fixes.
-3. **Build a submission package** of evidence and documentation to hand to GLI.
+3. **Build a submission package** of evidence and documentation to hand to GLI, led by a presentation-ready PDF
+   report of what appears to meet the GLI text and what does not meet it yet.
 4. **Re-check** a later version of your code against an earlier report and show what was resolved, what is still
    open and what regressed.
 

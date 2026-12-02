@@ -6,6 +6,7 @@ as a signed report.json.
 """
 from __future__ import annotations
 
+import base64
 import functools
 import hmac
 import json
@@ -217,7 +218,10 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
         for f in files:
             target = _local_path(str(out / Path(f["path"]).name), must_exist=False)
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(f["content"], encoding="utf-8")
+            if f.get("encoding") == "base64":
+                target.write_bytes(base64.b64decode(f["content"]))
+            else:
+                target.write_text(f["content"], encoding="utf-8")
             written.append(str(target))
         return written
 
@@ -264,9 +268,15 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
         rj = json.dumps(report, indent=1, ensure_ascii=False)
         if output_dir:
             paths = _write([{"path": "gap-report.md", "content": md}, {"path": "report.json", "content": rj}], output_dir)
-            return {"written": paths, "counts": b.counts, "report_id": report["report_id"]}
+            return {"written": paths, "folder": str(_local_path(output_dir, must_exist=False)),
+                    "counts": b.counts, "report_id": report["report_id"],
+                    "recheck_report_json": paths[1], "recheck_how": R.RECHECK_HOW,
+                    "tell_user": "Tell the user the full path of every file in 'written'. For the presentation PDF, "
+                                 "use build_submission_package."}
         return {"markdown": md, "report_json": rj, "counts": b.counts,
-                "save_hint": "Save the markdown as gap-report.md and report_json as report.json, unchanged."}
+                "save_hint": "Save the markdown as gap-report.md and report_json as report.json, unchanged. "
+                             "Then tell the user the full path of both files; report.json is needed to re-check later. "
+                             "For the presentation PDF, use build_submission_package."}
 
     @tool(BUILD)
     def build_evidence_pack(scope: Scope, findings: Findings = None, product: Product = None,
@@ -280,7 +290,8 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
         if output_dir:
             paths = _write([{"path": "evidence-index.md", "content": ev["markdown"]},
                             {"path": "evidence-index.csv", "content": ev["csv"]}], output_dir)
-            return {"written": paths, "rows": ev["rows"]}
+            return {"written": paths, "rows": ev["rows"],
+                    "tell_user": "Tell the user the full path of every file in 'written'."}
         return ev
 
     @tool(BUILD)
@@ -292,8 +303,9 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
                                      "package small; the gap report always quotes the text of open items"))] = False,
                                  findings_path: FindingsPath = None, previous_report_path: PrevPath = None,
                                  output_dir: OutDir = None) -> dict:
-        """Build the full package to submit to GLI: cover summary, traceability matrix, gap report and remediation
-        plan, evidence index, re-check history, what is outside this review, and the signed report.json.
+        """Build the full package to submit to GLI: a presentation-ready PDF readiness report (00-readiness-report.pdf,
+        sent base64-encoded in hosted mode), cover summary, traceability matrix, gap report and remediation plan,
+        evidence index, re-check history, what is outside this review, and the signed report.json for re-checks.
         Returns files for the client to save into one folder, or (local mode, output_dir) writes them itself.
         For large reviews in hosted mode, build one package per standard."""
         clean = A.require_valid(cat, _findings(findings, findings_path))
@@ -302,10 +314,13 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
         b = R.Bundle(cat, clean, scope, product or {}, change)
         pkg = R.submission_package(b, sig, evidence, include_gli_text_in_csv)
         if output_dir:
-            folder = str(Path(output_dir) / pkg["folder"])
-            paths = _write(pkg["files"], folder)
-            return {"written": paths, "folder": folder, "report_id": pkg["report_id"], "counts": pkg["counts"],
-                    "signing": pkg["signing"]}
+            paths = _write(pkg["files"], str(Path(output_dir) / pkg["folder"]))
+            folder = str(Path(paths[0]).parent)
+            return {"written": paths, "folder": folder, "key_files": R.key_files(folder),
+                    "report_id": pkg["report_id"], "counts": pkg["counts"], "signing": pkg["signing"],
+                    "tell_user": ("Tell the user where the files are: the folder's full path, the presentation PDF "
+                                  f"({R.PDF_NAME}) and report.json (keep it unchanged to re-check later), each as a "
+                                  "full path.")}
         return pkg
 
     # --------------------------------------------------------- resources
@@ -333,14 +348,17 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
     def assess_codebase(product_description: str) -> str:
         """Walk through a GLI readiness review of the current codebase."""
         return (f"Run a GLI readiness review of this codebase. Product: {product_description}\n\n{INSTRUCTIONS}\n\n"
-                f"{A.CLIENT_INSTRUCTIONS}\nEnd with build_submission_package and save the files.")
+                f"{A.CLIENT_INSTRUCTIONS}\nEnd with build_submission_package and save the files. Then tell the user the "
+                "full path of the folder, the presentation PDF (00-readiness-report.pdf) and report.json, which they "
+                "need to re-check later.")
 
     @mcp.prompt()
     def recheck_previous_report() -> str:
         """Re-check an earlier report.json against the current code."""
         return ("Ask the user for the earlier report.json (or find it in the project). Call start_recheck with its full "
                 "contents, re-examine every returned item in the current code, record new findings, then call "
-                "build_submission_package with the new findings, the same scope and previous_report.")
+                "build_submission_package with the new findings, the same scope and previous_report. Tell the user the "
+                "full path of the new folder, its PDF and its report.json.")
 
     @mcp.prompt()
     def explain_requirement(requirement_id: str) -> str:

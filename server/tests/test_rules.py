@@ -143,7 +143,7 @@ def test_submission_package_files_and_signature():
     b = R.Bundle(CAT, fs, SCOPE, {"name": "Demo", "version": "1.0"}, None)
     pkg = R.submission_package(b, SIGNER, [])
     names = [p["path"].split("/")[-1] for p in pkg["files"]]
-    assert names == ["01-cover-summary.md", "02-traceability-matrix.csv", "02-traceability-matrix.md",
+    assert names == ["00-readiness-report.pdf", "01-cover-summary.md", "02-traceability-matrix.csv", "02-traceability-matrix.md",
                      "03-gap-report-and-remediation.md", "04-evidence-index.md", "04-evidence-index.csv",
                      "05-recheck-history.md", "06-outside-this-review.md", "report.json"]
     rep = json.loads(pkg["files"][-1]["content"])
@@ -151,6 +151,24 @@ def test_submission_package_files_and_signature():
     for p in pkg["files"]:
         if p["path"].endswith(".md"):
             assert not BANNED.search(strip_quoted(p["content"], fs)), p["path"]
+    pdf = pkg["files"][0]
+    assert pdf["encoding"] == "base64" and __import__("base64").b64decode(pdf["content"])[:5] == b"%PDF-"
+    assert pkg["key_files"]["presentation_pdf"].endswith("/00-readiness-report.pdf")
+    assert pkg["key_files"]["recheck_report_json"].endswith("/report.json")
+    assert "full path" in pkg["instructions"]
+
+
+def test_pdf_wording_disclaimer_and_open_items():
+    from gli_mcp.pdf_report import READINESS, build_pdf
+    fs = A.require_valid(CAT, sample_findings())
+    b = R.Bundle(CAT, fs, SCOPE, {"name": "Demo", "version": "1.0"}, None)
+    rep = A.build_report_json(CAT, SIGNER, b.findings, b.scope, b.product, None)
+    data, text = build_pdf(b, rep, ["00-readiness-report.pdf", "report.json"])
+    assert data[:5] == b"%PDF-" and len(data) > 2000
+    assert A.DISCLAIMER in text
+    assert "MICS" in text and "report.json" in text and "start_recheck" in text
+    assert not BANNED.search(strip_quoted(text, fs))
+    assert not BANNED.search(" ".join(READINESS.values()))
 
 
 # ------------------------------------------------------------------ re-check

@@ -1,5 +1,5 @@
 """End-to-end run over HTTP: v1 review -> package -> re-check of v2 -> package; compare with expected."""
-import asyncio, json, os, sys
+import asyncio, base64, json, os, sys
 from pathlib import Path
 from mcp import Client
 
@@ -19,7 +19,11 @@ def save(pkg, sub):
     for f in pkg["files"]:
         p = OUT / sub / Path(f["path"]).name
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(f["content"])
+        if f.get("encoding") == "base64":
+            p.write_bytes(base64.b64decode(f["content"]))
+        else:
+            p.write_text(f["content"])
+    print(f"saved {sub}:", OUT / sub, "| PDF:", OUT / sub / "00-readiness-report.pdf")
 
 
 async def main():

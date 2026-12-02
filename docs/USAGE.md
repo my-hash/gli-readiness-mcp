@@ -120,6 +120,7 @@ What happens:
 
 | File | Contents |
 | --- | --- |
+| `00-readiness-report.pdf` | **The presentation-ready report.** For each requirement in scope, whether it appears to meet the GLI text, partly meets it, does not meet it yet, or needs evidence. Every open item quotes the GLI text word for word, with the finding, the evidence looked at and a suggested fix. Also has results by standard, a remediation plan, what is outside the review, and how to re-check |
 | `01-cover-summary.md` | Product, version reviewed, standards and versions, confirmed scope, results at a glance |
 | `02-traceability-matrix.csv` / `.md` | Every in-scope requirement: status, evidence, notes |
 | `03-gap-report-and-remediation.md` | Open items with the GLI text quoted, the finding, the suggested fix, and a remediation plan with owner and date columns |
@@ -127,6 +128,15 @@ What happens:
 | `05-recheck-history.md` | Changes since earlier reports, when built from one |
 | `06-outside-this-review.md` | MICS, hardware inspection, lab testing, external standards named but not covered |
 | `report.json` | Signed, machine-readable record of every finding. Keep it unchanged: the next re-check uses it |
+
+When the package is written, the assistant tells you the full path of the folder, of the PDF and of
+`report.json`. In local mode the tool returns these paths itself (`folder` and `key_files`). In hosted mode the
+assistant saves the files and reports where it saved them. The PDF wording is "Appears to meet", "Partly meets",
+"Does not meet yet" and "Evidence needed". It never says pass, fail, compliant or certified, because only GLI or
+an independent test laboratory can certify.
+
+**Files you need to re-check later:** `report.json` from the package, unchanged; the same signing key
+(`GLI_MCP_SIGNING_KEYS`) on the server that runs the re-check; and the same scope. Keep the whole folder anyway.
 
 Useful narrower requests:
 

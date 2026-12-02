@@ -5,14 +5,24 @@ and interpretation is always labelled as interpretation.
 """
 from __future__ import annotations
 
+import base64
 import csv
 import io
 import json
 import re
 
-from .assessment import (CHANGES, DISCLAIMER, OPEN_STATUSES, STATUSES, build_report_json, counts,
-                         expand_scope, normalise_scope)
+from .assessment import (
+    CHANGES,
+    DISCLAIMER,
+    OPEN_STATUSES,
+    STATUSES,
+    build_report_json,
+    counts,
+    expand_scope,
+    normalise_scope,
+)
 from .catalogue import Catalogue
+from .pdf_report import build_pdf
 
 ORDER = ["gap", "partial", "needs_evidence", "appears_addressed", "not_applicable", "not_reviewed"]
 
@@ -258,6 +268,27 @@ MATRIX_FIELDS = ["requirement_id", "standard", "version", "clause", "title", "pa
                  "evidence_supplied", "note", "suggested_fix", "carried_over", "gli_text"]
 
 
+PDF_NAME = "00-readiness-report.pdf"
+TELL_USER = ("Then tell the user the full path of the folder and of every file you saved, naming the presentation "
+             f"PDF ({PDF_NAME}) and report.json (needed to re-check later), so they don't have to look for them.")
+RECHECK_HOW = ("To re-check after changes: call start_recheck with previous_report_path set to this package's "
+               "report.json (or pass the file as previous_report), on a server with the same "
+               "GLI_MCP_SIGNING_KEYS, then build a new package with the new findings, the same scope and that "
+               "report.json as previous_report.")
+
+
+def key_files(folder: str) -> dict:
+    """The files a reader needs first: the presentation PDF, and what a re-check needs."""
+    return {
+        "presentation_pdf": f"{folder}/{PDF_NAME}",
+        "recheck_report_json": f"{folder}/report.json",
+        "recheck_needs": ["report.json from this package, unchanged",
+                          "the same signing key (GLI_MCP_SIGNING_KEYS) on the server that runs the re-check",
+                          "the same scope"],
+        "recheck_how": RECHECK_HOW,
+    }
+
+
 def submission_package(b: Bundle, signer, evidence: list[dict] | None, include_gli_text_in_csv: bool = False) -> dict:
     cat = b.cat
     report = build_report_json(cat, signer, b.findings, b.scope, b.product, b.change)
@@ -282,6 +313,8 @@ def submission_package(b: Bundle, signer, evidence: list[dict] | None, include_g
               f"{c['not_reviewed']} not reviewed, and {c['no_finding_recorded']} in scope with no finding.\n",
               "## What is in this package\n",
               "| File | Contents |\n| --- | --- |",
+              f"| {PDF_NAME} | Presentation-ready readiness report (PDF): what appears to meet, what partly meets, "
+              "what does not meet yet and what needs evidence, with the GLI text for every open item |",
               "| 01-cover-summary.md | This page |",
               "| 02-traceability-matrix.csv / .md | Every in-scope requirement with status, evidence and notes |",
               "| 03-gap-report-and-remediation.md | Open items with the GLI text, findings and suggested fixes; remediation plan |",
@@ -351,11 +384,17 @@ def submission_package(b: Bundle, signer, evidence: list[dict] | None, include_g
         ("06-outside-this-review.md", b.header("Outside this review") + "\n" + outside_review(b, 2, heading=False)),
         ("report.json", json.dumps(report, indent=1, ensure_ascii=False)),
     ]
+    names = [PDF_NAME] + [n for n, _ in files]
+    pdf_bytes, _ = build_pdf(b, report, names)
+    out = [{"path": f"{folder}/{PDF_NAME}", "encoding": "base64", "content": base64.b64encode(pdf_bytes).decode()}]
+    out += [{"path": f"{folder}/{n}", "content": t} for n, t in files]
     return {
         "folder": folder, "report_id": rid_, "created_at": created,
-        "files": [{"path": f"{folder}/{n}", "content": t} for n, t in files],
-        "instructions": (f"Save every file into the folder '{folder}' in the user's project, exactly as given. "
-                         "Keep report.json unchanged: it is signed, and the next review uploads it to re-check."),
+        "files": out,
+        "key_files": key_files(folder),
+        "instructions": (f"Save every file into the folder '{folder}' in the user's project, exactly as given "
+                         f"(decode {PDF_NAME} from base64 and write it as binary). Keep report.json unchanged: it is "
+                         "signed, and the next review uploads it to re-check. " + TELL_USER),
         "signing": "ephemeral development key (signatures won't verify after a restart)" if signer.ephemeral else "server key",
         "counts": c,
     }
