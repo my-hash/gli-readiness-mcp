@@ -13,6 +13,12 @@ gaming operators get ready for a GLI audit. Your AI assistant (for example Claud
    regulator's PDF under a jurisdiction name, then build a line-by-line response to every clause for the regulator,
    with the third-party documents it relies on, combined with the GLI review into one report.
 
+> **You supply the standards.** This repository contains no MICS, GLI, CIS or ISO document text, because those
+> documents are copyrighted. It is the operator's responsibility to obtain the **latest** versions of the
+> jurisdiction's MICS or technical standards, the GLI standards, the CIS Controls and any ISO/IEC or other standards
+> they reference, and to make them available to the tool (see [NOTICE.md](NOTICE.md)). The tool reviews only against
+> the versions you load and cannot tell whether a newer one has been issued.
+
 > **This is not GLI certification.** The tool never says pass, fail or compliant. It prepares a readiness review
 > and evidence; only GLI or an independent test laboratory can test and certify. The same applies to a MICS response: only the
 > regulator decides whether its standard is met.
@@ -61,13 +67,32 @@ Then ask Claude, in your project:
 
 Full instructions, including Claude Desktop setup and every tool: **[docs/USAGE.md](docs/USAGE.md)**.
 
+### Add a jurisdiction's MICS
+
+```bash
+# 1. Import the regulator's PDF (your own copy) under a jurisdiction name: processed, hashed, written to the library
+python3 tools/import_mics.py --pdf ~/Downloads/regulator-standard.pdf --jurisdiction Macau --doc CMS \
+    --title "Casino Management System Technical Standards" --version 1.0 --issuer DICJ
+# 2. Check the records against the PDF using the .review.md file it writes, fix with --corrections, import again
+# 3. Make sure the server sees the same library folder: add -e GLI_MICS_DIR=/abs/path/mics to `claude mcp add`
+```
+
+The server loads and re-verifies the library on every call, so no restart or rebuild is needed. Then ask:
+
+> Prepare a response to the Macau CMS technical standard for this system, using the gli-readiness MICS tools,
+> and write the package to `./regulator-response`.
+
+The assistant asks for any third-party documents the response relies on, and gives you the full paths of the
+regulator PDF (`00-regulator-report.pdf`) and `mics-report.json` (keep it for re-checks). Step-by-step guide:
+**[docs/MICS.md](docs/MICS.md)**.
+
 ## Documentation
 
 | Document | What it covers |
 | --- | --- |
 | [docs/USAGE.md](docs/USAGE.md) | Install, connect to Claude Code or Claude Desktop, run a review, re-check, every tool with examples |
 | [docs/BUILDING_THE_CATALOGUE.md](docs/BUILDING_THE_CATALOGUE.md) | Which PDFs to download, building and verifying the catalogue, importing a new GLI revision |
-| [docs/MICS.md](docs/MICS.md) | Importing a jurisdiction's MICS, the line-by-line regulator report, third-party documents |
+| [docs/MICS.md](docs/MICS.md) | Loading a jurisdiction's MICS step by step, running a MICS review, third-party documents, outputs and re-checks |
 | [docs/DESIGN.md](docs/DESIGN.md) | How it works, the ground rules, finding statuses, the report and `report.json` formats |
 | [server/README.md](server/README.md) | Server configuration and deployment (Docker) |
 | [examples/sample-casino](examples/sample-casino) | A small test codebase with planted gaps, and an end-to-end test script |
@@ -88,4 +113,4 @@ docs/          documentation
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Fork it and use it as you like. The licence covers this repository's code and notes,
-not the GLI or CIS documents.
+not the MICS, GLI, CIS or ISO documents.

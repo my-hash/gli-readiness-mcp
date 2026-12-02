@@ -14,6 +14,23 @@ This repository does **not** contain the text of any GLI standard or of the CIS 
 The built catalogue (`catalogue/index.json`, `catalogue/GLI-*/`, `catalogue/CIS-Controls/`) is excluded by
 `.gitignore`. Do not commit it to a public fork.
 
+## Regulators' MICS and ISO standards are not included either
+
+- **Jurisdictional MICS and technical standards** are usually copyright the regulator that issues them. The
+  repository ships only the import tool (`tools/import_mics.py`). Your MICS library (`mics/`, or the folder in
+  `GLI_MICS_DIR`) holds the regulator's text and is excluded by `.gitignore`. Do not commit it to a public fork
+  unless the regulator's terms allow it.
+- **ISO/IEC and other external standards** named by GLI clauses (for example ISO/IEC 27001) are sold by their
+  publishers. The tool names them where a GLI clause cites them, but holds none of their text.
+
+## The operator's responsibility
+
+It is the operator's responsibility to obtain the **latest** versions of the MICS or technical standards for each
+jurisdiction, the GLI standards, the CIS Controls and any ISO/IEC or other referenced standards, from the regulator
+or publisher, under that publisher's terms, and to load them into the tool before each review. The tool reviews
+only against the versions it is given and cannot tell whether a newer version has been issued. A review against an
+out-of-date document can miss requirements.
+
 ## What is included
 
 - Source code, import tools and the catalogue JSON schema (MIT licence).
