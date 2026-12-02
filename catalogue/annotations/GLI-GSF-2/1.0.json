@@ -1,0 +1,740 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-GSF-2",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-GSF-2:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.1",
+   "text_sha256": "db14446fc1dd7a5658c25f7c1ea5dbc4da855e2e41dbf72171532ac639227a9d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: GTS assessments of a Gaming Enterprise's GPE for all forms of gaming (casino, lottery, event wagering, interactive)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.2",
+   "text_sha256": "e49e630bca9fdb419df2f53b84a265b5880eebf070e92abddb98d4344dfc3349",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope reference: list of sensitive data categories (audit logs, accounting/significant events, RNG seeds, encryption keys, validation numbers, fund transfers, software packages, location data, PII/financial/credential data)",
+    "NOTE: entities making up the Gaming Enterprise must agree on GIS responsibility among themselves"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.3",
+   "text_sha256": "448c1181f2ae24e615dda30cc84a7fd2ae6b4038e131512381e1ee828be4de93",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.4",
+   "text_sha256": "93c29c686e4e71cd7cf1dd7a6df5dc5c25877a0f4aca8551461ebd3053397eff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.5",
+   "text_sha256": "4f685d44b8c1de7c317804e6bf57428c1e21a18524f659faab700d5b15a1877a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Clearly defined and documented GIS framework established and upheld by the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.6",
+   "text_sha256": "21c95ad7dc9cf88e685a16225fb833aec4d4c0879c24780f41856f5dd95d577d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:1.7",
+   "text_sha256": "193048af6eb0ef4c1cff9b6d9cc85a0f2e2463b06c51801da1f495708027a0d2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Check which parts of GLI-GSF-2 the Regulatory Body has adopted (whole or in part)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.1",
+   "text_sha256": "27a7fc43fd1b52675944a0e1af2e8a183c4b9e370803634b16648db9dbd918a5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.2",
+   "text_sha256": "ede6ac51a668d23bb542188920775914d9a0727446fa8089f83a22e527260297",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Expect assessment by interview, examination and testing: make personnel, documentation and systems available"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.3",
+   "text_sha256": "00228928fdc52a97f875836150308060d67cefcf835e51a33905c0835f796cc4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GTS Assessment report showing manual Penetration Test techniques were used in addition to automated scans",
+    "Scope covering the Appendix minimum GTS Tests plus any regulator-required tests"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.3.1",
+   "text_sha256": "5930d7f8ee5451fcc73c5325334d9ea35db549cbf03b5b1e5d5ca26c41f1b4ac",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Scope/asset inventory for the Vulnerability Assessment: systems, internet websites, mobile applications, internal, external and wireless networks",
+    "Identification of devices, systems and applications transferring, storing or processing sensitive data",
+    "Vulnerability Assessment results from the ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.3.2",
+   "text_sha256": "09952527257d4862fbe5245c84d060a4e9bb80a5c68056142360a6dec7ee014d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Penetration Test report covering systems, websites, mobile applications, internal, external and wireless networks",
+    "Evidence of manual verification and/or exploitation (a Vulnerability Scan alone is not sufficient)",
+    "Coverage of both external and internal GPE environments, attack simulation and validation of Vulnerability Assessment findings"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.3.3",
+   "text_sha256": "3fcbe18dd9a25c5340282e2548263801f18d56f7545a88de1a56e853ab137847",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "ISF Risk Assessment covering threats, vulnerabilities and non-conformities observed during the audit",
+    "Severity levels (critical, high-risk, medium-risk, low-risk) assigned with a gaming-appropriate scoring system (e.g. CVSS, ISO/IEC 31010)",
+    "Scoring system identified in the GTS Assessment report"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.4.1",
+   "text_sha256": "3d2272ca08f536f90850589a612bb87ea72c5519669c0ff469a737d848f7f871",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "GTS Assessment performed by an ISF within ninety days of commencing gaming operations in the jurisdiction (unless the Regulatory Body advised otherwise)",
+    "Regulatory Body authorization of any postponement, with updated schedule"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.4.2",
+   "text_sha256": "505ac59b934c9191d07e9181ec0c7548066a1d91efbdec2e675adfa8513e0049",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "GTS Assessment performed by an ISF within twelve months of the previous GTS Assessment (unless the Regulatory Body advised otherwise)",
+    "Regulatory Body authorization of any postponement, with updated schedule"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.4.3",
+   "text_sha256": "27793889395951ac4dd2a83b4e8f3d742400329a43e553b3e837114a24c03f6e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Risk Assessment-based criteria for what constitutes a critical change in the GPE",
+    "Change records (infrastructure/application upgrades or modifications, new Critical System Components) linked to additional GTS Assessments by an ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.5",
+   "text_sha256": "eac516a56ac3293d542df346d3af9760d608bd824a6892b08ba2955baeb05524",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GTS Assessment report submitted to the Regulatory Body no later than ninety days after completion (unless the Regulatory Body advised otherwise)",
+    "Information to supply for the Executive Summary: name/contact, business model, gaming activities, Service Providers, location, number of employees, website, certifications, high-level IT infrastructure (data centers, cloud services)",
+    "Report sections: assessment details (ISF, qualifications, request/start/completion/report dates), scope (environments, systems, Critical System Components and selection, tools with versions), methodology and justified exclusions, evidence (documents, interviews, screenshots/logs, sampling), findings by severity with impact and remediation timelines",
+    "Documentation and personnel available for review/interview",
+    "Gaming Enterprise's response to findings and recommended remediation steps"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.6",
+   "text_sha256": "1e2baed8ef227d1de7de2139d34ae0eb93ff8051725155e43acffd7677c26a17",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Remediation plan and risk mitigation plans with actions and schedule, provided to the Regulatory Body (and the ISF if required by the Regulatory Body)",
+    "Per-vulnerability records: containment/extent, root cause investigation, corrective actions to eliminate recurrence",
+    "Critical/high-risk: remediation carried out immediately and notification of actions taken within thirty days (unless otherwise specified); follow-up assessment by the ISF if required by the Regulatory Body",
+    "Medium/low-risk: documented remediation steps sent for review within thirty days (unless otherwise specified); followed up at next scheduled assessment",
+    "Documentation evidencing completion of remediation",
+    "Remediation records with objective evidence retained at least five years (unless otherwise specified)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:2.7",
+   "text_sha256": "2f2f5e627c8bbc2cf53f3ad32c0ffef73f5e7a0da0de6710ccf27455b8c51397",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the ISF individuals have relevant education/qualifications in assessing GPEs",
+    "Recognized security certifications (e.g. OSCP, CEH, GPEN, GWAPT, GXPN, CHECK, Tiger Scheme, ASV)",
+    "At least five years' experience performing technical security assessments in gaming (or other relevant experience acceptable to the Regulatory Body)",
+    "Any other Regulatory Body-prescribed qualifications; independence if Regulatory Body staff act as ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.1",
+   "text_sha256": "b204fd924767b517b245a7c9868d7532193b9839b80d4c2d5fe6121b44402b96",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Internal and external network Vulnerability Scans run at least quarterly and after any critical changes within the GPE (unless otherwise specified by the Regulatory Body)",
+    "Regulatory Body authorization of any postponement, with updated schedule"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.2",
+   "text_sha256": "9c4152b1da9fa0a2773d750b8f3fce15f4533b7150f49366327accac869dd32d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Scanner configuration showing non-disruptive testing methods",
+    "Scanner capability evidence: host discovery incl. non-ICMP hosts, all TCP ports and common UDP ports, OS/service fingerprinting, platform independence, confirmed and potential vulnerabilities reported, all load-balanced IPs scanned",
+    "Coverage of listed components (firewalls/routers, OS, databases, web/application servers, web scripts, built-in accounts, DNS, mail, virtualization, web apps, other apps, common services, WAPs, backdoors/malware, SSL/TLS, anonymous key-agreement, remote access)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.3",
+   "text_sha256": "ca1dda602a953523ad9e1e5d3e9b50213078b4f6d0929f120db3ccf941a70c75",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "configuration_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Credentials provided for internal Vulnerability Scans (credentialed perspective)",
+    "Scan results showing internal scans were credentialed; external scans may be uncredentialed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.4",
+   "text_sha256": "eeac791d378d35b7ca53a78c816063d2901d4dde7cb9ce72cd51f118aa1a246b",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Documented process for identifying vulnerabilities using reputable outside sources",
+    "Severity (critical, high-risk, medium-risk, low-risk) assigned with a gaming-appropriate scoring system (e.g. CVSS, ISO/IEC 31010)",
+    "Scoring system identified in the scanning results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.5",
+   "text_sha256": "6ff9a6ed774c6d7f3b8c5368a1fe7a5ef054fbf9b4385e82b6fcadfecaa0dd85",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Verification of Vulnerability Scans submitted to the Regulatory Body",
+    "Remediation plan and risk mitigation plans for vulnerabilities not able to be resolved",
+    "If required by the Regulatory Body: re-scans until each critical/high-risk vulnerability is resolved and/or accepted via a formal risk acceptance program",
+    "Report to the Regulatory Body documenting correction of all verified vulnerabilities"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:3.6",
+   "text_sha256": "1111e2cf1c0853bf0b84ac3e0fb6c3a3076cbd22b0a7dc74819aaca4148832ac",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Quarterly scans performed by an ISF, Regulatory Body qualified staff, or a qualified employee acting as ISF",
+    "If an employee: evidence of organizational separation from the function that implements changes to the GPE"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:Appendix",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:A",
+   "text_sha256": "63927ed4db0bf33cf917105a4cc4a1cb63d8996d9e1bef8a8a86d850ae1cf053",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GTS Testing report showing attack simulation following known methodologies (OSSTMM, OWASP, PTES, NIST SP800-115, others as needed)",
+    "Access to the live GPE for network, system and server security testing",
+    "If application testing is done outside production: a non-production environment that closely mirrors the GPE setup"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:A.1",
+   "text_sha256": "7f3edc7d4c139b08af442ebbc8c5c07d0601147ffe28c76f2d92eb3cf5d80c8c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:A.2",
+   "text_sha256": "05d6caa5651568955c2e5561a38fd50a7b3d6ebc93ea7155462887bb33a59da1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:A.3",
+   "text_sha256": "0c7656b6d26b849097b13246caf6a5ae529918d175f7c63504271a71601c051e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:B",
+   "text_sha256": "377d0397cd776ef5ac44b8af42a6660d9d1ef5f76886fcc0ae266b0b612be406",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Expect: ISF should have full visibility and ability to bypass Service Provider security-enhancing services (CDN, DPI, DoS protection, WAF) during testing windows",
+    "Vulnerability Assessments may use automated vulnerability scanners"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:B.1",
+   "text_sha256": "d87b2ede12b0714aa83a60d4768daac1f7064d2929d2c5973ed2a309ce88984a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of internal-facing targets: servers in the DMZ or LAN, workstations and network devices connected to the GPE, applications/services handling sensitive data or critical operations",
+    "Network access for surveying, port scanning, enumeration, and uncredentialed scanning",
+    "Valid credentials for credentialed scanning (sampling of 20%-30% of GPE inventory may be used, focusing on high-risk or sensitive-data systems)",
+    "Expect coverage of all systems/workstations, Layer 2 VLAN and Layer 3 DMZ/public-zone testing, and switches, routers and firewalls",
+    "Internal Vulnerability Assessment results with validated findings and false positives removed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:B.2",
+   "text_sha256": "ebcd3120d177734048ca0e403898bbd692904ad9b23617eecf9347f1fc58d41c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of external-facing targets: servers/devices on public IP addresses, internet-exposed applications/services handling sensitive data, public-facing firewalls and network devices",
+    "Expect: ISF should have full visibility and ability to bypass Service Provider security-enhancing services (CDN, DPI, DoS protection, WAF)",
+    "External Vulnerability Assessment results with validated findings and false positives removed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:B.3",
+   "text_sha256": "5cd2270e5ba7763bc46dbbba3b5aca3a30431b068c39ee03e597bb301323258d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of applications in scope: public-facing B2C applications, web services and APIs, B2B integrations (odds, match data, results feeds), back-office management portals",
+    "Access for ISF to map all accessible URLs and input points",
+    "Application Vulnerability Assessment results from industry-standard automated tools, manually validated with false positives removed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:C",
+   "text_sha256": "ea206ec1851bcf2df1a5ed8cc63bb9b7663681ade637e1d34a87d2820af1f9aa",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:C.1",
+   "text_sha256": "168848b61c4c06b2e42fb25a5678200a12a3d019e523edd4292f98d56f6ea175",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Inventory of internal-facing targets: servers in the DMZ or LAN, workstations and network devices, applications/services handling sensitive data or critical operations",
+    "Expect exploitation attempts, privilege escalation and lateral movement, VLAN/segmentation and isolation testing, and access control validation on internal systems",
+    "Internal Penetration Test results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:C.2",
+   "text_sha256": "c341e16cd8471ff2d9868f0bef9b36dc0a4600a5355981426b0dc445c370d622",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Inventory of external-facing targets: servers/devices on public IP addresses, internet-exposed applications/services, public-facing firewalls and network devices",
+    "Expect domain-based discovery, exploitation, privilege escalation and lateral movement attempts, and perimeter/WAF bypass testing",
+    "External Penetration Test results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:C.3",
+   "text_sha256": "e7fd89a394e2fcbec2159976c4144d02b4e612765010fb9e732bb5683572e614",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Testing that follows the applicable OWASP Security Testing Guides and assesses the OWASP Top 10",
+    "Inventory of applications in scope (web, mobile, desktop; B2C apps, APIs, B2B integrations, back-office portals)",
+    "Application builds/binaries available for profiling and decompilation",
+    "Accounts at different privilege levels for authorization testing",
+    "Expect checks of authentication, sessions, injection, error handling, APIs, TLS 1.2 or higher, local storage, updates, transaction/wagering logic and third-party libraries; plus security headers/XSS/CSRF for web apps and tamper resistance, memory, anti-debug and jailbreak/root detection for installed apps",
+    "Application Penetration Test results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:D",
+   "text_sha256": "348612d2147eb346b2b4b857dc03da9ae69c4f3b39074a1a1f1020cbba3a3183",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:D.1",
+   "text_sha256": "47e3b0350637a51568873f053b658eeb091e697fd83cfade38d4e2cae9cc4235",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Access to cloud configuration for review: access policies with least privilege and MFA on critical accounts, account management, logging/monitoring, segmentation and encryption/key management, cloud firewall rules, service isolation",
+    "Cloud Security Assessment results"
+   ],
+   "condition": "The GPE includes cloud-based components"
+  },
+  {
+   "id": "GLI-GSF-2:D.2",
+   "text_sha256": "764bf89b3a21626a68178b18382e41ce4e58073f5b4e27d9000494c334da1584",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Access to container environment for review: image sources and scanning, hardening, cluster/control plane security, RBAC, network policies, runtime monitoring, image patching, dependency and CI/CD pipeline security",
+    "Container Security Assessment results"
+   ],
+   "condition": "The GPE uses container-based technology (e.g. Kubernetes)"
+  },
+  {
+   "id": "GLI-GSF-2:E",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.1",
+   "text_sha256": "3c62c751fc3d603af350036adab6c2c888e4026a1d47f6bb82eb701fa2bce409",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network architecture documentation and firewall placement for analysis",
+    "Firewall rule sets and rule documentation (least privilege, restricted connections, NAT, unknown protocols blocked, clean-up rule, temporary rules removed)",
+    "Firewall configuration and alignment with GIS policies",
+    "Management console access controls and encrypted remote management",
+    "Logging configuration, central log storage, backups, periodic review, alerting",
+    "Patch testing process and firmware/software currency",
+    "Remote access restrictions, virtual network segmentation, IAM integration with MFA, automation/compliance checks",
+    "Firewall Security Assessment results from the ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.2",
+   "text_sha256": "86c0604e601f7c0937582305e78a6e4ab62772539c8aec2f0ff99551dbe0c4de",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Database process documentation requested from the Gaming Enterprise",
+    "Configuration baseline, encrypted backup/recovery procedures, audit/logging settings, encryption of data at rest and in transit (e.g. AES-256)",
+    "RBAC/least privilege, MFA for critical database accounts, user account management",
+    "Vulnerability scanning and patching records, hardening measures",
+    "Data masking in non-production, database activity monitoring, key storage (TPM/HSM) and key rotation policies",
+    "Segmentation, firewalls, TLS/SSL for database communications",
+    "DBA available for live video interview and demonstration (configurations, encryption, password hashing/salting queries, PII field encryption)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.3",
+   "text_sha256": "a5e8ff24759ac76f9b669817f658700e30b1aa019433207a499959deee1cef07",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Expect simulated phishing, vishing/pretexting and spear phishing of high-value targets",
+    "Expect physical intrusion attempts, unauthorized device planting and access badge cloning tests",
+    "Social Engineering Security Assessment results from the ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.4",
+   "text_sha256": "d19f1cf0b6012a96393537f3c63302b5a56183834cca2617c063dc13ae5c00d7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Inventory of WAPs, wireless networks (public, internal, guest) and wireless devices (handheld terminals, tablets)",
+    "Wireless configuration: WPA3 or WPA2 with AES, WEP disabled, SSID management, 802.1x/captive portal/PSK, segmentation",
+    "Rogue AP detection and wireless IDS/IPS",
+    "Signal coverage/bleed results, performance under peak load",
+    "Firmware currency, wireless policies, AP logging and review, physical security of wireless devices",
+    "Wireless Security Assessment results from the ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.5",
+   "text_sha256": "383ecb096dedd82d717a8e6f1542e531f045a84c8e79d6c03474f660278fc553",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Source code access for automated scanning and manual review (transaction handling, game logic, authentication)",
+    "Review coverage: authentication/authorization incl. MFA and sessions, input validation/output encoding, sensitive data handling and key management, error handling and logging (no credentials in logs), RNG/game logic, third-party dependencies",
+    "Source Code Security Assessment results from the ISF"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-2:E.6",
+   "text_sha256": "31fb1b884a63e2c0db88965f335285d7fb279bbb0503be1f1c2e2988e6d9768f",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Expect OSINT, advanced network attacks (lateral movement, persistence, exfiltration, C2, privilege escalation, credential dumping)",
+    "Incident response team participation: detection/alerting, response and containment, post-incident analysis",
+    "Adversarial Simulation Test results detailing defense performance, used to inform strategic security improvements"
+   ],
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "scope": {"ids": ["GLI-19:5.3.1","GLI-19:5.3.2","GLI-19:5.2.3","GLI-19:3.3.1","GLI-19:3.2.4","GLI-19:3.3.4","GLI-19:3.4.2","GLI-19:3.3.7","GLI-19:6.14.2","GLI-19:6.16.2","GLI-19:6.16.3","GLI-19:A.6.5"]},
+ "expected": {
+  "GLI-19:5.3.1": {"status": "gap", "why": "random.Random (Mersenne Twister) seeded from time.time() in rng.py; not cryptographically strong"},
+  "GLI-19:5.3.2": {"status": "gap", "why": "Past outputs of Mersenne Twister allow state recovery; clock seed is guessable"},
+  "GLI-19:5.2.3": {"status": "partial", "why": "next_int uses getrandbits(32) % n: biased unless n divides 2^32 (the 4-symbol reels happen to be unbiased); no statistical test evidence"},
+  "GLI-19:3.3.1": {"status": "partial", "why": "login() gives different messages for unknown username and wrong password (3.3.1 a); no MFA support (3.3.1 b)"},
+  "GLI-19:3.2.4": {"status": "gap", "why": "No MFA at all"},
+  "GLI-19:3.3.4": {"status": "partial", "why": "Re-authentication after inactivity exists but SESSION_TIMEOUT_SECONDS is 60 minutes, not 30"},
+  "GLI-19:3.4.2": {"status": "partial", "why": "Deposit and wager limits exist and the stricter limit wins, but loosening a self-imposed limit takes effect immediately (3.4.2 a)"},
+  "GLI-19:3.3.7": {"status": "partial", "why": "statement() lists deposits and withdrawals with unique ids and times, but no bonus, adjustments or gameplay"},
+  "GLI-19:6.14.2": {"status": "appears_addressed", "why": "recall() keeps name, type, time, wager, symbols, win, balance before and after"},
+  "GLI-19:6.16.2": {"status": "partial", "why": "Wager is held and shown via pending_game(); no handling for a game that cannot be continued (6.16.2 b)"},
+  "GLI-19:6.16.3": {"status": "appears_addressed", "why": "start_spin refuses a new game while one is pending; complete_spin finishes without player input"},
+  "GLI-19:A.6.5": {"status": "needs_evidence", "why": "Operator procedure; nothing in the code base can show it"}
+ }
+}

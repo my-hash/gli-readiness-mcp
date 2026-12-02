@@ -1,0 +1,2790 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-11",
+ "version": "3.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-11:1.1.1",
+   "text_sha256": "0e9e469a86ea544c953f116e0be80127d628247aa86a1af7e42727301e316170",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.1.2",
+   "text_sha256": "febfdebbf4fdff22dff45f4d5f288bb53795a072a415b6a7e7efa5ada62d0136",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.2.1",
+   "text_sha256": "0b1e0504782c71a9ebb942fb451dc0075d4272b4eb5486b3e0c1941d901afeec",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.3.1",
+   "text_sha256": "23b9f4fe1d7e38e51abf1986411f7e2088744f71bfd816301f6aec4eb25be669",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.3.2",
+   "text_sha256": "69d93cc1d54d2ce759c61dcf60fb84b53937c7640f3e5f9d3cd2c4b92f3ceef7",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.3.3",
+   "text_sha256": "630af1674666ffb926fd6d771c23cf626e8deadd7ab1700f3f1347f6468f30f1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.4.1",
+   "text_sha256": "6a3dc168c69018957df8182e1d6636533b71fe8012ebbafedea9a32b6a6d4b25",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: identify which other GLI standards (GLI-12, 13, 16, 17, 18, 20, 21, 26, 28, 29) apply to the device's features"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:1.5.1",
+   "text_sha256": "f6c485967f71454372daebf9336cc28135c5aae598c9052b5c776c644f9521f0",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: gaming devices; electronic table game equipment falls under GLI-24 / GLI-25"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.1.1",
+   "text_sha256": "70e9ec71c2e1a3ff1f11c4d6622f14a78547be0d71b00e6d6080d0f99f2fe555",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.2.1",
+   "text_sha256": "969e2cafb7dfa0af1b2af753b5541337d9e14ac0add4172439b6073d3a665dab",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence that electrical and mechanical parts and design do not subject a player to physical hazards",
+    "Note: EMC/RFI is outside lab scope; the lab may inspect for product safety or compliance marks"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.3.1",
+   "text_sha256": "b0a6e1d240819f972babfa88c25d12c5efe1a08f358f6499b0f9c4bebe053c23",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab performs ESD testing simulating field disruption techniques; device requirements are in 2.3.2"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.3.2",
+   "text_sha256": "165e45a80942f4e5a2036daa4687a9cf5f1f9523cac697059291889adcb737c5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "ESD test results showing the RNG and random selection process are impervious to ESD",
+    "Cabinet earthing design so static discharge does not permanently damage or impact the electronics",
+    "Test at 27kV air discharge showing recovery and completion of interrupted play without loss or corruption of control information or critical data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.4.1",
+   "text_sha256": "e0819fa645b105a444e65741f75a6265a89fd393acbdc2255a9fe67250498e00",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Exterior identification badge that cannot be removed without evidence of tampering",
+    "Badge content: manufacturer name or abbreviation, unique serial number, model number, date of manufacture"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.5.1",
+   "text_sha256": "50a297f533abe282ea2c64c2957c76b1b0c56c6d569087f9d6ae892564b25c85",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Architecture description showing the game program is completely controlled by one or more microprocessors (or equivalent)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.5.2",
+   "text_sha256": "f5dfaee86d6817ce336e3fd1b08f654bcc5e4cb51138d39cb06dd9b10d45544f",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Alphanumeric identification and, when applicable, revision number on each integrity-impacting PCB (recommended viewable without removal)",
+    "Revision control showing a new revision number when track cuts, patch wires or other circuit alterations are introduced"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.5.3",
+   "text_sha256": "42f079a773657a4885fa328b88ef0fe379863026b3d37a6bf984e0cf0649b288",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Full documentation of all hardware switches and jumpers for lab evaluation",
+    "Evidence that switches/jumpers able to alter jurisdiction configuration, paytables, denomination or payout percentage are housed in the logic compartment"
+   ],
+   "condition": "Gaming device contains hardware switches and/or jumpers"
+  },
+  {
+   "id": "GLI-11:2.5.4",
+   "text_sha256": "742f7c127525ccd47f5be67c4c2f2f95453681d3d24acde742712b1234440801",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cable routing design showing power and data cables are not accessible to the general public",
+    "Wires and cables into the logic area secured with appropriate mechanical fasteners, plugs, sockets, connectors"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.5.5",
+   "text_sha256": "97431710351142b5c7a3ea89315fc9f2efb71ddcd482b1ec6767661faec8e3f9",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Fusing and/or electrical protection of the charging mechanism",
+    "Evidence the charging mechanism does not impact integrity, proper operation or outcome"
+   ],
+   "condition": "Gaming device is equipped with an externally accessible charging mechanism (e.g., USB charging port)"
+  },
+  {
+   "id": "GLI-11:2.5.6",
+   "text_sha256": "6a869dac9cb3bc2a9b3e14e9b037d0d4cea21b88e038da829e5a678dce684713",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display fit in machine and bezel with no gaps or voids, resisting entry of objects and not obscuring required game information",
+    "Supported resolutions list matching the configured display",
+    "Test that the configured resolution does not clip or omit information critical to game play"
+   ],
+   "condition": "Machine is equipped with a display/monitor"
+  },
+  {
+   "id": "GLI-11:2.5.7",
+   "text_sha256": "aee0d00769615696bdc67655df9d371fe73c5dd1653fab4e3f2fc0388efcd8e3",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Clear labels on wired communication ports",
+    "Ports and cable connectors securely housed inside the device to prevent unauthorized access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.6.1",
+   "text_sha256": "d59e182b1a6ca4ce8b6c266032198a776bfc2ebcc0a95c0f0fdeda59d91e309e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Surge/dip test at plus/minus 20% of supply voltage showing no damage and no loss or corruption of data (resets allowed)",
+    "Test that after reset the game returns to its previous state, or to a completed-game state with game history and credit/accounting meters reflecting a completed game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.6.2",
+   "text_sha256": "0c6c1174ae651f3e79db538781fb9d4b8d0a3f2514b3b3fb6bbd62530bd0b543",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Fuses or circuit breakers protecting the power supply",
+    "Amperage rating clearly stated on or near each fuse or breaker"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.6.3",
+   "text_sha256": "bc1764f55555343c45f3c71f1c1148e18d8006b093739e80fc797479c520da35",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "On/off switch readily accessible within the device interior",
+    "Clear labels for the on/off positions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.7.1",
+   "text_sha256": "244c4efad8146bfc723cf11d20845ef65bb1bed7f2377e0d0f09d0632a350070",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cabinet design resisting forced entry into secured areas (logic areas, main and belly doors, drop box door, peripheral access areas, top boxes, controllers)",
+    "Evidence that extreme force leaves conspicuous evidence of tampering"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.7.2",
+   "text_sha256": "0fc637962a19b6750995cba08398d49626b365c0a242361efa80eab414f7c3ee",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Door and hinge materials that resist unauthorized access and leave conspicuous tamper evidence",
+    "Door seal resisting entry of objects; test that a door open sensor cannot be disabled by an inserted object with the door fully closed without tamper evidence",
+    "Lock provision on all external doors"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.7.3",
+   "text_sha256": "f6557b3d87de3dc42f18395bce95fc05edffa8b54e78080063dee5c4515b8014",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Door access detection on each area a) to f): external doors to secure areas, logic doors, drop box door, stacker door, other currency storage doors, peripheral device access areas",
+    "Test that a door registers open when moved from its fully closed and locked position (with power supplied)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.7.4",
+   "text_sha256": "982b5500b5d8dfccd56da1b3a1db607e3c8618ac3ecc7b16009786486cd9a504",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Door-open test: play ceases, error condition and message, credit acceptance disabled, alarm and/or tower light",
+    "Error communicated to the on-line system where a compatible system and protocol is supported",
+    "Door-close test: original state restored and door close event message displayed until the next game starts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.8.1",
+   "text_sha256": "95f75f9f5ad50b8add37c655e8ca113c33d853282a77a0f7fafae86a3cea2ddf",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.8.2",
+   "text_sha256": "8d55d233692a2986448b882b9394cf72f3d6ad39efb12d9e9d4497eac689cd9b",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Logic area layout showing items a) to g) housed inside: CPU/microprocessors, integrity-affecting PSDs, door monitoring/access detection logic, signature computation/verification components, encryption/decryption components, communication controller electronics/PSDs, critical NV memory backup devices",
+    "List of any exceptions for case-by-case evaluation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.8.3",
+   "text_sha256": "81674262f1a4fb7306b512d2ce71df8e87c7aa15402ab9be45b7e3692790edf4",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Access detection on each logic area, with logic door open handling per 'Door Monitoring' and 'Door Open/Close Interruptions'"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.9.1",
+   "text_sha256": "50ae683fe349ad81a4ced628e43dff30ec1da1bee212428a2d02a1ae1433318f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Inventory of PSDs (EPROM, CF/CFast, optical disk, HDD, SSD, USB); logical disk partitions count as separate PSDs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.9.2",
+   "text_sha256": "ddfcb5f80360be20d3543b20211082ce49ab89f55f1b4224a93c81fd968111bf",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "PSD labels (or attendant menu display) showing manufacturer identification, program ID number, version number if applicable, and installation location where multiple locations are possible"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.9.3",
+   "text_sha256": "44d835603f1adfb7ea4fdc82ff19a59a489ebb6dbe1394fea62eff5e155d3545",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Integrity check of all designated critical control programs before game play and on any processor reset",
+    "EPROM PSDs: checksum at minimum (CRC of at least 16-bit recommended)",
+    "Non-EPROM PSDs: detection of unauthorized or corrupt elements on any access with a hash producing a digest of at least 128 bits, preventing their execution",
+    "Alterable media: test of accessible areas for unintended programs/data and of media structure, preventing play on failure",
+    "Alterable media modification record of at least the last 10 changes with date/time, component, reason and validation information (e.g., signatures)",
+    "Failed authentication test: immediate tilt, cease operation, error message, credit acceptance disabled, alarm and/or tower light, on-line system notified where supported, operator intervention required, failed program not loaded into NV memory"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.9.4",
+   "text_sha256": "afe2c9ee07a68aae1b67d4ad5ddf90ea799bdb0b5008ff5416362055548aacf4",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the independent field verification method for all PSDs with critical control programs (embedded third-party application, interface port for a third-party device, or removable media)",
+    "Method details for lab evaluation prior to approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.1",
+   "text_sha256": "a329ef167c2ee599f2d5354e8918718d4bd115c6648b5942a546beadafd792f1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Critical NV memory map covering items a) to h): accounting meters, current credits, machine configuration, game configuration, game history/recall, machine state, game state, and machine logs (bill validator recall, voucher out, identifier, non-wager purchase, significant event)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.2",
+   "text_sha256": "2105a57c2a765c7e7e79777dd4b627916eee33e2b175d89cfbe18301f7e7034d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure, player-inaccessible log of the last 100 significant events with timestamps",
+    "Logging of each applicable event a) to l): PSD/NV memory errors, configuration changes altering paytables or hold, power resets, handpays, door open/close, logic area access, coin/token/hopper errors, bill validator errors, player ID component hardware errors, low NV battery, outcome-affecting reel/mechanical/smart device errors, printer errors"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.3",
+   "text_sha256": "0897aa2463f99358f78fd4867336714ccf4b357004aacb8f6aba67b7819950cc",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure, player-inaccessible log of the last 10 non-wager purchases with unique transaction ID, date and time, value in credits and/or local currency, and type"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.4",
+   "text_sha256": "8a3bb930de5319f766ef9e34096df6ba911a2588b7fcdf751a46d6d6ed497ed2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Log of the last 10 identifier-based transactions (on the device or an external system) with unique transaction ID, player ID if known, date and time, criteria for use of the identifier, and action taken or alteration made"
+   ],
+   "condition": "An identifier triggers an action that alters the gaming device configuration or the outcome of a game"
+  },
+  {
+   "id": "GLI-11:2.10.5",
+   "text_sha256": "b947076484aee2916a39f3ccd574f9864309140f06d9d514057baea1bcc5577d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing all critical NV memory data is retained accurately for 30 days after power is disconnected",
+    "Rechargeable off-chip battery: recharges within 24 hours and shelf life of at least 5 years",
+    "Off-chip backup low battery detection before data loss, with error message, alarm and/or tower light, and on-line system notification where supported",
+    "NV memory clear requires access to the locked logic area or another secure method accepted by or controllable by the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.6",
+   "text_sha256": "f4e242b43fc76a0a4bcab7317894dc54a54602519724f7367ced984c068c988d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing a certified NV memory clear initializes all critical NV memory locations to the default state"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.10.7",
+   "text_sha256": "9c5173810764490b02195548599f30b69808e9227fffc091bf1345980768f93f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing configuration changes that obstruct or alter electronic accounting meters are impossible without an NV memory clear",
+    "Denomination and paytable changes only via logic area access or another secure method inaccessible to the player"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.11.1",
+   "text_sha256": "64a89a5ccd225a6f308d8065b24b723c62e2e5c462c5ce5e866dcf24dd94cea0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the critical NV memory error identification methodology (signatures, checksums, redundant copies, database error checks, or other regulator-approved method)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.11.2",
+   "text_sha256": "bf2b28af8659f975b65ea5f712a0bb1df95415b510130f49afea1ab9dd2077ab",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that comprehensive checks of critical NV memory data run after game initiation and before display of the game outcome"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.11.3",
+   "text_sha256": "781d4c47be67821c5b2bf52f52f7b183fdce3872cb5871acee27e329b43bfe08",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Corruption test: immediate cease play and tilt, error message, credit acceptance disabled, alarm and/or tower light",
+    "Error not cleared automatically and all external communication ceases",
+    "Recovery only via a full NV memory clear by an authorized person",
+    "If alternate storage media (e.g., hard disk) hold critical data: equivalent integrity handling (NOTE)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.12.1",
+   "text_sha256": "df92f32d2c80f9ce522be8f6d466243d0c62dcc526b0f92a7c7de221be16aba5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Touch accuracy evidence, with a calibration method if required by design or automatic self-calibration",
+    "If applicable: manual re-calibration possible without cabinet access other than opening the main door"
+   ],
+   "condition": "Gaming device has touch screen display(s)"
+  },
+  {
+   "id": "GLI-11:2.12.2",
+   "text_sha256": "1047ea6be29f11f758978cb2029234eee25117f0790d001ca6bd6f8732c547e9",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Offline detection for two-way smart player interaction devices, with tilt on offline unless an alternative interface is available to the player",
+    "Operator-accessible manual test mode checking electrical continuity and functional health of the device"
+   ],
+   "condition": "Gaming device incorporates player interaction devices that impact game outcome"
+  },
+  {
+   "id": "GLI-11:2.12.3",
+   "text_sha256": "2d2a4f90a75a6717898474c907dd480c735585368a7f89532d2a91c3ca812391",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the secure communication method for the wireless link",
+    "Data corruption detection with correction, or termination with a suitable error message",
+    "Prevention of unauthorized modification of outcome-impacting or secure player data",
+    "Restriction to authorized wireless player interaction devices"
+   ],
+   "condition": "Gaming device communicates with wireless player interaction devices (NFC, Bluetooth, Wi-Fi, optical, etc.)"
+  },
+  {
+   "id": "GLI-11:2.13.1",
+   "text_sha256": "bbaf5e1132f2b801b1202ec65f62f443f61252a24480a0353b285a46beef9be5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: section 2.13 applies to gaming devices that support a bill validator"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.13.2",
+   "text_sha256": "eac3fb76ff515eaeb955e2023112585438ec63ed055bc7e929af0d1bc289ab4e",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Valid/invalid input detection and software handling for bills, coupons, vouchers, other approved notes",
+    "Test that invalid items are rejected and returned to the player",
+    "Credit registration at actual value or correct credits, with conversion rate stated or ascertainable",
+    "Credits registered only after the item is accepted and stacked and the 'irrevocably stacked' message is sent",
+    "Anti-cheat protection (stringing, foreign objects, manipulation) with error conditions and validator disabled",
+    "Counterfeit detection rejecting counterfeits with a high degree of accuracy",
+    "Acceptance only when enabled for play; disabled during error conditions including door opens",
+    "Error detection, display, self-disable and on-line notification for stacker full (generic message suggested), bill jam, validator communication failure, stacker door open and stacker removed (cease play and alarm/tower light for the last two), cleared by attendant or new play sequence"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.3",
+   "text_sha256": "3a19926d6357ae7a87f22f5706d1bef9f8c4efbfc05f94c9cbf956a75cc916e7",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test of the bill validator self-test on each power up, with automatic disabling on self-test failure until the error is cleared"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.4",
+   "text_sha256": "64d9d841768c6b42d9a7b0bc90b1709de1d9636d4a1e76172703583f4a464ef1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the bill validator communicates with the gaming device using a bi-directional protocol"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.5",
+   "text_sha256": "6dcd5eb3b89870a18c2d503ee9c94b9ca61ef50375c146282b1a53a4d37a88f1",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of field changes allowed (only items a) to e): acceptance selection and limits, certified media/software changes, secured tolerance adjustment, approved factory maintenance, orientation options)",
+    "Evidence tolerance level adjustment is not possible external to the device and is secured (lock and key, physical switch, or other approved method)",
+    "Approved factory maintenance, adjustment and repair procedures"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.6",
+   "text_sha256": "465dd6200a60a840536c378944dc388cd50874b60f73cf7e0fc88d12b0055f8c",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Bill validator located in a secure area of the device, not within the logic area, with only the bill/voucher insertion area accessible to the player"
+   ],
+   "condition": "Gaming device is equipped with a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.7",
+   "text_sha256": "e8a322f65c7c31b8c0db5bfc8ff348fdc49047b5aa32ce225087d342f2f12904",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Power failure test during acceptance showing proper credit or return of the bill/voucher, with any no-credit timing window less than 1 second"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.8",
+   "text_sha256": "d10eb68abbd46971001761077011bd83fe416e71da5e12f9ce37a39eedcd9337",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall display of the denomination/value of the last 5 items accepted, each with a timestamp, and item type if the log is combined"
+   ],
+   "condition": "Gaming device uses a bill validator"
+  },
+  {
+   "id": "GLI-11:2.13.9",
+   "text_sha256": "d439b5b1e66c151b983837a9cfb0328c33f3e5c04212cf3a61a082781c2bf2b4",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure stacker receptacle attached so it cannot easily be removed by physical force",
+    "Stacker full detection",
+    "Separate keyed lock for the stacker area (separate from the main door) and a separate keyed lock to remove bills from the stacker"
+   ],
+   "condition": "Gaming device supports a bill validator"
+  },
+  {
+   "id": "GLI-11:2.14.1",
+   "text_sha256": "dae603af26fe22b54ff4e7ca8b7e67fb642dbec50a99704b282327e5a5b7b9fb",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Valid/invalid coin detection by metal composition, mass, composite makeup or equivalent, with software handling",
+    "Credit registration at actual value or correct credits, with conversion rate stated or ascertainable",
+    "Anti-cheat protection (slugging, stringing, foreign objects) with error conditions and acceptor disabled",
+    "Acceptance only when enabled for play; disabled during error conditions including door opens",
+    "Handling of rapidly-fed or piggy-backed coins; unregistered fast coins returned to the player",
+    "Direction and speed detectors; too-slow or wrong-direction error displayed at least 30 seconds or until cleared by attendant",
+    "Invalid coins rejected to the coin tray and not credited",
+    "Error handling (message, acceptor disabled, alarm and/or tower light, on-line notification) for coin-in jam, return jam, reverse coin-in, too slow/too fast"
+   ],
+   "condition": "Gaming device is equipped with a coin acceptor"
+  },
+  {
+   "id": "GLI-11:2.14.2",
+   "text_sha256": "9b56187267e7b1ead6d1b96a83c1977700a8241c94126e833c26014bc2a97795",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Diverter logic directing coins to the hopper, or to the drop box when the hopper is full, based on the monitored hopper full detector",
+    "Test that the diverter operates within 10 games of a detector state change without disrupting coin flow or jamming",
+    "Hopper-less devices always divert to the drop box"
+   ],
+   "condition": "Gaming device accepts coins or tokens"
+  },
+  {
+   "id": "GLI-11:2.14.3",
+   "text_sha256": "083e987ec9eb09c8dbfebd91cda87b2ce1e3d14871dfc2f13b1fc8c7aca2ef55",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Separate drop box retaining all diverted coins/tokens",
+    "Drop box in a locked compartment separate from other compartments",
+    "Drop box door monitoring per 'Door Monitoring' and 'Door Open/Close Interruptions'"
+   ],
+   "condition": "Gaming device is equipped to accept coins or tokens"
+  },
+  {
+   "id": "GLI-11:2.15.1",
+   "text_sha256": "5ce657b478fb5a7c2405dc0e90983bd50f4923433cae4a663504758481c22e79",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: integrated player identification components (card reader, barcode reader, biometric scanner) controlled by the critical control program; wireless ones must also meet 'Wireless Player Interaction Devices'"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.15.2",
+   "text_sha256": "dac658ca514a95fc76c03bf7dbea0a7b0a8b8348626661f25f4075cd291d929a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing the card reader detects valid player cards, only reads valid cards, and software acts appropriately on valid/invalid input"
+   ],
+   "condition": "Gaming device has an integrated card reader"
+  },
+  {
+   "id": "GLI-11:2.15.3",
+   "text_sha256": "e0cd12d10dab522ca0081afcd4f7a8cf40caf4371936ddd991fd21ae2fc1f14c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing barcodes (card, coupon, voucher or allowed electronic device) are associated with external database data for account identification or redemption, with valid/invalid input handling"
+   ],
+   "condition": "Gaming device has an integrated barcode reader"
+  },
+  {
+   "id": "GLI-11:2.15.4",
+   "text_sha256": "7d0d769fbb1c4f9bb2060a50629137f2c3be17449b0035621a8cc4d831097939",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing biometric data is matched to an external database to authenticate the player and associate the account, with valid/invalid input handling"
+   ],
+   "condition": "Gaming device has an integrated biometric scanner"
+  },
+  {
+   "id": "GLI-11:2.15.5",
+   "text_sha256": "aaf34b1edc54e084442c114f99e4ce5eb827c8221470aaca9fe0f32f454ae4b1",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Component secured in a locked enclosure, sealed casing or locked area outside the logic area, with only interaction areas player-accessible",
+    "Anti-manipulation design and counterfeit detection method",
+    "Malfunction test: error message, component disabled, alarm and/or tower light (or component lights), on-line system notified where supported"
+   ],
+   "condition": "Gaming device has integrated player identification components"
+  },
+  {
+   "id": "GLI-11:2.16.1",
+   "text_sha256": "2ba4984975c3ec56305d2d525864f6a2ab0f23148b303d5459f92bacd47a3d27",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tower light prominently on top that illuminates automatically for wins/collects the device cannot pay, error conditions and player 'Call Attendant' requests",
+    "Bar-top devices: shared tower light or audible alarm substitute, if used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.17.1",
+   "text_sha256": "e120fd8006a8929270cecf3409ed776c2cb305a357281ab44798512e64824ba7",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [],
+   "evidence_needed": [
+    "Cashout availability: collect not possible during game play, door open, test/diagnostic mode, meter increment (unless entire amount is placed on meters) or a cashout-preventing error"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.17.2",
+   "text_sha256": "ecadbcfd9f5d9cd2139519e1d799f3ad6924a68e47585e332fb3dbd7a1f4cb46",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test showing a collect at or above the configured limit locks up the device until paid and the handpay/attendant-paid cancelled credit condition is cleared by an attendant or system command"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.17.3",
+   "text_sha256": "5cd6b76a18f5b7bbd5c0d5e254c334575ed9cb23793f1253edcafc320f80493f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Hopper monitoring by the critical control program per 'Hopper Error Conditions'",
+    "Protection against manipulation by light source or foreign objects",
+    "Tests showing no abnormal payout under higher ESD levels or on power loss during payout (single extra coin allowed if accounted for)"
+   ],
+   "condition": "Coin hoppers are used"
+  },
+  {
+   "id": "GLI-11:2.17.4",
+   "text_sha256": "2ea0e36c073e93476c81f41934c8f7917c57809f020fbc91472a1f15bef3bd30",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Hopper located in a secure area, not within the logic area or the drop box"
+   ],
+   "condition": "Gaming device is equipped with a hopper"
+  },
+  {
+   "id": "GLI-11:2.17.5",
+   "text_sha256": "0ce130c80fc337f42b77328cc80bbb0d9fd4f59428645cf48c757f8584f03982",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Error handling (message, hopper disabled, alarm and/or tower light, on-line notification where supported) for hopper empty/timed out, hopper jam, and runaway/extra coin paid"
+   ],
+   "condition": "Gaming device is equipped with a hopper"
+  },
+  {
+   "id": "GLI-11:2.17.6",
+   "text_sha256": "8a6463ea6cc80fa14d43dd7d1186ff72b2d328b87c42a3cf162b46c82d04c4a1",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Printer located within a secure area, not in the logic area or the drop box"
+   ],
+   "condition": "Gaming device is equipped with a printer"
+  },
+  {
+   "id": "GLI-11:2.17.7",
+   "text_sha256": "4d09d46b4038fec0b2aeeacfe11ebfc7968551ebf9effcc075e4f24f0f46bdf7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Error handling (message, alarm and/or tower light, on-line notification where supported) for paper out/low (attendant alerted; lock-up optional), printer jam/failure (printer disabled), printer disconnected",
+    "Test that after an error is cleared any unprinted voucher is generated or a handpay is processed"
+   ],
+   "condition": "Gaming device is equipped with a printer"
+  },
+  {
+   "id": "GLI-11:2.18.1",
+   "text_sha256": "bd2755056e8885299200f5f0598008329bf2e10c3f2cad170eb782ba3418bfe7",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Link to a computerized validation system, with an alternate payment method when communication is lost; or an approved alternative method that detects duplicate vouchers"
+   ],
+   "condition": "Gaming device pays by voucher"
+  },
+  {
+   "id": "GLI-11:2.18.2",
+   "text_sha256": "7b1b5a0ed801d1a646f12fcc6a06f96d9193704b87f4fbff2645c218e2ca70f8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample vouchers showing items a) to k): casino/site ID, machine ID, date and time, alpha and numeric value, sequence number, validation number (on leading edge for paper), machine-readable code, 'duplicate' indication, voucher type ('no cash value' recommended for non-cashable), expiration"
+   ],
+   "condition": "Gaming device issues vouchers"
+  },
+  {
+   "id": "GLI-11:2.18.3",
+   "text_sha256": "20275ec03ea58c5bddaee413ed903daf9c40c5dce45fe8570b3baa26a3338b45",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Voucher-out log of the last 25 vouchers with numeric value, 24-hour time (hours and minutes), date (day, month, year) and validation number masked to the last 4 digits on display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.18.4",
+   "text_sha256": "7bd69ff5dc0305c1a69aa813c288093437e138abc36b8a3c0cde4afaee950197",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol transmission to the ticketing system for each voucher: numeric value, 24-hour time, date, gaming device asset number, validation number"
+   ],
+   "condition": "Gaming device pays the player by issuing a printed or virtual voucher"
+  },
+  {
+   "id": "GLI-11:2.18.5",
+   "text_sha256": "86820ab24b873650a009e95c371db1c4fded6dffeaeb8a8a860c24b8a0be735b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Offline voucher count limited to the voucher-out log capacity",
+    "No new validation numbers/seeds/keys requested until outstanding offline vouchers are communicated",
+    "New validation numbers/seeds/keys requested if the current list may be compromised",
+    "Seeds and keys never viewable on any display",
+    "Offline authentication identifier (hash or secure method of at least 128 bits) on the voucher, on the line after the validation number for paper vouchers; otherwise at most one voucher after communication loss"
+   ],
+   "condition": "Gaming device issues offline vouchers after a loss of communication with the validation system"
+  },
+  {
+   "id": "GLI-11:2.18.6",
+   "text_sha256": "da75adc0cae33885dc2a6d1a60c5bbfdd9072d83dcb8f9f85453dfce0e6af421",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing no credits are issued before the ticket validation system confirms voucher validity"
+   ],
+   "condition": "Gaming device accepts vouchers through a connected ticket validation system"
+  },
+  {
+   "id": "GLI-11:2.19.1",
+   "text_sha256": "d7c108db8cda335245197daba010a3334c445bd12abd06e2809244901381f203",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol conformance evidence, including protocol-based metering and remote verification of the critical control program where supported",
+    "Test that communications (other than disable commands) do not impair player interaction or screen access",
+    "Test that after program interruption, external communication waits until resumption and self-test complete"
+   ],
+   "condition": "Gaming device is designed to support communications with an on-line system"
+  },
+  {
+   "id": "GLI-11:2.19.2",
+   "text_sha256": "cc37ec18db75065d4428fe228a743c740188110df78b83c17ef3c3f3f1886f55",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that protected or sensitive communication data (validation numbers, secure PINs, player credentials, secure seeds and keys) is not viewable on any display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.19.3",
+   "text_sha256": "cdc7341e6e31f58a54c642f633b8de6d28b74d9106c3a407b0ed8115a958412f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol design and tests showing erroneous data or signals do not affect device integrity or operation"
+   ],
+   "condition": "Gaming device is capable of bidirectional communication with internal or external associated equipment"
+  },
+  {
+   "id": "GLI-11:2.20.1",
+   "text_sha256": "053560e0347294bef61e7dbc27002d7d0cf47658a2e94e261e6b82590d810a5c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.20.2",
+   "text_sha256": "446d3154966c74846463c68da8c3c5d8555a7135bae81282d0dbfe694ca598ce",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Network design showing the device is not directly connected and is isolated from the internet/public network (e.g., approved firewall)",
+    "Encryption of all data between the gaming network and internet/public network via VPN, SSL, IPS or regulator-approved method",
+    "Recommended: routine field audits of production network configuration (NOTE)"
+   ],
+   "condition": "Gaming device supports an internet connection or access to a public network"
+  },
+  {
+   "id": "GLI-11:2.21.1",
+   "text_sha256": "2e0b02fc31744af71be7126a1c31805340691ff52a6acc5fab516399b07dbd3e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:2.21.2",
+   "text_sha256": "0df1646aab2fa11209d3fafd63adab9356df665e3134ac52b9e2435789cbd019",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing the master console coordinates game play and display consistently across all player interfaces and meets applicable machine and game requirements"
+   ],
+   "condition": "Multi-player machine with a shared master console"
+  },
+  {
+   "id": "GLI-11:2.21.3",
+   "text_sha256": "0c36d98440b7b97f302aabf0ac185ad20f938df051ddde6e327ab9998b366d15",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Independent on-line monitoring of each player interface where supported",
+    "Each interface meets applicable requirements including identification and metering",
+    "Evidence one player's actions/results do not affect others unless game rules say so",
+    "Tests: malfunctioning or non-communicating interface goes unplayable with a tilt message; master console malfunction makes all interfaces unplayable with tilt messages",
+    "Method for players to know when the next game begins",
+    "Compatible software versions and consistent configuration across interfaces"
+   ],
+   "condition": "Multi-player machine"
+  },
+  {
+   "id": "GLI-11:2.22.1",
+   "text_sha256": "b06bb3e8338cf0e6af09b2bd79199f74ad000f3babeb52f9c600253fd2ca95dd",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Closed-loop control detecting jams, non-free spinning and manipulation, including outcome-affecting mis-index and final position error over half the smallest non-blank symbol width",
+    "Malfunction test: tilt, error message with reel number, credit acceptance disabled, alarm and/or tower light, on-line notification, no automatic clear",
+    "Artwork mounting verification mechanism (if applicable)",
+    "Alignment of winning combinations with paylines/pay indicators and unobstructed display assembly",
+    "Automatic re-spin to last valid position on re-entering play after positions are altered (door close, power restore, test mode exit, error clear)"
+   ],
+   "condition": "Machine uses mechanical or electro-mechanical devices to display game outcomes"
+  },
+  {
+   "id": "GLI-11:3.1.1",
+   "text_sha256": "82cb124e4f4f5e6a6951c37fa9e059493de8f10a574ab2e45effd4066a2a9fee",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.1",
+   "text_sha256": "606e2f802d8ba25f66d4e26623f7f854eee3e69eb0f290437e15ce4666836e02",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [],
+   "evidence_needed": [
+    "Source code for all core randomness, scaling, shuffling and other outcome-critical algorithms, for lab review (bias, implementation errors, malicious code, undisclosed switches or parameters)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.2",
+   "text_sha256": "6de0728d45396058c14108710524f476824a768bf209aa2e2fab25c884835ceb",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab tests final outcome output with tests it selects (e.g., chi-square, overlaps, coupon collector's, runs, interplay correlation, serial correlation, duplicates) evaluated collectively at a 99% confidence level",
+    "Description of each RNG usage so representative usages can be tested"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.3",
+   "text_sha256": "1b96b665beeae0f8a8f2fa2d4d2d643636a8bf5713b1868db4f88bb7036e8cea",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence each RNG selection is equally likely, or the final outcome conforms to the intended non-uniform distribution",
+    "Scaling, mapping and shuffling algorithms free of bias (discards allowed)",
+    "Distribution test results on final outcome output (e.g., Total Distribution test)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.4",
+   "text_sha256": "0cd6c4b8ec8a7bfe603b315825b63f8da55bea36acb33e812350a188dfaf74a8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG does not discard or modify selections based on previous selections except where intended by game design",
+    "Independence test results between draws and within a draw (e.g., serial/interplay correlation, runs tests)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.5",
+   "text_sha256": "c87529e04d92d30316432491a5876caa53a8923dbbafc9634ea763353cb674c9",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "RNG period analysis showing all outcomes are available on every draw with appropriate likelihood"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.2.6",
+   "text_sha256": "2875b6cd57adb266c36c6695eb3aa87e9c043b186e747f90f3aee660a1ed842a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG state is modified between every game (unless a cryptographic RNG is implemented)",
+    "If background cycling uses an RNG-determined discard count: a secondary, independent, asynchronous RNG",
+    "Re-seeding/entropy injection design that preserves distribution, independence and availability, using an event the player cannot predict or estimate"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.3.1",
+   "text_sha256": "01242a51c129dd531357ade2037d8b10692547b31bcb2d45369e9fdd109aa2da",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.3.2",
+   "text_sha256": "a801ab928cc317be846c7e5697b8371f02cd93d5047239d862ccb207089a01ff",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Seeding from an uncontrolled and unpredictable event",
+    "Evidence games will not synchronize even when powered on or booted simultaneously",
+    "Seed space sufficiently large to ensure independence of outcomes"
+   ],
+   "condition": "A software-based RNG is used"
+  },
+  {
+   "id": "GLI-11:3.4.1",
+   "text_sha256": "0fc7ca27debe16290a4d4cf41ad3c56523845b1b1f916fb9c109ff8d61803765",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.4.2",
+   "text_sha256": "52b2a01281b0b39aca0d59987de35acb7cf28e3ae983a0b2b4949696b92423fc",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Dynamic statistical monitoring of hardware RNG output",
+    "Test showing game play is disabled on detected malfunction or degradation"
+   ],
+   "condition": "A hardware-based RNG is used"
+  },
+  {
+   "id": "GLI-11:3.5.1",
+   "text_sha256": "739dbbd0e9fec64e5536a6e8746295d9d9f1c1635c2497158c99f0b207e82186",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of approved components that produce the random behaviour (e.g., balls, cards, card material) and controls preventing substitution with unapproved components",
+    "Note: devices that mechanically display a computer-RNG-selected outcome are tested as RNGs"
+   ],
+   "condition": "Game outcomes are generated by a mechanical RNG / physical randomness device"
+  },
+  {
+   "id": "GLI-11:3.5.2",
+   "text_sha256": "f3c88bf7cd076ac9b294dc89c7db2bc94e7f61453fc61b7c87dfd2115a7f273c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab collects at least 10,000 game outcomes (regulator may accept fewer or require more; certification states the amount)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.5.3",
+   "text_sha256": "b9c4fccd9f7284cf9bde484434abf0711366ffb2725783188c0be189958b7367",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Manufacturer's recommended setup and calibration procedure",
+    "Recommended replacement/servicing schedule for the device and components (cards, balls, etc.) during use"
+   ],
+   "condition": "Game outcomes are generated by a mechanical RNG / physical randomness device"
+  },
+  {
+   "id": "GLI-11:3.5.4",
+   "text_sha256": "e6a22ff70aef1100f4c5bba0ddf51ab7bf6c00a652a72b8cfbd81dce0e4f140e",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Material specifications showing mechanical pieces do not degrade over their intended lifespan",
+    "Manufacturer replacement schedule (the lab may recommend a stricter schedule or periodic inspection)"
+   ],
+   "condition": "Game outcomes are generated by a mechanical RNG / physical randomness device"
+  },
+  {
+   "id": "GLI-11:3.5.5",
+   "text_sha256": "d4d1cea969969ef8f18dc66e7e9942dfef8c5e0e7deb0212cd8892b26a7b11fe",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the player or operator cannot physically manipulate or influence outcome production except as intended by game design"
+   ],
+   "condition": "Game outcomes are generated by a mechanical RNG / physical randomness device"
+  },
+  {
+   "id": "GLI-11:3.6.1",
+   "text_sha256": "6fc8be9a636fc680206faefffbfc3ce9b35691dac6216f80e5143a23d97e6a4b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: cryptographic RNG requirements are optional unless the regulatory body requires them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:3.6.2",
+   "text_sha256": "d0943a1068e48cef2d699f2c9ba486897b7a5db14f332727b399c0598dc22423",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Recognized cryptographic algorithm making prediction of future values from past values computationally infeasible",
+    "Seeding that is not from a time value alone, gives distinct initial seeds even on simultaneous boot, and preserves cryptographic strength",
+    "Periodic state modification using external entropy"
+   ],
+   "condition": "A cryptographic RNG is implemented or required by the regulatory body"
+  },
+  {
+   "id": "GLI-11:4.1.1",
+   "text_sha256": "93490d1bde87a21627d5d9190740d3ebc70578140920fcc68c512c5a09b05398",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.2.1",
+   "text_sha256": "dcb508f4f2d48a8dec0ea0ab4bdb37de71bc8079da5f1f50c9e929c0e71b1eb1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.2.2",
+   "text_sha256": "38cd8ba5611256199b28c9439b6b7136d0f005483e820c289d3c80039ea3f239",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing resized or overlaid screens map displays and touch points accurately",
+    "Clear labels for all play- or outcome-affecting touch points/buttons, operating per game rules",
+    "Evidence of no hidden or undocumented touch points/buttons affecting play or outcome"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.2.3",
+   "text_sha256": "f6b5c56717a1392bf860d4945cd4b34ec8f186c0cd07bf4a49edcc2360577f77",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of simultaneous or sequential activation of player interaction devices showing no malfunction or results contrary to design intent"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.3.1",
+   "text_sha256": "47ef2e553c2d719680ea4a760a7c05ba56c3b71ac622e6c3c50c6054b25872e1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.3.2",
+   "text_sha256": "446b058bf62c9ac3dd8449cbfd0a90576642ac36609ed7ce903e153e9b242213",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game cycle definition: initiation on wager/bet or play action; free games, second-screen bonuses, player-choice games, additional wagers and secondary features (double-up/gamble) in one cycle; completion on final credit meter transfer or loss of all credits wagered"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.3.3",
+   "text_sha256": "77a32d3e2a1635c5223a4b5b4c0ff149468068f6c346159e7820a364a696c77a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing, whenever credits are available (except menu/help screens): credit balance, denomination, current bet and active wagers, wager options, last completed outcome, last amount won, and wager options in effect until the next game, wager change or cashout"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.3.4",
+   "text_sha256": "f1f3797c1c57d527c7efc5c901c7f6a2cac63f15a24daec75c43e4368a0967c2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing each wager and credits per wager, winning amount per wager and total, and each prize clearly associated with its wager (summary screen acceptable where needed)"
+   ],
+   "condition": "Game allows multiple, independent wagers to be applied simultaneously towards advertised awards"
+  },
+  {
+   "id": "GLI-11:4.3.5",
+   "text_sha256": "2d74dd61b51c6524f11378a1bacd5eafb5a2a35b11f3925accf0ef22f3c51402",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing summary of available paylines, lines wagered (number of lines sufficient), bet multiplier, clearly discernible winning paylines, and each winning line indicated in turn (or other intuitive method)"
+   ],
+   "condition": "Line games"
+  },
+  {
+   "id": "GLI-11:4.4.1",
+   "text_sha256": "ad63a21474637e9a582fa3d6847157759d139d9873020f391a03d64963583686",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Artwork, paytable and help screens that are complete, unambiguous and not misleading, explaining all player interaction devices for the same action",
+    "Help accessible without credits or a wager, describing unique features (extended play, free spins, double-up, autoplay, timers, symbol transformations, community bonuses)",
+    "Min/max/other wagers stated or deducible; paytable of all winning outcomes and payouts for all modifiers/wager options; award units (credits/currency) indicated",
+    "Advertised awards winnable from a single game or series, or criteria stated; changing award values displayed with modification criteria",
+    "Aural instructions also in writing; instructions in contrasting colour",
+    "Rules for prize payment, coinciding outcomes, scatter wins added to line wins, coinciding scatters, multiplier scope",
+    "Symbol rules: clear association, unambiguous names, shape retained, changes of function/appearance disclosed, location limitations disclosed; wild/substitute and scatter rules for all phases",
+    "Order of symbols and pay evaluation rules (direction, adjacent vs scatter); bet multiplier statement for linear pays or all wagers for non-linear pays",
+    "No 'upcoming win' advertising unless accurate and demonstrable or progress shown",
+    "Non-wager purchase options and value; restrictive features (play duration limits, maximum win values)",
+    "Recommended: 'Malfunction Voids all Pays' disclaimer"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.5.1",
+   "text_sha256": "48fa910fe2af6e9b9795e873d60883b9e66a14b2d96bbe3789885a523992499b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Help screen disclosure where a game gives an illusion of skill but the outcome is random",
+    "Code review showing no hidden code letting a player circumvent rules (intentional discovery features allowed)",
+    "Test that the final outcome is displayed long enough to verify (bypass option allowed)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.5.2",
+   "text_sha256": "9441f6e8c2994bb599c462473190161a6a05301fac34b33a41e3d60011b86468",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence event probabilities match the properties of the physical object",
+    "Independence between simulations of objects expected to be independent",
+    "Non-adaptive behaviour for memoryless objects unless disclosed"
+   ],
+   "condition": "Game uses a graphical representation or simulation of a physical object to determine game outcome"
+  },
+  {
+   "id": "GLI-11:4.5.3",
+   "text_sha256": "7a7b998ebb2c2e80f1f9cc39b3f0d0a88781c043ddff6f6f5952695105ec8f4b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the physics engine maintains consistent play behaviour and environment unless indicated in artwork",
+    "If the physics engine uses an RNG to impact outcome: compliance with the RNG requirements chapter"
+   ],
+   "condition": "Game utilizes a physics engine"
+  },
+  {
+   "id": "GLI-11:4.5.4",
+   "text_sha256": "c524cfc0f16d6dbf7e2bb449c13216a3ec41874604a31e6b44966dbae6575532",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Probability analysis showing the simulated game matches the live game probabilities (e.g., roulette with 0 and 00 at 1 in 38)"
+   ],
+   "condition": "Game is recognizable as a simulation of a live casino game, unless otherwise denoted in artwork"
+  },
+  {
+   "id": "GLI-11:4.5.5",
+   "text_sha256": "54abcaa012d9710f7d6bf9ea6c33bd617633248e56e11cce530e7ea9ead0ab0c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the probability of each chance event is constant for paid games unless denoted in the artwork"
+   ],
+   "condition": "Game incorporates a random event or element of chance that affects the outcome"
+  },
+  {
+   "id": "GLI-11:4.6.1",
+   "text_sha256": "006759bfbf453e4f2baef1ee9ceb36bca8f35622ba3fe45125d23364c39cba45",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.6.2",
+   "text_sha256": "5f03f34a432097b65c96c14db38c73db91de4cca81d5c89949c3f7d2c2b9cb5f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Cards drawn from a randomly shuffled deck at the start of each game/hand; pre-drawn replacement cards used sequentially and stored RNG values encrypted by a regulator-approved means",
+    "No return of removed cards or reshuffling except per game rules",
+    "Display of number of cards per deck and number of decks; card faces showing value and suit; distinguishable jokers/wild cards"
+   ],
+   "condition": "Game depicts cards being drawn from one or more decks"
+  },
+  {
+   "id": "GLI-11:4.6.3",
+   "text_sha256": "5980fd43573db95cbe323e2e89696615fe36c36aa54166a645f286e90ceab5fe",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork showing the poker variant and rules, wild card rules in help screens, clearly marked held/non-held cards (and recommended holds), and how to change card state"
+   ],
+   "condition": "Game simulates poker"
+  },
+  {
+   "id": "GLI-11:4.6.4",
+   "text_sha256": "7d9462357c70193c4f861dd45517d0de5436b0e23ca7551c4aabc93e7d6d363a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork explaining insurance, pair split rules (split aces, further splits, double after split), double-down limits, card draw limits and resulting winners, surrender, special rules",
+    "Display of each split hand's results and all available player options"
+   ],
+   "condition": "Game simulates blackjack"
+  },
+  {
+   "id": "GLI-11:4.6.5",
+   "text_sha256": "a478a9343645402f6f30bb10801bd056892abec6d34a84b015a39f4450ec58ac",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Balls drawn from a randomly mixed full pool; only applicable balls depicted; bonus balls from the original selection unless rules allow; no re-mix except per rules; all drawn balls displayed"
+   ],
+   "condition": "Game depicts balls being drawn from a pool"
+  },
+  {
+   "id": "GLI-11:4.6.6",
+   "text_sha256": "920422e5b7d0f02bf8b4a7efd481df38a9b30592c10bd34f319cf95c26e8cd04",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing player selections, drawn numbers, highlighted matches, special hits, spots selected and hits achieved",
+    "Rules for purchase of additional features, if any"
+   ],
+   "condition": "Game simulates keno, bingo or lottery"
+  },
+  {
+   "id": "GLI-11:4.6.7",
+   "text_sha256": "facad298ac094d2b8f692904649632b7fcc822b838fb81d507eacedd423b8f61",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Rules explaining wager selection, display of selected wagers, and clear display of each spin result"
+   ],
+   "condition": "Game simulates roulette"
+  },
+  {
+   "id": "GLI-11:4.6.8",
+   "text_sha256": "494edf01cf7806cbed44b1f866b96f5dc8031d3f9892330426bc6629b986e340",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing die face values, obvious up face after throws, and visible result of each die"
+   ],
+   "condition": "Game simulates dice"
+  },
+  {
+   "id": "GLI-11:4.6.9",
+   "text_sha256": "ce20034af1702e594512417ed34efef9d11c08298363c102017c379f13f36e11",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Unique appearance of each participant, unambiguous race results, finishing order shown where prizes involve non-winners, exotic wager rules and payouts explained"
+   ],
+   "condition": "Game simulates racing"
+  },
+  {
+   "id": "GLI-11:4.7.1",
+   "text_sha256": "5428866e146d568a4630aa7308ebdeb5e3218e92915a905131dc56be93bfb774",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Inventory of every RNG and each distinct implementation of an RNG within the game, for separate evaluation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.7.2",
+   "text_sha256": "2e56e9b6a28d623275d0ff38f1904c1802926c05e6416aa9e80d5366d38a5b1e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence chance events are determined only by approved RNG values",
+    "No limiting of available outcomes except by design; no adaptive modifying or discarding of RNG outcomes",
+    "No 'near miss' secondary decisions substituting the displayed outcome",
+    "Independence of chance events: no bonus likelihood adjustment based on prize history, no RTP adaptation to past payouts",
+    "Evidence associated equipment does not influence the RNG or selection process unless authorized"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.8.1",
+   "text_sha256": "b55bbaab5bb61a06e8a5fe2064406b253be20414f524a99a04d93e4bb7ab8f26",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "PAR sheet showing theoretical payout of at least 75% over the game lifetime for every wagering configuration (bet level, line configuration)",
+    "Skill-affected games: RTP calculated using optimal play",
+    "External progressives, bonus systems and merchandise excluded unless required for operation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.8.2",
+   "text_sha256": "bee34a1d438f099302baa7dcf05f09247c041987ea35e028ecdb3056f30e7c82",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Odds analysis showing each advertised chance-based award (credit prize, multiplier, bonus entry) occurs at least once in 100 million games for all eligible wager categories, or artwork prominently displaying the actual odds"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.8.3",
+   "text_sha256": "a91a553ad14364277d444a50983951144a8479f3dc213bec5addd3fe733a68fb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game display explaining limitations on prize amounts in lieu of merchandise, annuities or payment plans"
+   ],
+   "condition": "Game offers prizes as merchandise, annuities or payment plans"
+  },
+  {
+   "id": "GLI-11:4.9.1",
+   "text_sha256": "c3448b9e96f2fa91dae50766b5ac48bc06044895df8bb98ccb926db1382cf136",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of status towards the next non-random bonus trigger and of achievements needed versus collected",
+    "Held reels/cards/symbols clearly indicated with hold-change method explained",
+    "Probability of like events/symbols not deteriorating over accrual unless disclosed",
+    "Clear bonus/feature mode indication and spin counter (initial and remaining, or played)"
+   ],
+   "condition": "Game offers a bonus/feature game"
+  },
+  {
+   "id": "GLI-11:4.9.2",
+   "text_sha256": "beb347e8d3195db4d2d2a4befbbec819e7093c27ed45e13979295eb8ea7023d1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence no automatic selection/initiation unless: player acknowledges auto-initiate, single-choice bonus auto-starts after at least 2 minutes, or community play with time remaining shown",
+    "Artwork explaining the automatic initiation/selection mechanism"
+   ],
+   "condition": "Bonus/feature game requires player selection or interaction"
+  },
+  {
+   "id": "GLI-11:4.9.3",
+   "text_sha256": "46490094d497540aeb92aaf60e29c3065f54ddb4129eaed858fc03968f6329a3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Means to wager temporary win meter credits or add money when credit balance is insufficient",
+    "Transfer of all temporary win meter credits to the credit meter on completion",
+    "Option not to participate"
+   ],
+   "condition": "Bonus/feature game requires extra credits to be wagered and winnings accumulate on a temporary win meter"
+  },
+  {
+   "id": "GLI-11:4.10.1",
+   "text_sha256": "0916cf4f3c7ab03e668cbc314d276f45f15ae46e72b7e424400bd7ce27a4ab2b",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Display of all relevant bonus details (line wins, free spins, multipliers, eligibility, rules, meters)",
+    "Secure, player-inaccessible configuration changes, blocked during timed eligibility or an active bonus",
+    "Communication loss / malfunction test: tilt, unplayable, error requiring operator intervention",
+    "Bonus completion after recovery, or a disclosed equivalent prize calculation",
+    "Recall of the full bonus sequence for at least the last 10 bonus games"
+   ],
+   "condition": "Gaming device software is supported by an external bonus device using an independent RNG"
+  },
+  {
+   "id": "GLI-11:4.11.1",
+   "text_sha256": "220c3c096c6ffd4252110d83ff9db90c6382e50be80cdccb8022c29af56cdf49",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Double-up instructions disclosed and accessible without committing",
+    "Entry only after a winning base game, with player choice to participate",
+    "Theoretical return of 100%",
+    "Maximum number of gambles or prize limit disclosed",
+    "Only primary game winnings may be wagered (not credit meter)",
+    "Reason shown for automatic discontinuation; unavailable conditions specified",
+    "Multiplier choices, payouts and selected multiplier clearly shown"
+   ],
+   "condition": "Game offers a double-up or gamble feature"
+  },
+  {
+   "id": "GLI-11:4.12.1",
+   "text_sha256": "2cf8c532752e1258aa2e43eb1d3182e3f919cd197d094d94647bc2f645047f0c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.12.2",
+   "text_sha256": "e62710b6f3c6ba2b95d697833a2a7371274ad92b1e5288cf234fb88b5b41268f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Artwork showing minimum (if non-zero) and maximum mystery award amounts and any conditions such as dependence on credits wagered"
+   ],
+   "condition": "Game offers a mystery award"
+  },
+  {
+   "id": "GLI-11:4.13.1",
+   "text_sha256": "deb7bd5b33ebc9473feb0245c35a76178a93231499cab05befcffd8340c6fead",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.13.2",
+   "text_sha256": "3ca78c394d61be1a73e3a722d4cddd21b80fcbd25d9d3371fd512b6c3e339e6d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Explanation of game selection method and list of all available games; current game always indicated",
+    "Return to menu before wagering unless selection is disclosed as unchangeable",
+    "No new game until the current cycle, meters and history complete (unless orderly termination); per-game metering and limits for simultaneous play",
+    "Game set/paytable changes only by a secure certified method (identifiers allowed), with NV clear per 'Configuration Settings' unless prior paytable data is retained",
+    "No game set/paytable changes with credits on the meter or a game in progress, except controlled protocol features or logged and disclosed identifiers"
+   ],
+   "condition": "Multi-game gaming device"
+  },
+  {
+   "id": "GLI-11:4.14.1",
+   "text_sha256": "e36baabe0a8df63534851b701852a0d95aee86b98c3eb67d8512783e3dcd9cbb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the entire inserted amount is posted and fractional credits displayed, or a voucher issued for partial credits",
+    "If fractional credits are stored: credit meter in local currency, or timely player notice of stored fractional credits"
+   ],
+   "condition": "Gaming device supports tokenization"
+  },
+  {
+   "id": "GLI-11:4.14.2",
+   "text_sha256": "0d808eeee665b22f7a878cd7e40de0eb0935b067854c495f136c2d2069614a3e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing the fractional (residual) credit amount is made available when the truncated credit balance is zero"
+   ],
+   "condition": "Local currency amount is not an even multiple of the denomination, or the credit amount has a fractional value"
+  },
+  {
+   "id": "GLI-11:4.14.3",
+   "text_sha256": "489040715c5d24e3e3989f58ae0532d6ee2cb7fc98490d8c9c32a956fbe0b45a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Metering: residual credits wagered added to Coin-In; wins credited or dispensed and added to Coin-Out; losses remove residual credits; cash-out updates meters",
+    "Theoretical return of at least 75% over the game life",
+    "Clear display of options and option to exit back to the previous game mode",
+    "Last game recall shows the result or enough information to derive it"
+   ],
+   "condition": "A residual credit removal feature is implemented"
+  },
+  {
+   "id": "GLI-11:4.15.1",
+   "text_sha256": "83b6e0ba8c0a8470278a47d957e8719156f2ffe15de7ed6e6378b6215dab6de2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Interruption tests showing recovery to the state immediately before interruption, or a completed-game state with history and meters reflecting completion where no player input is needed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.15.2",
+   "text_sha256": "f9b267dd620b87fb9494f07cda6a17b4910301b1c91e9c05ced1ccc05620beae",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing the default base game display after NV memory reset and on entering play from a menu/game chooser does not show the highest advertised award"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.16.1",
+   "text_sha256": "552ddbc529b784f3253ef715b1867a805750e85db750ca5caadf5cd4ff52798a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that a single game cycle award above a configured jurisdictional/taxation limit ceases play, displays a message and requires attendant intervention",
+    "If a taxable winnings meter is used: no direct wagers from it, and lock-up still applies when collected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.17.1",
+   "text_sha256": "4366d3fb4a0e0268b8adb5a9d82dac660d25ca9b4656dea9915916635fdea87c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Entry to test/diagnostic mode only by secure means not accessible to the player",
+    "Credit-related tests completed before normal play resumes",
+    "Clear indication of test mode",
+    "Return to original state on exit and automatic clearing of test credits"
+   ],
+   "condition": "Test/diagnostic mode is supported"
+  },
+  {
+   "id": "GLI-11:4.17.2",
+   "text_sha256": "989c2b6221523ec33445e777b1833195e19cc24cfa958d0333d4747f8dfa1231",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing attract mode starts only when idle with no credits, reflects an available configuration, and ends on door open, player input or credit acceptance"
+   ],
+   "condition": "Gaming device supports an attract mode"
+  },
+  {
+   "id": "GLI-11:4.17.3",
+   "text_sha256": "88f8367b2bd682d4ce77fd46cce94afeb79c801e0cc14365a5dbcea40fe4a180",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Free play accurately represents paid game odds",
+    "Not selectable with credits on the device; prominently indicated when active",
+    "Does not increment the credit meter or accounting meters (dedicated, labelled meters allowed)",
+    "Exits when credits are added, on player request or at conclusion, returning to the previous state"
+   ],
+   "condition": "Gaming device supports a free play mode"
+  },
+  {
+   "id": "GLI-11:4.17.4",
+   "text_sha256": "a812d29ffd744c1dbb8264347ef7efaa883e09c82e8ee7627da5c123da3b85e3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Jurisdictional program setting that securely enables/disables autoplay",
+    "Player-defined thresholds (wager, number of autoplays, total) enforced for the duration, with autoplays remaining/used displayed and automatic end at threshold",
+    "Option to stop at the end of the current game cycle",
+    "Player options default to manual play"
+   ],
+   "condition": "Gaming device supports an autoplay mode"
+  },
+  {
+   "id": "GLI-11:4.18.1",
+   "text_sha256": "40f75b470d01c92695dafa9a13f4933f1b38aaf074c85b1e344efaa5f238796e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of at least the last 10 games via an external key-switch or other secure method not available to the player"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.18.2",
+   "text_sha256": "ad76d5dbcb1ac8f850444e9dad52b7b69284cff57dba52c0f3cdb78dc8477cd4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall screens allowing full reconstruction with items a) to l): date/time, denomination (multi-denom), final outcome display, credit meter at start and/or end, non-wager purchases, paytable ID, total wagered, total won, total collected, player choice results, intermediate phases (double-up, residual credit removal, bonus), progressive award indication"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.18.3",
+   "text_sha256": "71870e6d10b38d6ba7ac79d8cb98cd3f6afae25a4bd62b9ed01365dfb43a67c1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall showing at least the last 50 events of completed bonus games, each with its outcome whether win or loss"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.19.1",
+   "text_sha256": "74564cf264f58eb5ed18045d88ad14040ff72d2572eeb13f4b6bf64994e151c2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.19.2",
+   "text_sha256": "62cd8598c7ce3fc448c4131c177482048feb9ff842852f8863ecc35ccb426e44",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence tournament hardware meets the Machine Requirements",
+    "Similar hardware and electronics across all devices in a tournament, unless disclosed"
+   ],
+   "condition": "Gaming device hardware supports tournament play"
+  },
+  {
+   "id": "GLI-11:4.19.3",
+   "text_sha256": "3626ccfe4222e8a3f6597e32d3b6a8d243332ae900034f2df35889d1bf0fc9bf",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Certified tournament mode program",
+    "Similar software and configuration across all devices in a tournament, unless disclosed",
+    "If configurable: enabled only by a regulator-approved controlled method with operator intervention, defaulting to disabled"
+   ],
+   "condition": "Gaming device supports tournament mode play"
+  },
+  {
+   "id": "GLI-11:4.19.4",
+   "text_sha256": "a2912f75ae9d58994dac86a1ab5a391a46dc715959c46cada18d781a339d93c5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Disclosure of entry and advancement conditions",
+    "Prominent tournament mode message; remaining-time timer (or duration/event-based conditions disclosed)",
+    "Tournament-specific information including prizes and distribution of funds for multiple awards",
+    "Display of player rankings and winner notification at conclusion"
+   ],
+   "condition": "Gaming device supports tournament play"
+  },
+  {
+   "id": "GLI-11:4.19.5",
+   "text_sha256": "3dd3bf0b0be5f8c469de0c49f20d5c8d5b6bdaa61df97f318f134e9601bf515b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Credit acceptance devices disabled and no payments issued; tournament credits with no cash value (score vouchers allowed)",
+    "No accounting meter increments except tournament-only meters; tournament accounting not sent to the on-line system unless stored separately",
+    "Tournament recall clearly indicated and not overwriting non-tournament history"
+   ],
+   "condition": "Gaming device offers out-of-revenue tournament play"
+  },
+  {
+   "id": "GLI-11:4.19.6",
+   "text_sha256": "c14e73eccc856b5bd6a8e894a3471f51f069b0dfa0edd30fede6dd0097c76d8d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Cash/currency allowed on the device per tournament rules",
+    "Electronic meters incremented during play and reported to the on-line system where supported",
+    "Recall of tournament play clearly indicated and not overwriting non-tournament history"
+   ],
+   "condition": "Gaming device supports in-revenue tournament play"
+  },
+  {
+   "id": "GLI-11:4.19.7",
+   "text_sha256": "8df23cc9423016c26cd2bf65a48f662b3ff340f6bb99140128a033174453db71",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player opt-in choice, with completion of the non-tournament game before entering (unless simultaneous modes are supported)",
+    "Error or handpay conditions cleared before entering tournament mode",
+    "Return to the original state on exit and automatic clearing of displayed tournament meters"
+   ],
+   "condition": "Gaming device supports remotely controlled tournament play"
+  },
+  {
+   "id": "GLI-11:4.20.1",
+   "text_sha256": "4004d68382b7bf76e28cdb3a425f84233c37430eea12796a6767886ab942d9b5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the standard does not classify skill games; classification is up to the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.20.2",
+   "text_sha256": "28ad646532f51b07d69a3e57a770a32ec60134d4a4b1a37c573f4ec9392774d0",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the game meets 'Game Information and Rules of Play', 'Information to be Displayed' and 'Game Fairness' plus section 4.20 supplements"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-11:4.20.3",
+   "text_sha256": "a3d434321bd1bfb4ae5c4e78c99a402aadd346aa465df0e82fd15ee0f9dfa9a4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Prominent pre-wager disclosure that the outcome is affected by player skill"
+   ],
+   "condition": "Game with skill where style or method of play could bring the return below 75% (not traditional casino games)"
+  },
+  {
+   "id": "GLI-11:4.20.4",
+   "text_sha256": "71d90af572292265171d5457e8c973905385eb4ad2f3274d670ebba61e80ef5c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description to all players of the PVP advantage feature and the advantage it offers",
+    "Disclosure of how to obtain it, including any required wager",
+    "Pre-play information enabling an informed decision to compete"
+   ],
+   "condition": "Game with skill contains a player versus player advantage feature"
+  },
+  {
+   "id": "GLI-11:4.20.5",
+   "text_sha256": "1af63c7cc077d13098717e7b813efbe24a4482408b8d830733857396e1e39587",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Clear and prominent disclosure when a virtual opponent participates",
+    "Evidence the virtual opponent does not use the live player's privileged information unless disclosed"
+   ],
+   "condition": "Game with skill offers a virtual opponent"
+  },
+  {
+   "id": "GLI-11:4.20.6",
+   "text_sha256": "f5d96a83f9cf11b60c499263d90efceb38236c750a64d79e01c117cf05152273",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence no outcome-related function changes during play unless disclosed",
+    "Prominent artwork notice when paytables or rules change between games (e.g., via identifier)"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-11:4.20.7",
+   "text_sha256": "ce6f63ae3b61e314c393c760c201a178dbbe1763873c3080f8bd80e75fd1313a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure on-demand examination of actual return percentage via device metering/accounting and/or secure communications with an external system"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-11:4.20.8",
+   "text_sha256": "0d1a7a168c72411d9e906b6404efba308acc899be7c9d7e67580ce7bb1c505d5",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence each advertised skill-based award is achievable",
+    "For awards with an element of chance: odds of at least once in 100 million games, or actual odds prominently displayed"
+   ],
+   "condition": "Game with skill offers advertised skill-based awards"
+  },
+  {
+   "id": "GLI-11:4.20.9",
+   "text_sha256": "1be9e72040bbc990ed931798498ab1327adc536ef551a65db5127c8136bfd5d4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the advice feature and selectable options",
+    "Cost and benefit disclosure for purchased advice",
+    "Accurate, non-misleading advice reflecting rules (rule changes disclosed before acceptance)",
+    "Protection of the 'information store' (e.g., answers database) against tampering",
+    "Player choice to accept advice (unless only option)",
+    "Consistent advice not adapting to disadvantage the player",
+    "Recommended: secure option to enable/disable player advice"
+   ],
+   "condition": "Game with skill supports a player advice feature"
+  },
+  {
+   "id": "GLI-11:4.20.10",
+   "text_sha256": "d047408f775614c95197cd66fc4f63d6a5dec216c9f810eae548d276ede4c59d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Clear instructions on the purpose, usage and effect of each unique peripheral (joysticks, controllers, cameras, motion/image sensors, accelerometers, etc.)"
+   ],
+   "condition": "Unique peripherals are employed to support skill"
+  },
+  {
+   "id": "GLI-11:4.20.11",
+   "text_sha256": "3ebb9777dfb1020ede00c229effd3bbe8b8555bb363de244b79d26760ba96151",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall sufficient to reconstruct the last 10 gaming sessions per 'Last Play Information Required' (text, logs, video, screen captures or flight recorder)",
+    "Recall reflects any player advice offered"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-11:4.20.12",
+   "text_sha256": "2a4d5891910a3298cccc22d417b4deed867debf00d094acb58c534c6d1678ea6",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Interruption test showing recovery to the pre-interruption state, or artwork disclosing superseding recovery terms before play"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-11:4.21.1",
+   "text_sha256": "f06048309055df7b9fbfedaabd242612518dd6273348c403f995b929d8b233e8",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.21.2",
+   "text_sha256": "6091ca86cb77b079b983323f5bdef013fff9c3d3b7fdb34001c50c36d44430f9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Restoration of previously earned thresholds using the associated attribute",
+    "Help screens describing each persistence feature, threshold requirements and how thresholds are restored (login/password, ticket, etc.)",
+    "Player notification each time a threshold is achieved"
+   ],
+   "condition": "Gaming device participates in a persistence game"
+  },
+  {
+   "id": "GLI-11:4.21.3",
+   "text_sha256": "bd57c589d1d4e49a2ce6bdb3139243bb16a051773f1db9f559229da275a9f3a2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Pre-wager display of save-point prizes (all possible payouts for random awards)",
+    "Notification when a save point is reached",
+    "Display of rule or award changes across levels",
+    "Indication of any limitation or expiration of saved data"
+   ],
+   "condition": "Persistence game uses play from save"
+  },
+  {
+   "id": "GLI-11:4.21.4",
+   "text_sha256": "e203d2acf0d56d37a961e10951c28db9e15abc48abc4e8d3603770a01668e0c4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication loss / controller malfunction tests: tilt and unplayable if the controller stores critical data (else continue), with player informed that persistence play is disabled",
+    "Resume from point of interruption on recovery, or independent continuation with thresholds received beforehand and clear notice of independent operation"
+   ],
+   "condition": "Gaming device supports persistence game play"
+  },
+  {
+   "id": "GLI-11:4.22.1",
+   "text_sha256": "7fb6068a92fafe2698e73b102dbe1e9c80b2f6b6896a174e225b763796a2a579",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.22.2",
+   "text_sha256": "92e44764bf4a50abb7d8a96a0bb0e2ffa0604861aa1a8b30648831fc71af313c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Controller error test showing all participating devices disabled, or an option to wait or play a non-community bonus with comparable return",
+    "Clear error/tilt message on each device and any shared display"
+   ],
+   "condition": "Gaming device participates in community bonus games with a controller"
+  },
+  {
+   "id": "GLI-11:4.22.3",
+   "text_sha256": "ccdc14221b937bc9e892c9a81939299509acbbcc689d06ac5ef1347ca3984b81",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication loss test: tilt and unplayable with player informed",
+    "Resume from point of interruption on restore, or independent continuation if the award was received beforehand, with clear notice of independent operation"
+   ],
+   "condition": "Gaming device is connected to a community bonus game controller"
+  },
+  {
+   "id": "GLI-11:4.22.4",
+   "text_sha256": "fc299fc01f8ff73814d499ec4a09adfbe18d37ea12b64f5f5097f8ceec3d0da7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of outcomes for at least the last 10 community bonus events (device and/or controller)"
+   ],
+   "condition": "Gaming device participates in community bonus games"
+  },
+  {
+   "id": "GLI-11:4.23.1",
+   "text_sha256": "5df17ed4b9485b4b1fd98010ccd2cf34b654e18a8ac585345e645a093c9f8c4f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: virtual event wagering on RNG-based simulations; not live event wagering"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:4.23.2",
+   "text_sha256": "0ba9f9b94a8f01bcc32e0799200e5ce28dd2ef43a1786a1794773b17c8e71980",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG meets the RNG chapter and 'Game Outcome Using a Random Number Generator'",
+    "Outcome cannot be ascertained before the event commences",
+    "No post-commencement changes to chance elements other than player decisions"
+   ],
+   "condition": "Gaming device offers virtual event wagering"
+  },
+  {
+   "id": "GLI-11:4.23.3",
+   "text_sha256": "38413868a4b8a795214f90abf52f10ccd31ffc51ba2d7b49f050ba82e655fa7a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Pre-wager information on all events and wager types and betting options",
+    "Statistics that do not misrepresent virtual participants",
+    "Wager countdown for scheduled events with no wagers after it expires (in-play allowed)",
+    "Explanation of parlay combinations",
+    "Wager acceptance indication and confirmation with wager details",
+    "Artwork stating whether odds are locked in or dynamic; rules for winning wagers and ties"
+   ],
+   "condition": "Gaming device offers virtual event wagering"
+  },
+  {
+   "id": "GLI-11:5.1.1",
+   "text_sha256": "39edccc55bf0f2446adb8556f7bc99731a702895385372881d63ab5c26fa7f90",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.2.1",
+   "text_sha256": "169e179882081fcaf7b4a28bd0f547305c58a40b8595535d8e64e87a305cde99",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Credit meter visible whenever a wager or cashout is possible or the meter changes",
+    "Display in credits or local currency showing all available value (except menu/help screens), with clear indication when toggling",
+    "Displayed unless a tilt or malfunction prevents it",
+    "Any option to hide the credit meter securely configurable and defaulting to disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.2.2",
+   "text_sha256": "2f5e43a651d4692aabfde5633fd232bc409e9f488548e823b03c469e651c6be5",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing every prize is added to the credit meter at game end, except handpays or merchandise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.2.3",
+   "text_sha256": "6536761d7cbfa0036af89aca73f66301f61d5831625d39e0824e575d7a7216b6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing credits wagered or committed are immediately subtracted from the credit meter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.2.4",
+   "text_sha256": "e37181bce2155b0143ba2935f937bae5f63137103eb286b2e6d134e7c1cdd51b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence one of: credit meter in local currency, progressive incremented in whole credits, or proper non-misleading currency-to-credit conversion on transfer"
+   ],
+   "condition": "Progressive awards are added to the credit meter"
+  },
+  {
+   "id": "GLI-11:5.3.1",
+   "text_sha256": "47d9e49fd63fbec6a2b0ea97f5994e0ace372c15ec053564eb38ac2ca339c258",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Collect meter displayed on cashout (unless tilt/malfunction or informational screen)",
+    "Test showing collected credits are subtracted from the credit meter and added to the collect meter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.4.1",
+   "text_sha256": "f60832b5614545bdce1556e09a00d1947c30ce66ee776f9dcb723c09dd313749",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Meter implementation of at least 10 digits (8 dollars + 2 cents where used), in denomination credits or currency (currency for multi-denomination), rolling over to zero, clearly labelled",
+    "Each supported accounting meter a) to z) (Coin In, Coin Out, Coin Drop, Attendant Paid Jackpots, Attendant Paid Cancelled Credits, Physical Coin In/Out, Bill In, Voucher In/Out, EFT In, WAT In/Out, NCEP In/Out, CEP In/Out, Cashable Promotional Credit Wagered, Coupon Promotion In/Out, Machine/Attendant Paid External Bonus, Machine/Attendant Paid Progressive, Non-Wager Purchase, Other Meters)",
+    "Coin In excludes intermediate winnings (e.g., double-up)",
+    "Where theoretical payback differs by more than 4 percent between wager categories: per-category coin in and payback, plus weighted average payback",
+    "Note: meters for unsupported functionality are not required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.4.2",
+   "text_sha256": "419c3ac1afc4a33c1601e8afc10b587d8baf742b0fefc22f023f50332c98d194",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Occurrence meters of at least 8 digits, clearly labelled",
+    "Games played since power reset, external door close and NV memory clear",
+    "External door and stacker door open counts since last NV clear (with power)",
+    "Occurrence count for each progressive level",
+    "Per-denomination bill counts and vouchers/coupons accepted count",
+    "Note: meters for unsupported functionality are not required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.5.1",
+   "text_sha256": "11434dd06120b5b18e77cd021460c6100e4ee85cf79e561fa61710f962f7df84",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Paytable-specific Credits Bet and Credits Won meters per game, recording primary game amounts even when a double-up is lost",
+    "Recommended: paytable-specific Games Played meter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-11:5.6.1",
+   "text_sha256": "726c4da0fb044fcd671b8ce46915c316cad005f8d1bcce3e9966794ef438900c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Meters per double-up/gamble type for amount wagered, amount won, games played and games won, incrementing on each conclusion"
+   ],
+   "condition": "Game offers a double-up or gamble feature"
+  }
+ ]
+}

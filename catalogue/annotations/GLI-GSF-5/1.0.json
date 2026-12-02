@@ -1,0 +1,1279 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-GSF-5",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-GSF-5:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.1",
+   "text_sha256": "15587e8dcb9487c62c013da3ba0ffd3794287018ef2ee400806c7caf8663733b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: additional GIS Controls for online gaming GPEs; evaluated as a companion to GLI-GSF-1 (not covered by this tool)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.2",
+   "text_sha256": "086f91a71d0c55f0c90abe1764f1d7c5a3f10165d42c993f6a56a6ec10e20145",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "NOTE: entities making up the Gaming Enterprise must agree on responsibility for each GIS Control"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.3",
+   "text_sha256": "7dc637c08379f5fa72dd8019657babf7e68941d8e7b1f8bc10c59786465e7046",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.4",
+   "text_sha256": "93c29c686e4e71cd7cf1dd7a6df5dc5c25877a0f4aca8551461ebd3053397eff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.5",
+   "text_sha256": "41109f02eb6c758fbbe6743c7407c57316388a407666bb40fd7bfb25e9c12982",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Clearly defined and documented GIS framework established and upheld for online gaming"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.6",
+   "text_sha256": "21c95ad7dc9cf88e685a16225fb833aec4d4c0879c24780f41856f5dd95d577d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:1.7",
+   "text_sha256": "992585c253d6beaa00d7ec2b785a711745fa8e04aee51c09d39a26871b29793e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Check which parts of GLI-GSF-5 the Regulatory Body has adopted"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.1",
+   "text_sha256": "2778c13eed5a28453d160c7e241f580128616ff6f370e1e9b957345a1f1e0e28",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.2",
+   "text_sha256": "51950bbb55f9781d1cb0ef643365cb5a09318859520fc89821d42443d6a455a8",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Expect assessment by interview, examination and testing: make personnel, documentation and systems available"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.3",
+   "text_sha256": "ded0c93a732f4ce871ba486a5e0a3b1fe9fb674a727e620157b0daf664c0c3bc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Also identify applicable GLI-GSF-1 Appendix controls and any regulator-required controls (not covered by this tool)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.4",
+   "text_sha256": "1040e7813d6b4fc11d7be544001f5a377fcdb59028eb0ce9dea3e08a4ea036dc",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "OGIS Controls Audits performed by an ISF at the GLI-GSF-1 'Audit Frequency' (frequency not stated in this module)",
+    "Records of any additional audits requested for critical changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.5",
+   "text_sha256": "a40b3a960fc95a2af972560cc32a5bf6e135f1930946819c9df1d6a881990601",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "OGIS Controls Audit report meeting GLI-GSF-1 'Audit Reports' requirements (not stated in this module)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.6",
+   "text_sha256": "41c5cc9c78f6e62e8b4b1e8f0cf28a39310dc47741a22c3c651d424b4db0c685",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Remediation plan and risk mitigation plans with actions and schedule, provided to the Regulatory Body (and the ISF if required by the Regulatory Body)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:2.7",
+   "text_sha256": "0b8fb48d5e43578cdc3a6b0c4ab0c3222f6e9ba5eaf032043f6b65587e8da90d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the ISF individuals meet the GLI-GSF-1 ISF qualifications (unless otherwise specified by the Regulatory Body)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:Appendix",
+   "text_sha256": "7233cc615cdd02a7fdd849b4dc734dc38e415c0e7a9762704790b6b22dccb3c2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Applies in addition to GLI-GSF-1 Common GIS Controls for GIG3 Gaming Enterprises"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.1.1",
+   "text_sha256": "64937f5c1586259404725eae6b66d2a16525f2c96524e7168a2d0da573e7cc70",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Signature verification procedure run upon installation/update of any Critical Control Program, upon power-up or recovery from shutdown, at a minimum once every 24 hours, and on demand",
+    "Verification records showing those executions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.1.2",
+   "text_sha256": "eb54330776da07249e492260fa345431ed839343023562e0648d212e828347ea",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Procedure comparing current Critical Control Program signatures against signatures of the current approved versions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.2.1",
+   "text_sha256": "ec613af3318f2ffb0e1be171c998ef2cad397b39da6cd614b8aaaddbd8ac54b7",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Verification audit log of signature verification output",
+    "Evidence the log is included in sensitive data recovered after disaster or equipment/software failure (backup/DR plan)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.2.2",
+   "text_sha256": "b79f54da8b685397c7645f90536d6a893849f46111c3506afaba0accc0448c5a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Log entries with date/time, each verified Critical Control Program, expected and generated signatures with any error/mismatch, and initiating user account ID for on-demand runs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.2.3",
+   "text_sha256": "6da93099367a4387bae2ec4f908550066f0648eaa02a6ec0d68a1a980ac82325",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Regulatory Body access to the verification audit log in a format permitting analysis of each verification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.3.1",
+   "text_sha256": "e5350113248ef75a09c9ad072617361c380b97e9914bd8f243de150b20cda78f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Test/records showing a signature verification failure generates a notification to the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-1.3.2",
+   "text_sha256": "6aa091009778634c2cb8d4ad2deed1071ca2449593fdc4e6f315730eb332d6cc",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Reports to the Regulatory Body of signature verification failures and corrective actions, made without undue delay"
+   ],
+   "condition": "The Regulatory Body requires reporting of signature verification failures"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.1.1",
+   "text_sha256": "bd0bb62989d628318efdec96c19cbef8556d0049571008e1de1f12b8b705697c",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "MFA enforcement supported for all privileged accounts (administrative, operational, system, support) on Back Office Administration Applications, where possible"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.1.2",
+   "text_sha256": "9c6627044876ac73d2f2f75913d8c1fdf1ea2b22f2af82e0da79d904e68922fd",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "MFA configuration using at least two distinct authentication factors (e.g. password and hardware token)"
+   ],
+   "condition": "MFA is enforced"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.1.3",
+   "text_sha256": "a30e12b3461028834258e84744431a54e96f42ef7f07291e993a3077db26ced8",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Compensating controls for those privileged accounts: strong authentication, privileged account management, conditional access, extra monitoring"
+   ],
+   "condition": "MFA cannot be implemented for a privileged account (e.g. service accounts)"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2.1",
+   "text_sha256": "693f2f61ecd5f0e685bb18a46906dd24bb374798956504311d5316bf34547d29",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Controls, monitoring and logs of all vendor access (remote or on-site) to Back Office Administration Applications, managed by the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2.2",
+   "text_sha256": "63b624db1fcecd33d28f41cd902a1659d5b8963dde7becaac40af71ed0aef05c",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence vendor access is temporary, as-needed and over secure communication channels"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2.3",
+   "text_sha256": "0992b22c70d5476aecd30ece3a523befc07f3b90b2862b9cc2021e963e3a833a",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Complete, auditable logs of vendor activities during access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2.4",
+   "text_sha256": "6db05cd49fb25e10ea721ed63bb4085c33a1b98c1ae8c3acbe2bd3ebcb502bdd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented records of all additions, modifications and removals of vendor access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.2.5",
+   "text_sha256": "4007839a829270d8b0fdb27847258830093378eb270ca8cca9d19401a4acac3b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Mechanism to immediately revoke vendor access in a GIS incident, and test of it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.3.1",
+   "text_sha256": "7b6837eaa4f9ac018527c2dd74dbd6013effd4503a81741c447546b376c0887b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "RBAC in Back Office Administration Applications based on job responsibilities",
+    "Documented and recorded RBAC changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.3.2",
+   "text_sha256": "489e6c1bbe2a1371b91a85a8e32dfaf15df3a064a15fec31c9539a0a349355d5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Access reviews showing users hold only minimum permissions needed (least privilege)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.3.3",
+   "text_sha256": "b7b7998b6da7b477d0a788878fe5dc4f42adb5e1c305572e4ac6652410020591",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that the same individual cannot perform conflicting tasks (e.g. initiate and approve transactions)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.4.1",
+   "text_sha256": "46b543103e54d45d9fac00400d8c5d86ccaf5ebd2b9a999f8e75046464bf3887",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "At least one of IP whitelisting, firewalls, network segmentation or secure VPN restricting back office access to trusted networks",
+    "Public networks and untrusted devices explicitly denied; other traffic implicitly denied",
+    "If zero trust is used: continuous verification of users and devices",
+    "Documented compensating controls where these are not feasible due to product configuration"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.4.2",
+   "text_sha256": "9132a7767566f208d097abbf01eafa17d62a8d7d976babaea6f9403f64471a0b",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Records of regular review and update of network access controls"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.5.1",
+   "text_sha256": "8b3bf887fb911688c6e15299de834ef89ca816ab6c88ddb237d415f64a003cb6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that simultaneous logins from the same user account across multiple devices or sessions are prohibited"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-2.5.2",
+   "text_sha256": "95d6a96627e366ef610fb775dc010af5ab1c28d9aa6c59a9362b552d8d3f3838",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that existing active sessions are terminated when a duplicate login is attempted, where technically feasible"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.1.1",
+   "text_sha256": "645840fae4ccd3e88e5c7b1ec939aa6283fb46b6bf20f1069f2249aaa37c84ba",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence critical gaming logic and state transitions (scoring, balance updates, win/loss resolution) are validated server-side regardless of client input"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.1.2",
+   "text_sha256": "611a04ad267491c0b507ed441630d50d6af618a24aecec7bd012e6d46665df16",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Server-side checks of client inputs for integrity, authentication and logical consistency before any state change"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.2.1",
+   "text_sha256": "c8b60320c77b115411a39e49e12511884d40ac5c9f41df16af877158beb8f07e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Mechanisms preventing execution of harmful or unauthorized code from mobile devices, removable media or other external sources"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.2.2",
+   "text_sha256": "0d4a4957f5e89c013d406f8c5735f3df67e18c923408b99ba485bb799cd7e919",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Application whitelisting (or equivalent) on critical servers allowing only approved and verified applications"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.2.3",
+   "text_sha256": "373fea72c22ef75c7c79a23d935835f34692f473149cf4c211b081585b750076",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Policies and settings disabling autorun and restricting script execution from external/untrusted devices"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.3.1",
+   "text_sha256": "715b9f1b6b79ea05e285516e35a508152c0e49cec3a025c6a21ee6ca8d36bdc6",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Policy on mobile devices and external media for servers running Critical Control Programs (e.g. MDM, network access controls, USB blocking)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.3.2",
+   "text_sha256": "3c1498d7162f93e64e8a5ab9709828cbb6d8bbf6ed07c5562c6d1ff6c9227c3f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Controls restricting/prohibiting unauthorized mobile devices and external media"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.3.3",
+   "text_sha256": "c5c9260f48fb3d165da056678d64f9618da4d69f783145ab4d02cac343ec1ca1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Defined procedures and secure methods for introducing external code, software or updates"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.3.4",
+   "text_sha256": "b406ebf531d1fed747848bb874cbbc50d2cd6a56adebcca639cbe7cc99615ab7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Requirements for device authentication, scanning and validation before external media or code is allowed on Critical System Components"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.4.1",
+   "text_sha256": "c51d5b630e94de72edb1fd6ed7b4e449192df62175cb73053e86c8112e7591a3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Continuous monitoring that detects, alerts on and records attempts at unauthorized code execution"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.4.2",
+   "text_sha256": "72c6cc0b9bd2fd8358ddc0a152f3ba3949fb11ef136a9c483b1f5fd999a78933",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "GIS incident procedures for mobile code or external executable threats"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.5.1",
+   "text_sha256": "bf41db5caa8ff328f50f02cac8b0092e9739b5e561abc572731be45d753a4d16",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory showing each cloud/virtualized server instance dedicated to a single critical function (e.g. database not hosting web/application services)"
+   ],
+   "condition": "Server instances are deployed in a cloud or virtualized environment"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-3.5.2",
+   "text_sha256": "34948a036462e66d70c5c4f4e7cf1d76ab64032cf87a129232e59cda1a763912",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Distinct VMs, containers or services per function",
+    "Workload-specific configurations, access controls and monitoring for each instance"
+   ],
+   "condition": "Server instances are deployed in a cloud or virtualized environment"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.1.1",
+   "text_sha256": "638b1ca337604c391e3a748f12155590d32dd526ef2c31ba79204bd82163db76",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "SSL/TLS certificate pinning or equivalent (certificate transparency monitoring, dynamic pinning) securing client-server communication"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.1.2",
+   "text_sha256": "0b0fb4fd780b33d21202a9603cee7c91c6ce1cdbaa72d40bb231a38331285c2a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the connection is terminated immediately on pinned certificate/key mismatch"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.1.3",
+   "text_sha256": "7b25468431657373ab05b3ea51557ef505d5ac391a1abcdee7d78f7f8847f12a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Logs of all certificate or encryption key validation failures"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.2.1",
+   "text_sha256": "25e5fb1a1437ca4162379c781f5564b9d0a1af47a0cba11da98395659b7b19f8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Jailbreak (iOS) and root (Android) detection covering common techniques, tools and system anomalies"
+   ],
+   "condition": "The mobile application implements jailbreak/root detection (permitted, not mandated)"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.2.2",
+   "text_sha256": "0d85e0c8f3e807e8b75aafe4c6241a17b56afb78b176aca45dd40de7b4f07fcc",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that on a rooted/jailbroken device the application restricts sensitive features or terminates"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application and a device is determined to be rooted or jailbroken"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.3.1",
+   "text_sha256": "b7b24cf9b28d15cdee7f54548fff1cb03dbbc2d75dad94adfc7fc3996074e241",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence of code obfuscation: renamed classes/variables/methods, modified control flow, string encryption or hidden critical resources"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.3.2",
+   "text_sha256": "25792b5b2be60938566c159c774e44ac04b45683a1afa376aa024af78b3b21fa",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Build pipeline configuration showing obfuscation applied to every production build before release"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.3.3",
+   "text_sha256": "3136835995f7e420a926a472a1e0a97ace58769406ad6c2b8ae37cf59215eec4",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Tamper-detection mechanism alerting authorized personnel if the app is altered post-distribution"
+   ],
+   "condition": "The Gaming Enterprise offers a mobile application"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.4.1",
+   "text_sha256": "b08d5a9b245c05d9b89a841b30fbbdc330ad8704cc116dc90006f21470dd3ac0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Detection of password stuffing patterns (e.g. high-volume login attempts with varied credentials from one IP/device)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.4.2",
+   "text_sha256": "5a5926b2ccaa2ee8c06f51879715b7a88aa53930fff4e123bf03529650d9d21a",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Preventive measures on authentication endpoints (CAPTCHA, rate limiting, account lockout, credential stuffing detection logic)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.5.1",
+   "text_sha256": "ee585b5a7da451f5e5af624edd4be4e127d14bc69f4cb9a26a218e5464bd07b2",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Integrated bot mitigation solution detecting and blocking abusive/fraudulent automated traffic"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.5.2",
+   "text_sha256": "7d92d2555cace16e00aca498b34cd6f3ae02b6a43a1125bdea82037500cc657f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Bot mitigation capabilities: behavioral analysis, device fingerprinting, challenge-response"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.6.1",
+   "text_sha256": "adfdd4c9d9a7e8c899528be41cf876bf54fc50adf3524257eba7193bda8ec796",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence APIs adhere to OWASP API Security Top 10 (authentication, rate limiting, data validation, error handling)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.6.2",
+   "text_sha256": "fbe2f1e6ce31f66c29527492c849c916f0584f0b28c9f3a079a1736abfbe8d75",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "report_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Regular API security testing records incl. development phase (penetration tests, static/dynamic analysis)",
+    "Deployed API gateway or WAF enforcing API policies and monitoring real-time traffic"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7.1",
+   "text_sha256": "8041ccda5dc67383b8ca58d8125a14ebccc5562674f615d943dc6b654e42d6a8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network diagrams/configuration showing platform infrastructure segments isolated from each other"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7.2",
+   "text_sha256": "d6cc5b6b94995264d7cf00347ab87b41b3e0a7f280a417c60b01280cd7c60159",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Inter-segment rules restricted to required protocols, hosts and services"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7.3",
+   "text_sha256": "27ba1280733e26bfb517957aaaf06e9477bd6c6defb8f851a99c4761a8fe0cce",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Authentication, authorization and continuous monitoring of all inter-segment traffic"
+   ],
+   "condition": "The network is a zero-trust network"
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7.4",
+   "text_sha256": "75be856dde3a746359e369eb0dab3843b121b94175b30227b36e87fdad74f7e2",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "WAF or equivalent control protecting the website/app/platform against injection, XSS and other application-layer attacks"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-4.7.5",
+   "text_sha256": "195610bce546f5df0fcbeb7fa513af1f1d37d553d4151edc67fcdc2fb09e0896",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Records of regular WAF monitoring for events of interest and rule updates for latest attack vectors"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.1.1",
+   "text_sha256": "ae1fc20514061f96e43a380c9b8940b1ba1af1f38298345cad7247cb62ca4536",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Network-level thresholds per source (e.g. per IP) on firewalls/ingress controllers",
+    "API gateway per-client call limits with burst handling and back-off, where possible",
+    "Application-level suppression of excessive endpoint use"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.1.2",
+   "text_sha256": "af0f02b44c30929d1cd7f8217637943788d04ff3a4a6069fddde9bb8ef265544",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Adaptive rate limiting responsive to traffic patterns and load",
+    "Logs of all threshold violations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.2.1",
+   "text_sha256": "79b583530af80fb49819ed21ecbb725ba4023756a5aecb228fe8ceb80172c1cf",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Obfuscation of public IPs of gaming servers, APIs, admin panels and other Critical System Components (e.g. reverse proxies/CDN/cloud load balancers, NAT/overlay networks)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-5:OGIS-5.2.2",
+   "text_sha256": "fe05d18e0fb20992e64b54831bcaa32457cb8ffbe4246cf5e31d435d279e38ee",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Integrated third-party DDoS protection service: volumetric/protocol/application-layer detection and absorption, upstream filtering, automatic failover/global edge",
+    "SLAs and GIS response procedures with Service Providers, validated (e.g. periodic failover and response-time tests)"
+   ],
+   "condition": null
+  }
+ ]
+}

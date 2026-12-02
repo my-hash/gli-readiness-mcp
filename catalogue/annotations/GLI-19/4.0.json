@@ -1,0 +1,4227 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-19",
+ "version": "4.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-19:1.1.1",
+   "text_sha256": "fce7ce03c245618a2f821fa6eadb6450137fefcce4f3a0ff7e5e0d73c1a05bec",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.1.2",
+   "text_sha256": "4ce25cac48874c1c1ebf47138164a078dbb89024eaa70344f2a9144a346ba8f7",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.1.3",
+   "text_sha256": "ed96b6ed0bead6c6f0be298af8af737aaf7e77a34394568b9343ce2092987a91",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.2.1",
+   "text_sha256": "167297fe0273d47b55ec2252352fe3ef0b8b3e30961fe555541fefbd08581350",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: internal control procedures (AML, financial, business processes) are addressed in operational audits, not laboratory testing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.2.2",
+   "text_sha256": "0aa6d9a3d19fc78acdbb571a68308c05c8edb3a97fecfd30ebfe5d4b6485f072",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.2.3",
+   "text_sha256": "198b20dffdcaeaed06a07078c8ffcbe4234a955d3f983fcd126a7559573884cb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.3.1",
+   "text_sha256": "0d7fb3444e15179813b0f37a70be4a593e0bf72f6ee348e585e559cab816df12",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Identify which other GLI standards apply to the system's technology"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.3.2",
+   "text_sha256": "e59f45c178f5fde89a1fb9259438ea536b39cd307d1d19b599f166927e8e764c",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Note: regulatory MICS are expected to define internal processes and GPE controls; MICS are not covered by this tool"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.3.3",
+   "text_sha256": "9d2eb83f53817500f2f0788fe044d91ff1df0314d7c8f4136ea13028e9e63b6c",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "GLI-GSF adherence is 'strongly recommended'; GSF controls are assessed during Integrity and Security Assessments of the GPE (see Appendix B)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.4.1",
+   "text_sha256": "b27486ebf767bd96fda2ba673fbfb1fbf3ddf86017de9bd79407d135bb9534fc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: systems supporting wagering on live, real-world events fall under GLI-33, not GLI-19"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.4.2",
+   "text_sha256": "8c654a71110c5f5577174551149e48d10cad424f0dca86b6e03e4b61b8012f5c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Documented GPE configuration (selected configurable features) communicated to the independent test laboratory to build a production equivalent test environment",
+    "Description of the systems and solutions forming the GPE and the entities providing them, with eligibility as required by the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.4.3",
+   "text_sha256": "09c022c5179236b8452bfc9f62196bcdd81d728ca1f9fae60b0fe9e0566d2ea4",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Where a 'mechanism' is required: a critical component, integrated solution, or clear documented process that is effectively implemented; compliance judged on effectiveness"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.5.1",
+   "text_sha256": "4e5169d1d6a6ff5c931799728384afc9ac2a7291115e75f65b93bf1de9cf621e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Source code of each component submitted for evaluation or certification (unless the regulatory body directs otherwise)",
+    "Documentation/evidence that the submitted component was compiled from that source code and is identical to the compiled output",
+    "Change records for modified components where a CMP (e.g., GLI-CMP) applies"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:1.5.2",
+   "text_sha256": "4a3dec89b9ae7a70ddc29d1c1ccc395a61d5a72ad25eeb5c81fa4f5f1bb7ea71",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Internal Controls Audit against Appendix A procedures and the regulatory body's MICS, at the frequency set by the regulatory body",
+    "Integrity and Security Assessment per Appendix B against GLI-GSF controls and tests and any regulator-specified controls"
+   ],
+   "condition": "Where required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:2.1.1",
+   "text_sha256": "809774faf8fb3ed04e6469dff1802efe5671a6a0f6a1f1f4957fc27374ff83da",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Architecture/network diagram of all sites and computer systems comprising the system",
+    "Evidence that communication between components at all sites conforms to the applicable requirements"
+   ],
+   "condition": "Interactive Gaming System is comprised of multiple computer systems at various sites"
+  },
+  {
+   "id": "GLI-19:2.2.1",
+   "text_sha256": "39d94f539a8d4c196576f9e09207a7c1ca7a76b2e79c27b95f0a0ad773dca918",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the system maintains an internal clock with current date and time",
+    "Sample records showing time stamps on all transactions, games and configuration changes related to regulated functions",
+    "Sample significant event records with time stamps",
+    "Reports using the system clock as reference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.2.2",
+   "text_sha256": "4d14f0c67b76d655dce653181eae457ca2584baa7ff10d4c33dc16a13f078d86",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the time synchronization mechanism (daily synchronization of all components or a common date/time reference)",
+    "Configuration showing all components use the synchronization source"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.3.1",
+   "text_sha256": "07dca8dd6b47aacec2a27c41589d3c64bd80ec5b7c7ef6c339afb23e00e05e91",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Self-verification of critical control programs at least once every 24 hours (or regulator-set frequency) and on demand",
+    "Cryptographic secure hash (or equivalent) producing a digest of at least 128 bits",
+    "List of covered critical control programs: executables, libraries, gaming/system configurations, server-side game files, customized OS files, reporting components, operations-affecting database elements",
+    "Verification log kept at least 90 days (or regulator-set period) with date/time, user account ID for on-demand runs, each program's expected and generated signature, and other validation info (e.g., hash results, seeds)",
+    "Test showing an indication of verification failure when a program is invalid",
+    "Verification function installed on each server hosting critical control programs (PAM, Gaming Platforms) if not centralized"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.3.2",
+   "text_sha256": "ef79b31db672b7e34a34946db7e9c981be5f9714ab8fba660d3f79ec36cdd7f0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the independent third-party verification method for each critical control program",
+    "Evidence it operates independently of any process or security software within the system"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.4.1",
+   "text_sha256": "04f7a772c2bc4d635701eba742f84610fb6e5c32c50b4dd9927293e9dab7fcbb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication-loss tests between critical components showing affected components cease operations related to that communication"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.4.2",
+   "text_sha256": "518d0d2e35daf0f5ef0613717aa90e276342e5ec292bcc5280ee95927151768b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Tests showing on-demand disable/suspend of: all interactive gaming; individual game themes/paytables or versions; individual bonusing/promotional offers; individual progressive/incrementing bonus jackpots; individual Remote Player Device logins",
+    "Records of date and time of each disable/suspend"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.1",
+   "text_sha256": "c028c6a1ae30a857db9e52f778c0c09d78ffc06c446941bc5c23401c501b86df",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Data retention and backup design for all recorded information, with timestamps and versioned fields where relevant",
+    "Evidence bonusing/promotional amounts are recorded separately from wagers, wins, voids, etc., where applicable",
+    "Export of recorded information in machine-readable format (e.g., CSV, JSON, XLS, PDF)",
+    "Where data is kept by the operator or a third-party service provider instead: internal control procedures ensuring it is recorded"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.2",
+   "text_sha256": "18c9a6069a94c23ea2ca713f236aed38ec3b8dd77cf9e3695d821c7c28aa3205",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample game records showing fields a) to t) as applicable: game cycle/session ID, theme/paytable ID, date/time, denomination, final outcome display, funds at start/end, total wagered, total won (incl. jackpots), non-wager purchases, voided amounts, rake/commission/fees, player choices, intermediate states, jackpot award indication, skill advice, jackpot contributions, player account ID, player access info, latest geolocation data, gameplay status and status history",
+    "For multi-player games: records kept for each player",
+    "Backup of gameplay records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.3",
+   "text_sha256": "90f9a33657bf61635b3b948431972a6c286cb3779fffc8e156a99fc9b8ebfd07",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample game theme/paytable records with fields a) to p) as applicable: theme/paytable ID, name and game type, configuration data, activation/retirement dates, theoretical RTP for house-banked games, games played, total wagered (excluding re-wagers of intermediate winnings), total won with jackpots separate, voided, non-wager purchases, jackpot award counts, rake/commission/fees, status and status history",
+    "Double-up/gamble totals (amount wagered, amount won, games played, games won) where supported",
+    "Persistence/play-from-save data (player account ID, achievements, last save point) where supported",
+    "Backup of game theme/paytable records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.4",
+   "text_sha256": "ace825ec697a67dbca4cd04e2f476e48bbc2c4088171f03e26b657bb0d9bd4a3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample contest/tournament records with fields a) to i): name/ID, participating theme/paytable IDs, date/time and participation period, per-player account ID, entry fee and time collected, scores/rankings, winnings/awards and time paid",
+    "Totals of entry fees, winnings/awards, voids, rake/commission/fees",
+    "Contest status and status history",
+    "Backup of contest/tournament records"
+   ],
+   "condition": "Where contests/tournaments are supported"
+  },
+  {
+   "id": "GLI-19:2.5.5",
+   "text_sha256": "eaceb377c691bf06a12302a1a051e85ee6aa11a287117d9bc72162e041f6eba5",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Data model / sample player account records showing fields a) to o) as applicable (account ID/username, registration date/method and location, PII, identity verification date/method and credential details, T&C/privacy agreement date, previous accounts, balance, access log, limitation/time-out/suspension details, financial transactions i-xii, player attributes i-vii, closure, personnel IDs, status history)",
+    "Evidence that government ID numbers, payment methods/identifiers (current and previous) and authentication credentials (current and previous) are protected with industry-standard cryptographic controls",
+    "Evidence discretionary account funds (restricted and expiring bonusing/promotional credits) are maintained separately",
+    "Backup of player account records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.6",
+   "text_sha256": "c9d4d7e67fdd915846d3d09c33dbcd71f22e42902fd6e38fa9b5c6a735f40c12",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample bonusing/promotional offer records with fields a) to j): offer ID, terms (or reference to retained version) incl. applicable games and parameters, activation/retirement dates, current amount available, totals issued, redeemed, expired, adjustments, status and status history",
+    "Backup of offer records"
+   ],
+   "condition": "Where bonusing/promotional offers are supported"
+  },
+  {
+   "id": "GLI-19:2.5.7",
+   "text_sha256": "ed2074da1aa081d5f06bbbc19f92890ab492908030686897cf3ee65d2004e57b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample jackpot records with fields a) to q): jackpot ID, participating themes/paytables, tied player IDs, activation/retirement dates, current value, overflow and diversion pools, reset, startup, increment, ceiling, secondary and hidden increment, diversion limit, time limit, reconciliation data, status and status history",
+    "Documentation of static values for non-configurable parameters not maintained by the system",
+    "Backup of jackpot records"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are supported"
+  },
+  {
+   "id": "GLI-19:2.5.8",
+   "text_sha256": "9c6aca225d303be583fbe121d1c55dd12ecc05f9fb87d25b2e3e6bfdb7416ea3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Significant event log covering items a) to q) as applicable: failed access attempts with IP; program error/signature mismatch; significant unavailability; large wagers and large wins (single and aggregate) over an operation threshold not greater than any regulator threshold; voids/overrides/corrections; live data file changes; policy/parameter changes for OS, DB, network, applications; master time changes; download library changes; game theme, jackpot and bonusing parameter changes; player account adjustments, sensitive info changes, operator-imposed lock-outs, large financial transactions, negative balances; irrecoverable loss of sensitive information; abnormal events needing manual intervention; regulator-specified events",
+    "Configured large wager/win/financial transaction thresholds",
+    "Backup of event records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.5.9",
+   "text_sha256": "509bd899b07ce1ad2247b9d9a74c1d11b4c51d73b38717431dc63ba55c305166",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample user account records with fields a) to i): user ID/username, name and role, list of functions each group/user may execute, creation date, access times with IP, credential change times, disable/deactivation time and reason, group membership, status and status history",
+    "Backup of user account records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.6.1",
+   "text_sha256": "74ecc573f4dc1764ce203a29b4c0d5ef88888704a645dd579c1c3b183b04aa6b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Reports producible on demand and for regulator-required intervals (e.g., DTD, WTD, MTD, YTD, LTD)",
+    "Sample reports showing operation name, report title and filters, selected interval, production date/time, labeled fields, subtotals/grand totals, and 'No Activity' indication",
+    "Reports separately showing bonusing/promotional amounts where applicable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.6.2",
+   "text_sha256": "066974e14a8ba4ec62b479779562f0a19ad0c368ef95de215219380695b2a935",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample game performance report per game theme and per paytable with items a) to l), including theoretical and actual RTP for house-banked games, total funds remaining in interrupted games, and status changes in the interval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.6.3",
+   "text_sha256": "ffb954fb7a6d0e2b41a6099242d486517bee476bb03b7247dda43993ca9c8e25",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample operation liability report: player account starting liability, additions, subtractions, ending liability; amounts held in interrupted games; winnings owed but unpaid/partially paid; operational funds covering regulator-identified liability categories"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.6.4",
+   "text_sha256": "c836241689df9d9207ae6f60362e508cc7e238ae7c3a5b7010aa3fc2c4734b25",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample jackpot balancing report per jackpot: ID, current value, total payoffs paid, times awarded, and per award the player account ID, theme/paytable ID, game cycle/session ID, trigger date/time, hit and payoff amount, and user ID who processed/confirmed if not automatic"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are supported"
+  },
+  {
+   "id": "GLI-19:2.6.5",
+   "text_sha256": "8b837f798a20a44f1b567dfcf1f6cf1820e888b6c588fa2819edfb8e6d425284",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample player account activity report: account ID, beginning balance, totals deposited, withdrawn, wagered, won/paid, adjusted, other additions/deductions, ending balance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:2.6.6",
+   "text_sha256": "c43f48a72089625d14ea93dd8d21f2e7cad0542fe2d6b5a089003df342281a07",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample significant events and alterations report: date/time, event/component ID, individuals who performed/authorized, reason/description incl. parameter altered, values before and after alteration"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.1.1",
+   "text_sha256": "2b6a545e0675227cecce47e4843c5ec030c60365a720b04166ef869a5e48780a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Scope: chapter applies to player accounts maintained by the operation; also meet the 'Player Account Controls' operational procedures (Appendix A)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.2.1",
+   "text_sha256": "a4269e89153c804472bb3dc31d66acb0274011fa1bfae5f08b46e5f608d8d026",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Processes and procedures meeting section 3.2 (registration, identity verification, activation) where the system does not support this functionality directly"
+   ],
+   "condition": "Player account registration, identity verification and activation not supported directly by the Interactive Gaming System"
+  },
+  {
+   "id": "GLI-19:3.2.2",
+   "text_sha256": "83dea00e70b11f05738b183d48626ca19a082539814568580d2c64b39088bb28",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Registration form collecting and confirming full legal name, date of birth (month, day, year), contact info (email and/or phone), physical residential address (no P.O. box), full or partial government ID number, and any regulator-required information",
+    "Test that an underage date of birth denies account establishment/activation",
+    "Form indicating required vs. optional fields and consequences of not completing required fields (if not all fields required)",
+    "Links to terms and conditions and privacy policies with player acknowledgement of both"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.2.3",
+   "text_sha256": "c6069723f32230941739bfb6749a5844177da28e47e4b7cc5d407ff7e7405fe4",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the KYC Solution (in-house or third-party KYC Service Provider) used before activation",
+    "Evidence identity/eligibility checks use full legal name, residential address, date of birth, government ID number and regulator-required data",
+    "Tests confirming checks reject underage players, deceased-individual PII, players on operation time-out/suspension lists, players on regulator exclusion lists, and otherwise prohibited players"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.2.4",
+   "text_sha256": "755e383a66eb3f994c6d7fb394cdf625bcab98c735dd7a4038bdeef189e3f1d8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence the player establishes MFA credentials before account activation",
+    "Description of MFA factors used: at least two independent factors (knowledge, possession, biometrics, or regulator-approved factor)",
+    "If passkeys or similar single credentials are used: evidence they verify at least two independent factors"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.2.5",
+   "text_sha256": "c2b6572b22605daada8fe4e7637f07695919e91cb684f4eb51021c548e331263",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Tests showing the account cannot be activated, accept deposits or place paid wagers until: registration complete with T&C/privacy acknowledgement; identity verification and eligibility checks passed; MFA credentials established; confirmation of no other active player account (unless regulator authorizes)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.1",
+   "text_sha256": "40fd35b570f87904fe1401b7e01d0cbd58ceda8c740b03243709c25882e46e86",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Description of supported login methods (username and strong password, passkey, biometrics, or secure alternative)",
+    "Test showing the same explanatory try-again message regardless of which credential is incorrect",
+    "Configuration/functionality to require MFA for Remote Player Device logins at intervals not exceeding 14 days (or regulator period), enforced where required",
+    "Tests of trusted account-device pairing: trusted status granted after MFA, restarted on each subsequent successful MFA, maintained independently per pairing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.2",
+   "text_sha256": "b6eb7722457bf32468bbd49a6b001595ee306c0c0b3d8ce0d5d23e26a3528841",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that credential retrieval/reset/replacement requires MFA, plus description of the alternative secure recovery process with identity verification",
+    "Test of automatic lock-out after 3 consecutive failed access attempts in 30 minutes (or regulator-approved threshold/method), with MFA to unlock or automatic release after 30 minutes where no other restriction applies",
+    "Mechanism to lock out accounts on suspicious activity, with MFA to unlock after the activity is investigated and resolved"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.3",
+   "text_sha256": "63e6e4520af9944ca2d7e71f7187ddadc835535dd5443003b0c6ef4d9d6bce9b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that material T&C/privacy policy updates are shown after login and must be accepted before gameplay or financial transactions",
+    "Display of last login date/time where required by the regulatory body",
+    "Screenshot of current balance with discretionary funds (restricted and expiring bonusing/promotional credits) indicated separately",
+    "Where a credit meter is supported: tests rejecting transfers causing a negative balance, partial transfer with clear notification, and debiting on acceptance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.4",
+   "text_sha256": "5bcfdefe0ed1ccda0c0f9f476c6fd4204ac4e0027ff85e40d5522c3c0c84a9fb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that after 30 minutes of inactivity (or regulator period) re-authentication is required on that device",
+    "Test that no wagers or financial transactions are permitted until re-authentication",
+    "If simpler re-authentication (OS biometrics, passkey, PIN) is offered: evidence it applies only while the account-device pairing remains trusted"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.5",
+   "text_sha256": "990a8dc2fb7a0beff87d5da9f372c91980119583a272b9e010573cbe47613123",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Functions to view/update registration info, manage credentials and recovery info, and manage stored payment methods, after authentication",
+    "Screenshots showing masking: government ID numbers and payment method identifiers at least partially masked; credentials and recovery info hidden",
+    "Configuration to require MFA for updating registration/recovery info, changing credentials, and adding/modifying payment methods, enforced where required",
+    "Verification of updates: independent verification for date of birth or government ID changes; re-verification of identity/eligibility data before further paid wagering or financial transactions",
+    "Verification of new credentials, recovery info and payment methods before use",
+    "Controls for authorized personnel making changes on a player's behalf: identity verification, access controls, audit logging, safeguards",
+    "Notification to previously verified contact information on completion of registration or payment method updates"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.6",
+   "text_sha256": "c2365e6b4b4f29e258efb46a7f8ea9ecbb42945a4bcff9b1cafc4ac9d4bc5729",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Confirmation/denial messages for each deposit/withdrawal showing type, amount and a denial reason that does not reveal sensitive information",
+    "Test of partial processing with clear notification when operation/regulator limits are exceeded",
+    "Test that deposits are unavailable for wagering until funds are received or an authorization number is provided",
+    "EFT fraud controls (where EFT permitted): temporary lock-out after 5 consecutive failed EFT attempts within 10 minutes; suspension after 5 further failures within 10 minutes after unlock; technical/processing errors excluded",
+    "Test preventing withdrawals that would cause a negative balance; suspension of overdrawn accounts until resolved",
+    "Withdrawal method evidence: payment to the player's own electronic payment account or to the player at the registered residential address (name/address match)",
+    "Test that transfers between different players' accounts are impossible",
+    "Authorization controls and audit trail for player account balance adjustments"
+   ],
+   "condition": "Where financial transactions can be performed by the Player Account Manager"
+  },
+  {
+   "id": "GLI-19:3.3.7",
+   "text_sha256": "ba90331496500fbd4ab13a9be3840ebd64b33cb93a739d508a64bc338efb0b9d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample player transaction log/account statement covering the past year (or requested/regulator period) with: deposits, withdrawals, bonusing/promotional amounts outside gameplay, manual adjustments, non-wager purchases (each time stamped with unique transaction ID)",
+    "Gameplay entries with game cycle/session start/end time and ID, game name/type, total wagered, total won, bonusing/promotional amounts wagered/awarded, voided, rake/commission/fees",
+    "Other additions/deductions to the balance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.8",
+   "text_sha256": "9d9535d417ec155ae662d1d7cb5e4e799666642d0a443f00fbdf5ed87edc63c2",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Player-facing mechanism to request account closure at any time (unless suspended for reasons preventing closure)",
+    "Function for authorized personnel to close an account on a player's behalf",
+    "Evidence closure processing starts immediately, with closure after active wagers are settled/voided and cleared unrestricted funds are refunded",
+    "Closure flow showing no incentives to keep the account open (consequences explanation and confirmation allowed)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.3.9",
+   "text_sha256": "c7de4cbea812d03ab2b719a6c08c8b85146ab6c80df974b1e3d631a282a58097",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Function for authorized personnel to identify, manage or close inactive player accounts per the conditions in the terms and conditions",
+    "Procedure for refunding/handling unrestricted funds in closed inactive accounts per regulatory requirements and internal controls"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.4.1",
+   "text_sha256": "56f3cd68c49ad1808fa05e12b38c2013ebb6767daa3a7c12b9fcf6e7bcb34abc",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Processes and procedures satisfying section 3.4 where responsible gaming tools are not supported directly by the Player Account Manager"
+   ],
+   "condition": "Where responsible gaming tools (limitations, time-outs, suspensions) are not supported directly by the Player Account Manager"
+  },
+  {
+   "id": "GLI-19:3.4.2",
+   "text_sha256": "4b9ba0f819bd02e2df886129429310a87d1da61ceff8e3a4a185e6b270f89262",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Player mechanism, available at all times, to set limits on account activity (e.g., deposits and wagers per day/week/month) as required by the regulatory body; function for authorized personnel to impose limits",
+    "Test that self-imposed limits can only be loosened after the previous limit period expires (or as regulator requires)",
+    "Advance notice to players of operation-imposed limits and effective dates; limits consistent with disclosure",
+    "Test that limits take effect immediately or at the clearly indicated time (e.g., next login, next day)",
+    "Test that the more restrictive of self-imposed and operation-imposed limits applies",
+    "Test that limits are not compromised by time-outs, suspensions or revocations"
+   ],
+   "condition": "Where the Player Account Manager supports directly managing responsible gaming tools"
+  },
+  {
+   "id": "GLI-19:3.4.3",
+   "text_sha256": "78aa82a2ba97a1f3d4ba868cd7e976081edb2b2ddcd5739d0318a69ec8f14f1f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Player mechanism, available at all times, to set a time-out or suspend the account indefinitely; function for authorized personnel to suspend accounts",
+    "Time-out display of remaining duration and option to extend or suspend",
+    "Suspension notification stating suspension, reason for involuntary suspensions (where disclosure permitted), restrictions, and resolution instructions where possible",
+    "Tests blocking new wagers and deposits (except deposits bringing a negative balance back to zero) during time-out/suspension",
+    "Test that withdrawals of cleared unrestricted funds remain possible (subject to involuntary suspension reason)",
+    "Test that involuntarily suspended players cannot change or close the account unless the operation authorizes"
+   ],
+   "condition": "Where the Player Account Manager supports directly managing responsible gaming tools"
+  },
+  {
+   "id": "GLI-19:3.5.1",
+   "text_sha256": "3594985f1c6d2f219291e19816ebdf8e93b5f54ad15d7c5bfbf3f7a54bbedeb2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: bonusing/promotional offers (cash, wagering credits, merchandise, or non-outcome-affecting items/entitlements) awarded on pre-determined events or criteria"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.5.2",
+   "text_sha256": "301adca8e2e3a014dc24fc5814b31aae06078d35a9918ca245207862e27273ca",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player mechanism to cancel participation in a bonusing/promotional offer; function for authorized personnel to cancel on a player's behalf",
+    "Cancellation screen showing the value of unrestricted funds to be returned and restricted credits to be removed, per offer terms",
+    "Test that unrestricted funds are returned on cancellation per offer terms"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:3.5.3",
+   "text_sha256": "b29081e86cce5fdde6081d606e7a29afcb727afe9dcbdd7a24ffb8266ca0b39b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that once offer terms are met, restricted bonusing/promotional credits become unrestricted and winnings are not limited"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.1.1",
+   "text_sha256": "af083035b52b17c30a9f847adefc2b2cf24008a0e24b01af1ac42a270c8bbb21",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Remote Player Devices and Player Applications used over public or private networks as authorized by the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.1",
+   "text_sha256": "361e3fefe718a79ce650bc9e90ef19e9b56e7a5a98930344eb9ccbc928d4f6d9",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.2",
+   "text_sha256": "2aab1d54e03cae63d0372bc596ad2afb419a5c677db6230fc02f9268de77f08d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the mechanism generating/using a reasonably persistent, tamper-resistant identifier for each Remote Player Device, per platform capabilities"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.3",
+   "text_sha256": "5f153b6e1856fdb63ce367e95fe22ce0d69669c4307479b3de171fdcd0c8e7a2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Application name and version identification (display screen or source code)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.4",
+   "text_sha256": "ecea4852537da39f76cbc5965a2b3e4f7818072102a7fcfd42c884f739dde64e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the method used to validate that the installed Player Application is an authorized and suitable version",
+    "Test that validation failure prevents player account access and gameplay and shows an error indication"
+   ],
+   "condition": "Player Application installed locally on the Remote Player Device"
+  },
+  {
+   "id": "GLI-19:4.2.5",
+   "text_sha256": "9d7743ba5047b4c961c72cce382f7ae0ff454fd7423d4db8278045d9b1e3b096",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "List of compatibility checks performed at installation/initialization before account access or wagering (app version, minimum specs, browser type/version, plug-in version, etc.)",
+    "Test that unmet compatibility or resource limitations prevent account access and gameplay with an error indication"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.6",
+   "text_sha256": "c66ecbeeb6b8fb89ead140b0695f1c001ec21657b2f164d1e98d5d8fce8945f7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the Player Application communicates only with authorized critical components over secure communications",
+    "Communication-loss test showing account access and gameplay are prevented with an error indication"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.7",
+   "text_sha256": "12749bcae583cb94e6b8e8cf38b6fa6bab54f4f560bed66f955962fc0190614a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Code review/scan evidence of no malicious code (malware, unauthorized file transfers, device modifications, unauthorized camera/microphone/location/personal data access)",
+    "Test that players cannot transfer data to one another except through permitted chat or approved file transfers",
+    "Evidence the application does not disable virus scanners or alter firewall rules",
+    "List of TCP/UDP ports used, limited to those necessary for device-server communication",
+    "Evidence non-gaming functionality does not compromise security/integrity of regulated functionality",
+    "Test that device volume settings are not overridden",
+    "Evidence sensitive information is not stored unprotected on the device"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.8",
+   "text_sha256": "2edef5d255712fdf69129e4811c6caa7ebe7f30519d409f70a7ff5200adb04af",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Cookie notice shown on Player Application access or during registration",
+    "Test that gameplay cannot occur if required cookies are not accepted",
+    "Evidence cookies contain no malicious code"
+   ],
+   "condition": "Where cookies are used"
+  },
+  {
+   "id": "GLI-19:4.2.9",
+   "text_sha256": "078ffc9d26ae18709d34ba8969b23a812afb386200da99797dc9d354919f01d7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots showing access from the player interface to Public Display Content pages: gaming rules, player protection information, terms and conditions, privacy policies (placeholder pages acceptable for lab testing)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.2.10",
+   "text_sha256": "32f97e738ce55e6ee3be501b924fede2b37ffb65154ef8e0812d52bcc6b52882",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence the Player Application contains no logic that unilaterally generates or determines game outcomes; all outcomes generated server-side by the Interactive Gaming System",
+    "If device-generated seeds/hashes are used (e.g., Provably Fair), evidence they are not the sole source of outcomes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.3.1",
+   "text_sha256": "469561accc843fc4c380ef5536eda79324157d4dfe176a4a1b79418e2b0db516",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the Geolocation Solution (in-house or third-party Geolocation Service Provider) integrated with the system to obtain and verify location data and determine player location"
+   ],
+   "condition": "Where required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:4.3.2",
+   "text_sha256": "819a46afc57943ca879c51516892db488bd9c5f5982cdbc6478e71d658ba4e82",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configuration/functionality identifying player actions requiring a geolocation check, enforced for regulator-specified actions",
+    "Tests of wager triggers: first paid wager after login from a device; more than 20 minutes (or regulator period) since last successful check; IP Address change",
+    "Configurable checks for account creation, registration/recovery info updates, credential changes, large financial transactions over threshold, first transaction with a new/modified payment method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.3.3",
+   "text_sha256": "fe5c0da92aad417ee184449f9b6fd4e08f296a7a799803cef069063b65c25aad",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Request design including device location data and a pseudonymized player identifier; records linking each check to player account and device",
+    "Geolocation logs (operation and/or provider) with account ID or pseudonymized ID, date/time, player access info, device location data, and result with reason for failure",
+    "Test that a successful check is completed before the triggering action is accepted",
+    "Tests treating as unsuccessful: unreliable location data; disabled/manipulated location services; detected fraud/spoofing/proxying; device outside the permitted geofence",
+    "Tests showing on failure: action rejected, player notified, further attempts blocked until a successful check"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.3.4",
+   "text_sha256": "0938cdc893ec017c09058f8f313af6f05ad50a02077acbb4c41bc8c17bc9ff39",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of location data sources used and how they are cross-validated (GPS/GNSS, Wi-Fi/cellular, device sensors, network infrastructure, IP analysis, other approved sources)",
+    "Evidence IP Address analysis is not the primary location source unless authorized by the regulatory body",
+    "For private network (WLAN) wagering: evidence network connection alone is not used to verify location"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.3.5",
+   "text_sha256": "93984d84f340ba190721c2f428a81f2ab22ea26297f5ae4906e2e7d829dd9714",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Beacon configuration showing adjustable signal strength, broadcast range and related settings to maintain the geofence",
+    "Documented security token refresh interval and test that expired tokens are invalidated"
+   ],
+   "condition": "When beacons are used to assist in enforcing the permitted geofence"
+  },
+  {
+   "id": "GLI-19:4.3.6",
+   "text_sha256": "2f96b6528089ad1f934b8ce51b6a871d811f958e21b97429ddeede8baef31e40",
+   "applicability": "informative",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Laboratory duty: location fraud detection testing on representative devices, OSs and connection types",
+    "Supplier should provide representative devices/applications and be prepared for spoofing, VPN, remote desktop/screen mirroring, rooted/jailbroken device, and VM/emulator detection tests"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:4.3.7",
+   "text_sha256": "45aca547ebc936dc167e9aeb9b5c9dbcf0fda51f931d782151bf41c596f6bf8d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of security mechanisms protecting location data, geolocation requests and results",
+    "Replay attack resistance tests: previously valid location data or results cannot be reused (network replay or device-side response manipulation)",
+    "MITM/tampering resistance tests: interception, modification, injection or substitution (communications, device-side tampering, Player Application code manipulation) cannot circumvent geolocation controls"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.1.1",
+   "text_sha256": "77028298d5436a8cdfad0a7e0ffaa55fa0b774467970b6fc00534ad71f744260",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Identify the RNG type(s) used: software-based, hardware-based, mechanical, or a combination"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.1",
+   "text_sha256": "606e2f802d8ba25f66d4e26623f7f854eee3e69eb0f290437e15ce4666836e02",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Laboratory duty: source code review of RNG",
+    "Supplier provides source code for core randomness, scaling, shuffling and other outcome-critical algorithms, with published references where applicable; no undisclosed switches or parameters influencing randomness"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.2",
+   "text_sha256": "31bc95581afd4a60e476d3a3a1172c3a38242953fad2916c7dfd601c6eee0fde",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Laboratory duty: statistical testing of final outcome output at a 99% confidence level",
+    "Supplier provides means to generate sufficient final outcome output data, including representative usages for variable-usage RNGs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.3",
+   "text_sha256": "157a9045a00812c301ef4cfe5caaa4696baaea505884947a2255a1a57f1fb88f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence each RNG selection is equally likely, or final outcome output conforms to the intended non-uniform distribution",
+    "Evidence scaling, shuffling and mapping algorithms are unbiased (discard/delay/substitution only to eliminate bias)",
+    "Distribution test results (e.g., Total Distribution Test) of final outcome output"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.4",
+   "text_sha256": "1f8b5049caa1a3fdece73017d6dbc9af9166b01dc42b7ebd40eea6beb3dc6d8b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG does not discard, delay, substitute or modify selections based on previous selections or state history except as intended by game design (e.g., without replacement)",
+    "Independence test results between and within draws (e.g., Serial Correlation, Interplay Correlation, Runs Test)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.5",
+   "text_sha256": "434ecf8dad27c4c9b9de13bd7c20c20df79fffaa8a63b03aab517df858ad28f1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documentation of RNG period and internal state space showing it is sufficiently large for all outcomes to be available on every draw with appropriate likelihood"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.2.6",
+   "text_sha256": "2a97609b9f59f1eedeafddf19d6d2fbcf4ecb6e73626d0fb6030368875dbf02d",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "External RNG hardware/software revision identification",
+    "Independent verification method for External RNG critical control programs (per 2.3.2)",
+    "Evidence External RNG communicates only with authorized critical components over secure communications",
+    "Failure tests showing games cease or respond appropriately on External RNG or communication failure, unless transferred to an authorized backup RNG"
+   ],
+   "condition": "Where the RNG operates separately from the Gaming Platform"
+  },
+  {
+   "id": "GLI-19:5.3.1",
+   "text_sha256": "c41c1d521139738045716dff0542dde3d4943b93b30c468ee778415032ca48bd",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the outcome-determining RNG is cryptographically strong, or offers comparable or greater unpredictability and resistance to prediction, manipulation or compromise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.3.2",
+   "text_sha256": "69b42e0da41019c6241976fd7268935e585479953fa098e1b1d6b1a701ec5696",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Design documentation using recognized cryptographic algorithms showing resistance to direct cryptanalytic attack",
+    "Evidence inputs cannot force a known/predictable state (e.g., entropy exhaustion) - known input attack",
+    "Evidence of state compromise extension resistance, including periodic re-keying with fresh independent entropy where necessary"
+   ],
+   "condition": "Cryptographically strong RNG used"
+  },
+  {
+   "id": "GLI-19:5.3.3",
+   "text_sha256": "6f674d89dcb07782a055324493e3f6b8d9512ebfbffc81d080c9b3b8c0c15e12",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Seeding design showing streams are highly improbable to cycle or synchronize across instances (unless intended and approved)",
+    "Initial seeding from an uncontrolled, unpredictable entropy source (timestamps not the sole source)",
+    "Evidence RNG state cannot feasibly be determined after seeding",
+    "Re-seeding design providing sufficient independent entropy without compromising distribution/independence/availability",
+    "Evidence seed values do not compromise cryptographic strength"
+   ],
+   "condition": "Where seeding is used by a software-based RNG"
+  },
+  {
+   "id": "GLI-19:5.3.4",
+   "text_sha256": "a6b5ad8461dd7e2b05ed9a6c6b714fdc137091a19c12400d3344d05a66165da1",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Supplier implementation requirements for the hardware RNG (e.g., entropy rate limits, output whitening) and evidence they are met",
+    "Test that outcomes are not generated when sufficient entropy is unavailable",
+    "Description of dynamic monitoring for degradation or malfunction",
+    "Failure test showing the game ceases when randomness cannot be assured, unless automatically transferred to a backup RNG"
+   ],
+   "condition": "Hardware-based RNG used as or as part of the RNG implementation"
+  },
+  {
+   "id": "GLI-19:5.4.1",
+   "text_sha256": "65a00720ca58508a71cf540715f827a722bf4a2da24aa1e3baeba6b8da36263d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: mechanical RNGs (Physical Randomness Devices) where software only operates machinery or reads/records outcomes; devices reproducing computer-RNG outcomes are tested as RNGs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.4.2",
+   "text_sha256": "9266fd5d5c47040a0db3899c2a52ea72b50b5f6d15c1b454c791bc0747cdd7a7",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the Physical Randomness Device provides unpredictability and resistance to prediction, manipulation or compromise comparable to or greater than a cryptographically strong RNG"
+   ],
+   "condition": "Physical Randomness Devices used in determination of game outcomes"
+  },
+  {
+   "id": "GLI-19:5.4.3",
+   "text_sha256": "05af9c5c1f52575b206b7e7c424178ab7fb9b1f432c8488d48cca711ad241ac5",
+   "applicability": "informative",
+   "domain": "hardware",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Laboratory duty: collect at least 10,000 game outcomes under representative conditions",
+    "Supplier provides recommended setup and calibration procedures and component replacement/servicing recommendations (cards, balls, etc.)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.4.4",
+   "text_sha256": "af10efe19dcbe810adc442f66ad5caf6916032a49ac635a6fd69b9dcaed7dae6",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Material specifications for mechanical components showing suitability against degradation affecting random behavior over the intended service life",
+    "Component replacement/maintenance schedule and list of approved components"
+   ],
+   "condition": "Physical Randomness Device used"
+  },
+  {
+   "id": "GLI-19:5.4.5",
+   "text_sha256": "b382b90bd5f5d2fe6ea80353c401757fe4315ef84926edfa789981cc4aa4b7ab",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence (design and tests) that players and gaming attendants cannot manipulate or influence the Physical Randomness Device to affect outcomes, except as permitted by game design"
+   ],
+   "condition": "Physical Randomness Device used"
+  },
+  {
+   "id": "GLI-19:5.5.1",
+   "text_sha256": "32c735e1f6c3ac05f3860e7df9e837647e175160f1f309614596ae3db3a000d2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: applies only where an RNG is implemented or described as 'Provably Fair' (commit-reveal scheme)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:5.5.2",
+   "text_sha256": "f4928696bd24d17da949cbf6573f799cb6968f6e5cf3017b82bfa4dc742879bb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the Provably Fair RNG meets the 'RNG Strength for Outcome Determination' requirements (5.3)"
+   ],
+   "condition": "'Provably Fair' RNG used in determination of game outcomes"
+  },
+  {
+   "id": "GLI-19:5.5.3",
+   "text_sha256": "6e401149f596aff88ef704cb1fe6409c47d6a13dd40573968e971575682918d6",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Server seed generated with a cryptographically strong RNG; cryptographic commitment published before use; seed not modified while committed and kept confidential until no longer used",
+    "Client seed provided/selected by the player, device-generated, or platform-generated with player ability to change; not altered without player authorization; incorporated into outcome generation",
+    "Nonce/counter or equivalent for uniqueness when a server seed serves more than one game, used deterministically and verifiably (not required if a separate committed seed per game)",
+    "Documentation of any additional entropy sources with all inputs available for verification"
+   ],
+   "condition": "'Provably Fair' RNG implemented"
+  },
+  {
+   "id": "GLI-19:5.5.4",
+   "text_sha256": "02f6be2ee68fe2b1bca64ef0692a6afad10ffa2d01460ea6d11c610b620b70a7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Algorithm documentation covering: server seed commitment method; seed combination and nonce/counter use; cryptographic primitives and deterministic processes; transformations, shuffling, scaling; conversion of random values to outcomes",
+    "Documentation detailed enough to build an independent verifier reproducing historical outcomes"
+   ],
+   "condition": "'Provably Fair' RNG implemented"
+  },
+  {
+   "id": "GLI-19:6.1.1",
+   "text_sha256": "6bae092710b9ad47e6beb226e1b045bc80bc2492b09b26236c7ddda0611813fd",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: game rules, fairness, outcomes, displays, RTP, bonus features, jackpots, recall, modes, skill, tournaments"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.2.1",
+   "text_sha256": "00a5e88dbcbb6a9c59b929879f4c3c5398a5c3a07e1fde185529336bab7d790f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Tests showing orientation changes, resizing or overlays (where supported) remap touch/click points accurately without interrupting a gaming session",
+    "Screenshots showing all gameplay-affecting touch/click points/buttons clearly labeled and operating per game rules",
+    "Code/UI review showing no hidden or undocumented gameplay-affecting touch/click points",
+    "Game instructions and interface function information that are clear and not misleading"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.2.2",
+   "text_sha256": "61f864d501e0384911566e51f729a70bdf1e0c27b22d9bdde72f773528342da1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots of game instructions adapted to each player interface, e.g., abridged rules in-game with full rules via an easily identified help menu/secondary screen on small displays"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.2.3",
+   "text_sha256": "0715311762b2dabae0f74f640ab822e35cf3997a563af75d8fb2129a1fcdf97c",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [],
+   "evidence_needed": [
+    "If alternating displays are used: each item visible long enough for a reasonable opportunity to read it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.2.4",
+   "text_sha256": "e5863d4d0c275be464995babbb97ff4cd13906fd7a0ed2c6e91402d0ce688318",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of simultaneous/sequential activation of inputs and outputs showing no wager malfunctions or invalid results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.3.1",
+   "text_sha256": "a3fb2b76482e9771a3bf672029ea61d39f9c4b3253903f914383e74bd88897eb",
+   "applicability": "informative",
+   "domain": "code",
+   "verification": [],
+   "evidence_needed": [
+    "Definition of gaming session; where multiple game themes can be played simultaneously, metering and limits must be enforced against each game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.3.2",
+   "text_sha256": "1ca198f1d618c91ee041672115ff11a0f07b659eb74b3d79f7c5bab10566d653",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots during gaming session showing current funds available, denomination (when in credits), current wager amounts and placement of all active wagers, and available wager options",
+    "Last completed game display: wager options in effect, accurate outcome representation, total won and win per winning wager (or summary screen), until next game, wager change or exit (or available via game recall)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.3.3",
+   "text_sha256": "5f9081f96d9284211a0748f5cd5ad507f2b612260ea06224a8e46a7c17d75f80",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Credit meter visible whenever wagers may be placed, transfers allowed, or meter is changing",
+    "Credit meter shown in credits or local currency with clear indication of which; understandable toggle if supported",
+    "Fractional credits made available when truncated credit balance is zero",
+    "Transfer from player account balance to credit meter (automatic or player-selected amount)",
+    "Option to transfer some or all credit meter funds back after gameplay; automatic transfer of all funds back on game exit"
+   ],
+   "condition": "Where a credit meter is supported"
+  },
+  {
+   "id": "GLI-19:6.3.4",
+   "text_sha256": "ced1ced30814260acd53f0e80c947b90f404574c8f560ac8afe55d35c6a6325a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screens showing all game themes, denominations, rules and paytable information before the player commits",
+    "Display of selected game theme and denomination",
+    "Test that selecting a game theme does not force play (unless clearly indicated unchangeable) and the player can return to the menu before wagering",
+    "Test that the default base game display on entry does not show the highest advertised award (unless it was the last outcome)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.3.5",
+   "text_sha256": "c9ac3255ee91328a15640544e5fa328177953da7e202ef3260eaac90e7cf7f9d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing game cycles initiate on wager commit and/or 'play' action",
+    "Tests preventing multiple game cycles from communication errors or repeated 'play' presses while awaiting response",
+    "Tests showing wagers are deducted and rejected if they would cause a negative credit meter/account balance",
+    "Test that restricted bonusing/promotional credits are wagered first when combined with unrestricted funds",
+    "Evidence extended play, second screen bonuses, player choice, additional wagers, double-up/gamble and other intermediate states are within a single game cycle",
+    "Tests that awards are credited by end of cycle (except merchandise prizes and large wins where regulator requires) and fractional payment handling (rounding or accumulated decimals)",
+    "Test that a new game cycle cannot start before the current one completes and history/balance are updated (unless orderly termination or permitted exceptions)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.3.6",
+   "text_sha256": "b55d372b4a6f33abf9c50a860a5860151a890b69758a7e61895a6d20b2e51350",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of wagering period and cutoff",
+    "Test that wagers cannot be placed after the wagering period closes"
+   ],
+   "condition": "Where the game includes a defined wagering period"
+  },
+  {
+   "id": "GLI-19:6.3.7",
+   "text_sha256": "6bd51f6fef2e3ece5bc66a1c225eb8bdbc1482c7b4be40df9068071634a33cfa",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Rules/artwork disclosing the automated selection or action on timeout",
+    "On-screen timer or equivalent showing time remaining",
+    "Unless otherwise specified or disclosed: skill/strategy selections allow at least 15 seconds with auto-selection per a reasonable strategy; non-skill selections allow at least 5 seconds with random auto-selection"
+   ],
+   "condition": "Game requires player selection during the game cycle and imposes a time limit"
+  },
+  {
+   "id": "GLI-19:6.3.8",
+   "text_sha256": "fa1948204bdcdc2b3377ce3ddf869389923ad274d07385ac91da4cd12d4aae43",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that the player is clearly given the choice before additional credits are committed, and can end the game without the additional wager if required to continue",
+    "Evidence optional additional wagers do not alter the chance of winning based solely on the decision, and effects are not misrepresented unless disclosed",
+    "For single-player games: ability to add funds when insufficient to place the additional wager (unless disclosed otherwise)",
+    "Evidence subsequent outcomes are not determined before the additional wager decision (unless disclosed)"
+   ],
+   "condition": "Game permits wagering additional credits during a game cycle"
+  },
+  {
+   "id": "GLI-19:6.4.1",
+   "text_sha256": "1a65555b2a51773763a6a29093dffe84df525568e6053a088458e2806304dc22",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork/help screens with complete, unambiguous instructions, paytables and rules; all player interaction devices affecting the same action explained",
+    "Help screens accessible without deposit or wager, describing unique features (extended play, bonus spins, double-up/gamble, autoplay, timers, symbol transformations, community bonuses, jackpots)",
+    "Minimum, maximum and other available wagers stated or deducible; wager option instructions; unavailable options indicated (e.g., greyed out)",
+    "Paytable listing all winning outcomes and payouts for each modifier/wager option with associated conditions; units of awards (credits/currency) indicated",
+    "For advertised credit awards/prizes: winnable from a single game or series (or criteria stated); decision mechanics disclosed where player choices affect likelihood",
+    "Display of changes in award value and criteria for modification (multiplier rules, calculation, timing, player effect)",
+    "Aural instructions also presented in written form; sufficient font size and contrast",
+    "Rules for coinciding outcomes, scatter wins, mixed/grouped symbols, substitutes/wilds",
+    "Multiplier artwork stating what it does/does not apply to without implying further multiplication",
+    "No 'upcoming wins' advertising unless accurate and mathematically demonstrable or progress shown",
+    "Explanation of non-wager purchase options with item and value; disclosure of restrictive features (play duration limits, maximum total win)",
+    "Scheduled games: scheduled time and wager countdown; cancellations only while countdown active; no new wagers/cancellations after expiry",
+    "Disclosure when promotional gameplay videos are edited, enhanced or sped up"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.4.2",
+   "text_sha256": "726a8e12c959117cc9dfb8906be259baa37211b25fe6801ba22b75b2faefe0ac",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork showing symbols/objects clearly displayed and not misleading",
+    "Instructions clearly associated with the symbols they describe (e.g., framing/boxing) and unambiguous where names could be confused",
+    "Symbols retain shape except during animation or clearly indicated feature changes; animations not mistakable for other paytable symbols",
+    "Disclosure of changes in symbol function/appearance and special conditions",
+    "Disclosure of symbol location/appearance limitations (e.g., bonus-only symbols)",
+    "Statement of scatter/substitute/wild symbols with applicable combinations, states, exclusions, extra pays, multipliers",
+    "Explanation of order, position and direction for awards and bonus triggers, with counts per pattern"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.4.3",
+   "text_sha256": "3921e44dc12eb2ce2f5330e959fa4ef5c7ce077ad60925f7746fce3c62960e5a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Chip/token graphics identical except for denomination; denomination determinable in mixed stacks; unique and clearly visible denomination",
+    "All denominations available (simultaneously or via selector) so players are not forced to wager above the minimum",
+    "Instructions for selecting, applying and removing chips/tokens"
+   ],
+   "condition": "If virtual representations of player chips and/or tokens are used"
+  },
+  {
+   "id": "GLI-19:6.4.4",
+   "text_sha256": "daf5551954574d81d09cc7a9a92dd04550a119646a79ddc630068f7206375b90",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Rules/help screen disclosure of pre-recorded footage, CGI and/or green screen use",
+    "Evidence the game is not represented as live and does not imply human decision-making or real-time interaction",
+    "Evidence footage/CGI is presentation only and does not influence outcomes",
+    "Tests showing displayed outcomes match outcomes determined by the game independently of the footage"
+   ],
+   "condition": "Games simulating live games using pre-recorded footage, CGI and/or green screen technology"
+  },
+  {
+   "id": "GLI-19:6.4.5",
+   "text_sha256": "9c3a5d55107bf8853570f12e48383854df84ffa3dc66132c889128c63692f2ab",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Notification to each player when the next multi-player game begins; same simultaneous wagering period where applicable",
+    "Turn-based games: clear turn indication; wagers/choices only during own turn; time limits meeting 6.3.7 and equal for all players unless disclosed",
+    "Display distinguishing each player's wagers and choices",
+    "Evidence one player's actions/outcomes do not affect others unless the rules say so",
+    "Individual settlement of each player's wagers per rules and paytable"
+   ],
+   "condition": "Games with multiple players linked to a single gaming session"
+  },
+  {
+   "id": "GLI-19:6.4.6",
+   "text_sha256": "7b7265da8d68b4138f84edfc928c57a6cfdb5b5d3ca032933fdd4b0e4171d357",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Player-facing information on rakes, commissions, fees or payout adjustments, with disclosure of any variation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.5.1",
+   "text_sha256": "72bd220445ec28e253527c2908f9f133bc53243762fd1769311ab3cf7e4025a3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.5.2",
+   "text_sha256": "a57b20bc5da784cbb1bf7398091b24bbd2ce5a7b37b0824493430514ce87f985",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Summary display of available paylines/patterns/ways; bet multiplier shown or derivable",
+    "For multi-credit wagers: statement that linear pays are multiplied by the bet multiplier, or all wagers and awards for non-linear pays",
+    "Artwork stating evaluation rules: direction, symbol evaluation method and exceptions, highest win per line, whether line wins are added, scatter pay rules",
+    "Indication of reels/columns where non-universal symbols can appear (no impossible combinations implied)",
+    "Display of paylines/ways wagered and amount (number and total wager acceptable)",
+    "Display of each winning payline/pattern/way and its award (in turn or grouped)"
+   ],
+   "condition": "Reel-based game type"
+  },
+  {
+   "id": "GLI-19:6.5.3",
+   "text_sha256": "6f39e4962338950be10e94d10485c32a10f2e358270cb1955065b1a17c5c20af",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Info available while no game in progress: variant and rules, winning hands and payouts, special rules, available player choices, number of cards per deck and decks in play",
+    "Evidence cards are drawn in order from randomly shuffled full decks, at a followable rate; pre-drawn replacement cards used sequentially with stored RNG values encrypted; no reshuffle except per rules, shuffle frozen before use",
+    "Evidence removed cards are not returned except per rules",
+    "Card faces showing value and suit with consistent suit colors; jokers/wild cards explained and distinguishable",
+    "Poker: hold/discard option; automatic notification of winning hand kind and potential award; explanation when auto-completed; held cards clearly marked; discards replaced in draw order",
+    "Blackjack: card values; immediate termination on Blackjack; clear insurance, split, double-down, surrender, card limit, dealer play (incl. soft 17), and push rules; split hand results; hand totals and 'bust' display",
+    "End-of-game results per player position: win category, hand value, win/loss/push, amount wagered, won and returned"
+   ],
+   "condition": "Card game type (games depicting cards drawn from decks)"
+  },
+  {
+   "id": "GLI-19:6.5.4",
+   "text_sha256": "8aa7732c696c208c0e644b084a84ec3cb02ba543b7a924fef661652e656eb259",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Die faces clearly showing value; standard layout (opposite faces 1-6, 2-5, 3-4) unless indicated otherwise",
+    "Description of each available wager option (e.g., craps 'Field', 'Hardway')",
+    "Clear display of each die's result"
+   ],
+   "condition": "Simulation of physical dice games"
+  },
+  {
+   "id": "GLI-19:6.5.5",
+   "text_sha256": "f77c96d7bb33c088e0144659a84b645d84a0d8ee007b59aafc67cc88a8ebc64f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Info available while no game in progress: all wagers and payouts, method of selecting wagers",
+    "Display of selected wagers not obscured by new placements (or total wagers shown)",
+    "Roulette: type and rules stated; standard casino wheel format (colors, number positions) unless indicated; zeroes uniquely labelled",
+    "Clear display of each spin's result, winning wagers and win amounts"
+   ],
+   "condition": "Simulation of roulette or other wheel games"
+  },
+  {
+   "id": "GLI-19:6.5.6",
+   "text_sha256": "5a9a868edaf12930db76d0a8ad1221485a0ecba7ef9f63e1981467a4d704feb8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Info available while no game in progress: winning draws and payouts, special rules, feature purchase rules, number of balls/numbers per pool and pools in play",
+    "Disclosure of date and time of each scheduled drawing (e.g., keno, lottery)",
+    "Evidence balls/numbers are drawn in order from randomly mixed full pools at a followable rate; additional draws from original pools without duplication; no re-mix except per rules, re-mix random and frozen before use",
+    "Drawn balls/numbers displayed and reviewable for the game duration",
+    "Player selection instructions (make/modify/clear) and on-screen identification of selections (card flipping acceptable for multiple cards)",
+    "Card/ticket discard-and-reselect explained in rules and available before game start, if offered",
+    "Keno: selection from the player field or quick pick; pre-determined draw quantity; awards by matches per published rules",
+    "Bingo: cards per rules and not identical unless disclosed; rules identifying format, layout, number range, patterns, prize categories and distribution; disclosed auto-mark; accurate proximity notifications; win on pre-determined pattern; shared-prize handling per rules",
+    "Lottery: tickets selected or quick pick; random drawing of official winning numbers; prizes per defined structure",
+    "End-of-game highlighting of hits, count of selections and hits, special hits and awards",
+    "Drawing results incl. draw order available on demand to enrolled players"
+   ],
+   "condition": "Games depicting balls or numbers drawn from pools"
+  },
+  {
+   "id": "GLI-19:6.5.7",
+   "text_sha256": "99d5bf99c60838f2a1d4e9b388bc545e7ec370bce32d2be97dc84a43e57dadea",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Info available without wager: required player choices and whether they affect outcome, how prizes are won and amounts, substitute symbol rules",
+    "Disclaimer for real-life-themed games (cards, dice, etc.) not mirroring actual probabilities",
+    "Outcome and prize revealed after wager",
+    "Documentation of whether outcomes are pre-determined (at wager) or probability-based, relying on randomness not skill"
+   ],
+   "condition": "Immediate prize/reveal/scratch ticket games"
+  },
+  {
+   "id": "GLI-19:6.5.8",
+   "text_sha256": "dcdfbadff61268a77b5107bb0b45e4b86b0fd7177d13f075d530cb4d933f6c58",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence outcome-determining elements (crash point, mine locations) are randomly determined",
+    "Artwork describing award change rate/mechanism, bonuses, manual cashout conditions, and automatic cashout triggers",
+    "Real-time display of current award value",
+    "Tests of game completion on recognized manual cashout, automatic cashout, or termination event",
+    "Unless rules say otherwise: tests that termination stops award change and forfeits pending winnings, and cashout pays the award value at time of cashout"
+   ],
+   "condition": "Risk/crash/mine games"
+  },
+  {
+   "id": "GLI-19:6.5.9",
+   "text_sha256": "77697056f32716f402f78a6c7a44c5b08cd1772adf66aa0e683acfc7851fe36d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence target location/movement is random (unless rules specify otherwise) and each attempt's outcome is random per disclosed target-type probability",
+    "Disclosure of pre-determined award values per target",
+    "Disclosure of whether aim or timing affects the outcome",
+    "Attempt counter (made and remaining/completed) for multi-attempt games",
+    "Clear display of each attempt's result"
+   ],
+   "condition": "Shooting/fishing/target games"
+  },
+  {
+   "id": "GLI-19:6.5.10",
+   "text_sha256": "f95ac21b0eaf3dffa380caf6ad42687b19a1569ffbce7c17cd2585f8c4e02c70",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Defined number of pegs and pockets/gates/holes",
+    "Disclosure of pre-determined award values",
+    "Evidence the ball/token path is randomly determined",
+    "Clear display of the ball/token, its path and each drop's result"
+   ],
+   "condition": "Drop/pachinko-style games"
+  },
+  {
+   "id": "GLI-19:6.5.11",
+   "text_sha256": "ffefa3f9752b7ead27f6938656275dc3cdbf0cbf3b163aaf68bceff71b52c25c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Unique appearance of each virtual participant where relevant to the wager",
+    "Display of finishing order for awards beyond first place (e.g., 8-4-7)",
+    "Artwork explaining exotic wager types and expected payouts",
+    "Description of initial wager selections (name, number, expected payout) and display of selections after game start",
+    "Clear results showing all result positions used to determine awards"
+   ],
+   "condition": "Simulations of sports or racing games"
+  },
+  {
+   "id": "GLI-19:6.5.12",
+   "text_sha256": "0d224a653803ac20d41186956469b5c365a986ca1512768ae6c0d74203ed409d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Puzzle viewable before each puzzle is presented; preview of award amounts before each game",
+    "Evidence awards are based on player skill in completing the puzzle unless disclosed otherwise",
+    "Evidence a presented potential winning puzzle can be completed within the pre-determined time"
+   ],
+   "condition": "Puzzle solving games"
+  },
+  {
+   "id": "GLI-19:6.6.1",
+   "text_sha256": "e5e9ca75052e9dcfcebe9349ba81b22edb021b4d704e3ddc40d1ab1443b02204",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Justification that the RNG type is suitable for the game",
+    "List of RNG instances and implementations so each can be separately evaluated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.6.2",
+   "text_sha256": "caef3ae4e712ad5bbe5bf6a6599008eb05e53f4951782b28deacdaffd298dcfc",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence RNG calls do not restrict available outcomes or vary dynamically in a way that changes probabilities (except per documented game design)",
+    "Evidence outcomes are not discarded, delayed, substituted or modified after selection due to adaptive behavior or value",
+    "Mapping documentation showing outcomes correspond to approved paytables/reel strips/decks; weighted selection unbiased; any weight changes not misleading or disadvantageous",
+    "Evidence outcomes are used immediately and sequences in generated order (per game design)",
+    "Evidence of no near-miss substitution after outcome selection",
+    "Evidence associated equipment cannot influence the RNG or selection process except as intended"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.6.3",
+   "text_sha256": "0939fc89e651904f0cb096c4a3de9b043702e1700b64ecb28d22e4c38ae72a1d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Player-facing disclosure of the outcome algorithm, commitment method and all transformations/shuffling/scaling",
+    "Server seed commitment available before wager acceptance/game initiation and associated with the game",
+    "Player access to revealed server seed, client seed, nonce/counter and other data needed to reproduce outcomes (deferred reveal allowed until seed rotation)",
+    "Player-accessible confirmation mechanism (integrated, open-source, or third-party via a clearly identifiable link) that checks the commitment, reproduces the outcome deterministically and gives identical results",
+    "Evidence committed inputs and outcomes cannot be selectively modified, substituted, omitted or regenerated based on outcome value"
+   ],
+   "condition": "Game uses a 'Provably Fair' RNG based on a commit-reveal scheme"
+  },
+  {
+   "id": "GLI-19:6.7.1",
+   "text_sha256": "2dd9a3602fe03a715e9ecb72b06d438de96a939af90cb3cbaa3770a77cc5cbc8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the game does not mislead about effect of player action, feature progression or likelihood of winning (incl. disclosures where outcomes are chance-only or progress indicators do not affect odds)",
+    "Near-miss presentation frequency not exceeding natural occurrence under game math",
+    "Evidence of no hidden functions allowing players to circumvent rules (intentional discovery features allowed)",
+    "Evidence events of chance are independent within and across games unless per rules",
+    "Final outcome displayed long enough to verify, clear, with all symbols fully displayed (bypass option allowed)",
+    "Player selection displays: no unreachable non-winning outcomes shown; for pre-determined games no other award values shown at conclusion",
+    "Disclosure of fractional credit rounding",
+    "Evidence no messaging urges chasing losses, increasing wager or continuing play on exit/attempted exit"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.7.2",
+   "text_sha256": "7db623e4ec7571b07b6c16c821605149013b37d64750e21b7e8b9cfb09f5c636",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence events of chance are independent of channel bandwidth, link utilization and bit error rate",
+    "Player disclosure where channel characteristics may affect the game (e.g., speed affecting decisions, jackpot display updates, multi-player disconnection)",
+    "If channel characteristics are used as supplemental RNG entropy: not the sole source, no integrity/fairness impact, no post-determination alteration, and player informed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.7.3",
+   "text_sha256": "8ed47ec01eaea96668328a5f265c8f0923c2b31b48301fabcb5c3f9b5edb67d7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Game math/design evidence that probability of each chance event in a paid game is constant, unless denoted in artwork"
+   ],
+   "condition": "Games incorporating a random event or element of chance affecting gameplay or outcome"
+  },
+  {
+   "id": "GLI-19:6.7.4",
+   "text_sha256": "5a864d86911184d84894576f10df26b7e208712f11cf3dcf8cefa7d1e3e6d452",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence simulated physical objects behave consistently with real-world objects (unless denoted in artwork): event probabilities analogous to physical properties, independent simulations where expected, memoryless non-adaptive behavior"
+   ],
+   "condition": "Game uses a graphical simulation of a physical object to determine game outcome"
+  },
+  {
+   "id": "GLI-19:6.7.5",
+   "text_sha256": "6243c514dbf34ff59df889ef0b4dc7fef4b3675485c1b2843a98ceaad35b0bce",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the physics engine showing consistent play behaviors and environment (or artwork indication of changes)",
+    "If the physics engine uses RNG properties: compliance with RNG requirements (chapter 5)"
+   ],
+   "condition": "Game utilizes a physics engine"
+  },
+  {
+   "id": "GLI-19:6.7.6",
+   "text_sha256": "641594013448fc518559e3b0d891dd65d4c85e1f388d0c7d859116f2229c783a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Math evidence that simulated live games have the same probabilities as the live game (e.g., 1 in 38 for a specific number on a 0/00 roulette wheel), unless denoted in artwork"
+   ],
+   "condition": "Game recognizable as a simulation of a live game"
+  },
+  {
+   "id": "GLI-19:6.7.7",
+   "text_sha256": "51e9a27bb0a15c3f9c7c9e92424a9dd1ca2ad56f02538a2cb1437da743f987cd",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Display of maximum total win value in credits or local currency",
+    "Artwork describing how capping/truncation is applied and whether it applies only within specific game states",
+    "Evidence the maximum is achievable in at least one denomination/wager category; artwork indicating where it is not achievable",
+    "Test that reaching the maximum is indicated on screen and terminates any double-up/gamble or bonus/feature state",
+    "Evidence no advertised award exceeds the maximum total win value"
+   ],
+   "condition": "Game caps or truncates winnings to a maximum total win value (unless prohibited by the regulatory body)"
+  },
+  {
+   "id": "GLI-19:6.7.8",
+   "text_sha256": "6e9f07fbbd4511bf47ad7796fbf817d788696674aeaa208841f20bb55ee01c32",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Mechanism to identify and record win order for near-simultaneous common award wins so the first trigger receives the full award",
+    "Where order cannot be determined or exact simultaneous wins are possible: full award to each winner, or player disclosure of the distribution method"
+   ],
+   "condition": "Multiple players competing for a common award"
+  },
+  {
+   "id": "GLI-19:6.8.1",
+   "text_sha256": "f0e5b687c50268cc41b8a281d01530eb07af8f29e41a4ed391245fcfbf4aa8f2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Par sheet / RTP calculation showing theoretical RTP of at least 75% (or regulator value) for all enabled wager configurations, excluding external awards unless required",
+    "Evidence the game does not adapt RTP to past payouts",
+    "RTP calculation accounting for win capping without dropping below the minimum",
+    "Optimal-strategy RTP for skill/strategy games",
+    "RTP with lowest jackpot parameters where jackpots are included",
+    "For games allowed below minimum (e.g., scratch tickets, lottery): minimum RTP displayed per 6.8.2"
+   ],
+   "condition": "House-banked game"
+  },
+  {
+   "id": "GLI-19:6.8.2",
+   "text_sha256": "b47f530a30a13c11472f3a230bba14e7b387629d3cb5ff5c343f1ebad2b827d5",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Artwork explaining how displayed RTP was determined (minimum, maximum, average) and how to realize it; otherwise identical RTP at all wager categories",
+    "Skill-game RTP based on an advertised or derivable optimal strategy",
+    "Jackpot variable contribution included in, or displayed separately from, the RTP",
+    "Displayed RTP accounting for additional wagers in intermediate states unless advertised otherwise",
+    "If displaying actual RTP: number of gameplays and time period advertised"
+   ],
+   "condition": "Regulatory body requires RTP display / RTP is displayed for a house-banked game"
+  },
+  {
+   "id": "GLI-19:6.8.3",
+   "text_sha256": "1100c33ff1a7a4b34c577af8c7a32d34e537a517c32c33bec3642104bc322f14",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Odds calculations showing each explicitly advertised top award (highest jackpot, highest non-jackpot award, highest multiplier, awards in attract/enticement messages) is winnable and has odds of at least 1 in 100,000,000 for all eligible wager categories, or artwork displaying actual odds/an exceeds-100-million message",
+    "Calculations including bonus trigger odds where the award occurs in a bonus state; combining odds only for equivalent variations of the same mechanism; separate evaluation of different mechanisms/states",
+    "Optimal strategy assumed where player choices affect likelihood",
+    "List of excluded items (promotional credits, non-value entitlements, non-advertised aggregate awards, example screenshots, fine print)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.8.4",
+   "text_sha256": "758449de556497b4d2bb76a94ea79a93a8b42497321713b6c622f4cd0a638171",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Game artwork explaining limitations on award amounts offered in lieu of merchandise prizes or associated with annuities/payment plans"
+   ],
+   "condition": "Game offers awards in lieu of merchandise prizes or associated with annuities or payment plans"
+  },
+  {
+   "id": "GLI-19:6.9.1",
+   "text_sha256": "0be0ac80dbb0af3d518eda51f873241a3749dcb07306a62848ac488ff47f5df0",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork describing bonus rules before and during play: wagers, choices, special rules, awards, multiplier ranges, special symbols, and basis of wager-based calculations",
+    "Definition of trigger patterns/conditions and retrigger behavior",
+    "Evidence trigger likelihood is not adjusted based on previous award history unless disclosed",
+    "Progress display for non-randomly triggered bonuses",
+    "Clear indication of being in a bonus state with its rules and differences from base game; not misleading",
+    "Hold features: held items indicated, criteria stated, method for changing holds explained",
+    "Multi-play bonuses: counter of plays awarded/remaining/completed; each outcome displayed long enough to verify",
+    "Temporary win meter displayed during the bonus and transferred to credit meter/account on completion",
+    "Explicit on-screen reason for premature bonus termination (e.g., max win reached)",
+    "Rules disclosing mechanics, cost and impact (award values, probabilities) of bonus buy or increased-wager features"
+   ],
+   "condition": "Game offers bonus/feature states"
+  },
+  {
+   "id": "GLI-19:6.9.2",
+   "text_sha256": "e8dd4c0249a21ddfdc4e08148304a32f4c4e34bfcc514e1996a876be03ef7982",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing no automatic selection/initiation unless: player explicitly opted in; single-choice bonus auto-initiates after at least 10 seconds (or regulator period); or community bonus with time remaining shown before auto-selection",
+    "Artwork explaining the automatic selection/initiation means"
+   ],
+   "condition": "Bonus/feature states requiring player selection or interaction"
+  },
+  {
+   "id": "GLI-19:6.9.3",
+   "text_sha256": "3e4bf53c3ab41a6a523e27a6a1aeac00140e2149d1ed2bc19d05d298bf4850dc",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork indicating accumulation events, tokens per event, number required, current/remaining count, retention across wagers/games/sessions, and forfeiture conditions",
+    "Description of conditions where tokens are not accumulated during qualifying states",
+    "For multi-game or presentational accumulation: evidence probability of like tokens does not deteriorate (unless disclosed) and no implication that play, wager or strategy improves odds unless supported and disclosed",
+    "Same treatment for sub-token/sub-symbol collection"
+   ],
+   "condition": "Game requires accumulation of tokens/symbols to trigger a bonus or win an award"
+  },
+  {
+   "id": "GLI-19:6.9.4",
+   "text_sha256": "030a9f0c4550b3dd47b2ad01275599366e3791d5d7264860ba1d3105828ff0f3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Rules describing each community bonus, payouts and player eligibility conditions",
+    "Continuous, conspicuous eligibility display (e.g., countdown timer) regardless of credits on the game",
+    "Alert of continued eligibility regardless of credits for community bonuses not dependent on credits"
+   ],
+   "condition": "Game offers community bonuses"
+  },
+  {
+   "id": "GLI-19:6.9.5",
+   "text_sha256": "98c004361485c246a71c092c1d762c06dc4ca30638ef963bdd5f9292f429b7b2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the feature recognizes the attribute (e.g., player account ID) to restore previously achieved thresholds/states on each visit",
+    "Help screens describing each persistence feature: how progress is maintained, reset/expiry conditions, how to restore progress, participating game themes and how progress is earned in each",
+    "Notification each time a threshold/state is achieved",
+    "Evidence the feature is not misleading on progression, reset conditions or likelihood",
+    "Rules stating restrictions and conditions under which progress may be altered or forfeited",
+    "Where progress is retained indefinitely: payout/odds compliance (6.8) for each player-accessible level/state, unless approved and disclosed (not required for cosmetic-only unlocks)"
+   ],
+   "condition": "Game includes a persistence feature"
+  },
+  {
+   "id": "GLI-19:6.9.6",
+   "text_sha256": "66f6a25bd812a22419cd85dc56a32f302b8c63ca705bde907d59efa4c9e7f1e1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Disclosure of save point awards (and ranges for random awards) before any wager",
+    "Notification when a save point is reached",
+    "Display of rule/award changes across levels before the game starts",
+    "Indication of limitation/expiry of saved data if not indefinitely maintained"
+   ],
+   "condition": "Game supports play from save"
+  },
+  {
+   "id": "GLI-19:6.9.7",
+   "text_sha256": "a4ad1fe2b2bac533ca0bcaa8d84c4e7b64c969a1ae86d2b26f3d518eee242b7c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Option before game start whether to participate in the pre-game feature",
+    "Disclosure of rules, awards, conditions and relative effect of each option before selection",
+    "Evidence displayed awards/probabilities/conditions are applied as disclosed",
+    "Evidence no adjustment, compensation or withholding based on prior results unless disclosed"
+   ],
+   "condition": "Player offered a pre-game feature that may affect awards, probabilities or game conditions"
+  },
+  {
+   "id": "GLI-19:6.9.8",
+   "text_sha256": "990a36fdbfc476f0b4b26c719ad1c9ed68e04c39a2448662060d979e132720aa",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork accessible without entering the feature stating maximum number of gambles or award limit and conditions where unavailable/terminated",
+    "Unambiguous double-up/gamble terminology",
+    "Math showing theoretical RTP of 100% (unless another value is advertised) and independence from the primary game RTP",
+    "Tests: entry only after uncollected primary-game wins; player choice to participate; uncollected wins available to wager; disclosure of uncollected amount and additional wager before commit",
+    "Display of selectable options and payouts and of player selections",
+    "Explicit on-screen reason when terminated before the maximum/limit"
+   ],
+   "condition": "Game offers a double-up/gamble feature"
+  },
+  {
+   "id": "GLI-19:6.9.9",
+   "text_sha256": "b0b664ff7d2c031b9a769c03974703bf14f0d083695b92fa94f59278075ce562",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Display for each mystery/random award: minimum amount (unless zero), maximum amount or current jackpot payoff/ceiling if jackpot-funded, and conditions affecting award value"
+   ],
+   "condition": "Game offers a mystery award or random award value not displayed to the player"
+  },
+  {
+   "id": "GLI-19:6.9.10",
+   "text_sha256": "d765b181a444c1780284cfa1412cdba376fc965199e12c56e1fdf41ddb6661fc",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Artwork describing the pre-reveal feature: revealed result and award, whether it applies to current or future games, whether the player may decline/cancel/modify after reveal, and effects of ending session or changing wager/selections",
+    "Evidence the pre-revealed result is not altered, replaced or re-randomized; any application/forfeiture by player action disclosed, permitted by rules and recorded in game history"
+   ],
+   "condition": "Game offers a pre-reveal feature"
+  },
+  {
+   "id": "GLI-19:6.10.1",
+   "text_sha256": "db12d8803b131fb4da7c2da2f70faf8817bb0b7e456ccba275bbed61088f131d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: progressive jackpots (increase by amounts wagered) and incrementing bonus jackpots (increase on specified conditions); excludes restricted promotional credits, single-cycle increasing awards, persistence features and static award levels"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.10.2",
+   "text_sha256": "23ce2e8385b76cbf16e6e810b93ffe6e8817430ab5d87b501713d4d59395191c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Jackpot display visible to all eligible players showing current payoff in credits or local currency",
+    "Test that the display updates at least every 30 seconds from the incrementing event (or regulator period); odometer/paced displays allowed",
+    "Where display digits are limited: a ceiling (or maximum display acting as ceiling) meeting 6.10.3",
+    "Mystery jackpot payoffs meet 6.9.9"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are offered"
+  },
+  {
+   "id": "GLI-19:6.10.3",
+   "text_sha256": "1d48741691fc721b8fe0ac2da8a44e53b66786c4450e9c17e21639c7c50c7de3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that jackpot payoff stays at the ceiling until awarded",
+    "Evidence contributions after the ceiling go to an overflow or diversion pool (unless regulator specifies otherwise)",
+    "Accurate disclosed ceiling amount",
+    "Ceiling less than or equal to the maximum total win value where capping is implemented"
+   ],
+   "condition": "If a maximum jackpot payoff limit (ceiling) is supported"
+  },
+  {
+   "id": "GLI-19:6.10.4",
+   "text_sha256": "aafff60bc98b6de6e45ff57cb009196b770ab6b536085f6e724763ab50bbb73f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Jackpot descriptions accessible without deposit or wager: qualifying wagers, winning outcomes, combinations, time limits",
+    "Artwork/rules describing communications medium imperfections and their effect on players, jackpot funding and determination, and handling of contributions on planned/unplanned retirement"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are offered"
+  },
+  {
+   "id": "GLI-19:6.10.5",
+   "text_sha256": "f80c08cf90bb2f52b4fdfc3b0e2c16d9c43adf2b26f26ad03b7614ee363bc4d5",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Odds calculation showing the highest advertised jackpot meets 6.8.3",
+    "For shared jackpots: calculation showing equivalent odds per total monetary wager across games/denominations within 1% tolerance (median expected value method), unless disclosed"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are offered"
+  },
+  {
+   "id": "GLI-19:6.10.6",
+   "text_sha256": "31b3074213cced476863fea40e5cdf0106f8da50bc43fd83a4d21632383db869",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Math showing the diversion scheme does not have an infinite mathematical expectation",
+    "Evidence diversion pools are not truncated and contributions beyond the diversion limit are accounted for",
+    "RTP calculation assuming an empty diversion pool where it funds the reset value"
+   ],
+   "condition": "Where a Jackpot Diversion Scheme is used"
+  },
+  {
+   "id": "GLI-19:6.10.7",
+   "text_sha256": "451eebd6f10ec579d3a657cf7cee168b24fa71611e1de2c90f42e7f9cef2e2d0",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the hidden trigger threshold is randomly selected at startup and each reset within the defined range (startup/reset value to ceiling or upper bound)",
+    "Evidence the hidden threshold is not accessible or determinable while the jackpot is active"
+   ],
+   "condition": "Mystery-triggered jackpots using a hidden trigger threshold"
+  },
+  {
+   "id": "GLI-19:6.10.8",
+   "text_sha256": "d0edb02bf75de1e85473bc6f84f7cfffde6a2871608cbbd0b922f4bbb483589d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that the winner is notified of the jackpot win and payoff by the end of the game, or within 30 seconds (or regulator period) of receipt from an External Jackpot Controller",
+    "Evidence contributions are not lost and payoffs are not rounded down/truncated unless carried to the reset amount",
+    "Correct credit meter crediting (currency meter, whole credit increments, or proper non-misleading conversion)",
+    "Test that the payoff resets to the reset value and normal operation continues"
+   ],
+   "condition": "When a jackpot is triggered"
+  },
+  {
+   "id": "GLI-19:6.10.9",
+   "text_sha256": "40764a3c8767818332b9b9a83e828904e991927a4abf25621d595a1dc24df559",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that an outcome matching multiple jackpot levels pays the highest possible value unless the rules explicitly define otherwise"
+   ],
+   "condition": "Games offering multiple jackpot levels"
+  },
+  {
+   "id": "GLI-19:6.10.10",
+   "text_sha256": "4e2126e78a6e35a0abb4a1372febcf87bfd21c763bcb44306852f5ecf1710370",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Description of the secure means (access controls, logging) for modifying jackpot parameters, transferring/combining contributions from disabled or retired jackpots (incl. overflow/diversion pools), and correcting errors"
+   ],
+   "condition": "Where progressive jackpots or incrementing bonus jackpots are offered"
+  },
+  {
+   "id": "GLI-19:6.10.11",
+   "text_sha256": "17f838400cfc7f2005af6dd3075653f8f02e2b8ccf309ae69743ea6594627998",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that increment rate changes affecting RTP do not take effect until the current jackpot is won (unless reliably reconciled)",
+    "Test that ceiling changes are greater than the current payoff or deferred until win",
+    "Evidence parameter changes do not decrease the odds of winning the current jackpot",
+    "Mystery jackpots: hidden threshold reselected when a change could cause an immediate trigger, within current payoff to ceiling, with no trigger without new contribution"
+   ],
+   "condition": "Modifying jackpot parameters after player contributions without disabling/retiring the jackpot"
+  },
+  {
+   "id": "GLI-19:6.10.12",
+   "text_sha256": "25e8f9c3d28de61a660c8add8afbb3af659a34095719dd7f069a8718400b17eb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Message to affected players that the jackpot is unavailable",
+    "Test that house-banked games are disabled if minimum RTP is no longer met without the jackpot",
+    "Test that the jackpot cannot increment or be won while disabled",
+    "Test that resumption restores identical parameters and payoff; hidden threshold reselected only within current payoff to ceiling"
+   ],
+   "condition": "When a jackpot is disabled"
+  },
+  {
+   "id": "GLI-19:6.11.1",
+   "text_sha256": "ce2eb5f018284e0310c2883c34d103f51f72fca9569ff04c6fecb98c278210d9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence free play/demo mode accurately represents paid game operation and does not mislead on likelihood of winning",
+    "Clear identification whenever free play/demo mode is active",
+    "Test that demo mode does not update funds available for wagering (separate meters clearly indicated)",
+    "Test that demo mode terminates on exit or conclusion and returns the player to an appropriate prior state"
+   ],
+   "condition": "If the Gaming Platform or game supports a free play/demo mode"
+  },
+  {
+   "id": "GLI-19:6.11.2",
+   "text_sha256": "4131916e4cf6da008c2f3265f9d7972423b24c4fa6d80ab113e261d062ae3d60",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Secure platform- or game-level configuration to allow/disallow autoplay and to limit number of autoplays, max wager per game, max total wagered, max total lost, other options",
+    "Test that autoplay requires manual opt-in (not default)",
+    "Test that wager option defaults match manual gameplay",
+    "Where player thresholds are supported: thresholds in effect for the whole autoplay; progress display (autoplays remaining/used, amounts wagered/remaining)",
+    "Test that autoplay ends automatically on insufficient funds or reaching a player threshold",
+    "Option to stop autoplay at completion of the current game",
+    "Test that autoplay must be re-activated after an interrupted game"
+   ],
+   "condition": "If the game supports an autoplay mode"
+  },
+  {
+   "id": "GLI-19:6.11.3",
+   "text_sha256": "79cafe89835e243c2998be5462c7578dd14fdb7a0ce53bbfc7b112a51cb73e7e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Contest rules available before entry: qualifications/objectives, awards and distribution, scheduled start/end dates and times and initiating/concluding conditions",
+    "Progress display toward objectives for objective-based contests",
+    "Out-of-revenue contests: no real money accepted or paid, contest-specific credits/points with no cash value",
+    "Timer for time-based contests; disclosure of extended-duration or event-based start/end",
+    "Separate contest mode: opt-in choice; complete current game before entering (unless simultaneous modes); same game info/rules access; contest mode message; return to original state on exit; contest meters cleared on exit unless needed for progress",
+    "Display of results/rankings and winner notification at conclusion",
+    "Virtual opponents meet 6.12.8"
+   ],
+   "condition": "Where the Gaming Platform or game supports contests/tournaments"
+  },
+  {
+   "id": "GLI-19:6.12.1",
+   "text_sha256": "934cf4e956f58d4d8d4f522cbf7cfcd048898e23894e20225837acfc88354742",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: games with one or more skill elements affecting RTP; not a basis for legal classification of skill games"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.12.2",
+   "text_sha256": "290bd9199a81de4edfa4da6bc87d0b2552b3b7ffd3204e306c5652d69b087825",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Compliance with 6.4.1, 6.3.2 and 6.7 display requirements",
+    "For non-traditional skill games: disclosure before wager that the outcome is affected by player skill and the nature of the skill required"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-19:6.12.3",
+   "text_sha256": "2da89508393f9407cbb619810487f538b34f5a4d4da20084886c7e13c4759798",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence outcome-related functions are not altered during play (unless disclosed)",
+    "Evidence of no undisclosed reflexive, adaptive or compensating difficulty for skilled players or high RTP",
+    "Notice to the player when paytables or rules change between games"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-19:6.12.4",
+   "text_sha256": "66890cafd93bde92a5bb0d10fd6f584cf42700a87dfaa6861a02c6cffdc5ff12",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence each advertised skill-based award is achievable",
+    "For skill-based top awards with a chance element: odds meeting 6.8.3"
+   ],
+   "condition": "Game with skill offering explicitly advertised skill-based awards"
+  },
+  {
+   "id": "GLI-19:6.12.5",
+   "text_sha256": "3b5cdc7087f5596ee60724c252bc2c6f573e259f4db9f37d7b8066e3543c528b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the advice feature, its availability and advantage; method of obtaining it and options",
+    "Disclosure of cost and benefit if purchasable",
+    "Evidence advice is accurate, reflects rules, and any rule changes are disclosed before acceptance",
+    "Test that acceptance is optional (unless only one possible option)",
+    "Evidence advice availability/content is consistent and does not adapt to disadvantage the player",
+    "Protection of any information store (e.g., trivia answers database) against tampering",
+    "Math showing consistently followed advice does not reduce expected RTP below the minimum (6.8.1)"
+   ],
+   "condition": "Player advice feature offered (unless prohibited by the regulatory body)"
+  },
+  {
+   "id": "GLI-19:6.12.6",
+   "text_sha256": "7474e27c5921e823b8ee96beb0626a10f99ad2bee2361dd451ff83d32ad64daf",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Instructions on purpose, usage and effect of each unique player interaction device (joystick, controller, camera, motion/image sensor, accelerometer, etc.)"
+   ],
+   "condition": "Game with skill employs unique player interaction devices"
+  },
+  {
+   "id": "GLI-19:6.12.7",
+   "text_sha256": "ead95099ec4e8db9d009a78a4137cc9f61e47fe29b627f735125e54da68c1532",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence outcome determination and skill-task evaluation occur server-side or are validated by the Gaming Platform",
+    "Description and tests of mechanisms to detect and prevent tampering with client-side operations"
+   ],
+   "condition": "Game with skill"
+  },
+  {
+   "id": "GLI-19:6.12.8",
+   "text_sha256": "4889431ebb46fdd9fddc09db5523cda952d7a0c39f8969c2031abd5001752ec8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Rules disclosing use of virtual opponents before wager",
+    "On-screen indication when competing against virtual opponents; not misleading on game nature",
+    "Evidence virtual opponents do not use player-specific or non-public information (unless disclosed) or adapt to disadvantage a player (unless approved)",
+    "Evidence virtual opponents give no unfair advantage via cheats, exploits or undisclosed functionality"
+   ],
+   "condition": "Game with skill employs virtual opponents"
+  },
+  {
+   "id": "GLI-19:6.13.1",
+   "text_sha256": "509b5e9e4f36c1876122518e70d886ac8be59c937d9027eadfcd15213480e7be",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Test preventing players competing against themselves (unless rules permit)",
+    "Evidence other players' wagers/selections are not accessible in a way giving unfair advantage",
+    "Player information and warnings about player resource features or unauthorized assistance methods",
+    "On-screen indication when competing against sponsored players"
+   ],
+   "condition": "Peer-to-Peer (P2P) gaming offered"
+  },
+  {
+   "id": "GLI-19:6.13.2",
+   "text_sha256": "ccaae578f5b0c012c9747a65dc3483b65feecf3354bd088838a613d1a58fea47",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of pot/pool amount to each player, updated with each wager or change"
+   ],
+   "condition": "Players competing for a specific pot or pool"
+  },
+  {
+   "id": "GLI-19:6.13.3",
+   "text_sha256": "c8762c18aed8aee576659171b7793b5be97a122153132006f57a17b7d2a282c5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Player mechanism to report suspected cheating, collusion or unauthorized assistance"
+   ],
+   "condition": "Peer-to-Peer (P2P) gaming offered"
+  },
+  {
+   "id": "GLI-19:6.13.4",
+   "text_sha256": "7e42eba568ea934147cfd5daa63755483a3781841181dee2bf8d6000286fe114",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Option to join a random P2P session or one with randomly selected players",
+    "Records of each player's session choice, including repeated rejection of random assignments without play",
+    "Disclosure of features/awards available only in certain sessions"
+   ],
+   "condition": "Multiple P2P gaming sessions available for selection or assignment"
+  },
+  {
+   "id": "GLI-19:6.13.5",
+   "text_sha256": "8e7caacae01ccd51a0444686de0d516c771821a41ef4629b5363d3b911d0e1aa",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of classification criteria for each skill level",
+    "Evidence displayed player skill levels are accurate",
+    "For skill-restricted sessions: allowed levels disclosed and test that only those players may join"
+   ],
+   "condition": "Gaming Platform classifies players by skill levels"
+  },
+  {
+   "id": "GLI-19:6.13.6",
+   "text_sha256": "cf14e51312dcf0f2471b167381bf8fa5773a3a0192b88c2cfcd40e2d6152a364",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "'Away from Play' status triggered by request or disclosed inactivity period not exceeding the 3.3.4 access inactivity timeout; described in help screens/rules",
+    "Notification when triggered; play prevented and turns skipped while active",
+    "Interrupted-game handling per 6.16 if triggered mid-game",
+    "Status removed on game-sensitive action with enrollment in next game; not removed for non-game actions (e.g., help)",
+    "Automatic removal from session after the disclosed period"
+   ],
+   "condition": "Peer-to-Peer (P2P) gaming offered"
+  },
+  {
+   "id": "GLI-19:6.14.1",
+   "text_sha256": "584174146da6ca9ce62b70cfc229c5fc3e61618e13ff40e505b6d5200c3a0aef",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player-facing game recall (re-enactment or description) clearly indicated as a replay of the previous game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.14.2",
+   "text_sha256": "d3b20689b4e938264cfff84e64552b6eba9701166bd9d98ab190b5002cf03331",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game recall screens enabling full reconstruction, showing items a) to o) as applicable: game name/type, date/time, denomination, final outcome display, funds at start/end, total wagered, total won (incl. jackpots), non-wager purchases, bonusing/promotional amounts, voided, rake/fees, player choices, intermediate states, jackpot award indication, skill advice",
+    "For variable intermediate states: last 50 intermediate states plus each base game state"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.14.3",
+   "text_sha256": "7afa051f2bf14907db8a589a0c6be0844b5807f2ac0f471e85c497ca1c2dc378",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of at least the last 50 events of completed bonus/feature states with each outcome (win or loss)",
+    "Recall showing symbol/selection positions relied upon for awards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.15.1",
+   "text_sha256": "2a0c6f0baa4ffea079aa5246c47dd77242575d933842b8f269d3a47b767348b4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that disabling a game in progress lets players conclude the current game (bonus rounds, double-up/gamble) immediately or when next available",
+    "Test that the game is inaccessible after conclusion"
+   ],
+   "condition": "Game or gaming activity disabled while a game is in progress"
+  },
+  {
+   "id": "GLI-19:6.15.2",
+   "text_sha256": "c41169c449dabd19f4cf3707b4add2fa38484363c5cf477935a888f58a27e849",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Function for authorized personnel to void/cancel pays or plays",
+    "Evidence gameplay status, game history and credit meter/account balance are updated at each phase of voiding/cancellation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.16.1",
+   "text_sha256": "7329a8c0875c5703c0f3389a082f97ddf053aac26f38c6bcdffe5caf8851f910",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition: interrupted games result from communication loss, platform restart, device restart/malfunction, abnormal application termination, or game-disable command"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.16.2",
+   "text_sha256": "0fda9418427683c683e4198903598dd310a0fbd28d588d8f998775d312732094",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that wagers in continuable interrupted games stay pending with funds held until completion",
+    "Player account display of wagered amounts, pending winnings and other funds held in interrupted games",
+    "Rules/T&Cs for resolving non-continuable interrupted games and test that resolution follows them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.16.3",
+   "text_sha256": "2765f03310d793c1e3ef3350a8e1809e1f97cd28578ff5d7e00e925bdeef0834",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Means for players to complete interrupted games; test that the interrupted game is resolved before another instance of the same game can be played",
+    "No-input games: return to completion state with history and balance reflecting a completed game",
+    "Single-player games needing input: return to state immediately prior to interruption (unless disclosed recovery rules supersede)",
+    "Multi-player games: platform completes the game for the player per rules, updates history and balance, shows which decisions it made, and other players are unaffected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:6.17.1",
+   "text_sha256": "3ff97ff7881e45487732c7d3b0482092a3f098e2dc3dee3b37c7c7f89cd976be",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence any RNG determining/influencing virtual event results meets chapter 5 and 6.6",
+    "Compliance with GLI-33 'Virtual Event Wagering' requirements",
+    "Note: exempt from minimum RTP unless regulator requires; non-RNG implementations evaluated case by case"
+   ],
+   "condition": "Virtual event wagering offered, as authorized by the regulatory body"
+  },
+  {
+   "id": "GLI-19:6.18.1",
+   "text_sha256": "4be2b241b4b2d69f54ef99de2b9a99918fcd5ca79f0836e9d040e9808e79add5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the live game setup: real-time audio/video feed to all players and player instruction channel",
+    "Live Gaming Studio personnel procedures complying with GLI-LGS and regulator-specified controls",
+    "Live Gaming Studio Assessments per GLI-LGS frequency where required by the regulatory body"
+   ],
+   "condition": "Wagers placed through a Gaming Platform on live games conducted in a Live Gaming Studio"
+  },
+  {
+   "id": "GLI-19:6.18.2",
+   "text_sha256": "70cc11eb00226904943fd50fde7b4bb1b0618e090d34a3807a8d89487812907e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Live game rules programmed into the Gaming Platform; conditions for accepting/rejecting/partially accepting wagers",
+    "Per-wager acknowledgement of acceptance/rejection/partial acceptance with amount",
+    "Clear, timely, sufficiently visible attendant and wager messages (e.g., 'Place your bets', 'No more bets')",
+    "Player disclosures: minimum signal connection requirements; interruption handling rules; possibility and resolution of human/equipment error; correlation between platform wagers and video feed (incl. physical chips/tokens); transmission delay disclosure for live-monitored events",
+    "Records of each player's table/game and attendant selection, including repeated rejection of random assignments without wagering",
+    "Evidence no information is provided that aids predicting outcomes, tracking cards, analyzing probabilities or strategy (unless rules allow)"
+   ],
+   "condition": "Live games offered"
+  },
+  {
+   "id": "GLI-19:6.18.3",
+   "text_sha256": "de8e3d1921ae091b5e2d9eb43c92a350e7cc95eeca349f40660d07d85182303f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence tipping is optional, player-initiated, independent of wagering, not required for participation, does not slow gameplay and does not affect outcomes/RNG/equipment",
+    "UI distinguishing tips from wagers and confirmation screen before finalizing a tip",
+    "Test that tips are deducted from winnings or balance and rejected if causing a negative balance",
+    "Tipping transaction records separate from wagers"
+   ],
+   "condition": "Where tipping functionality is allowed by the regulatory body and offered"
+  },
+  {
+   "id": "GLI-19:6.18.4",
+   "text_sha256": "4ccfaaaff9e75c8a7ff07f48f8eaf175238be18ea07aaacc52c601107f38dd9f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence remote rules, artwork and functionality are consistent with those for on-premises players",
+    "Evidence remote participation gives no advantage or disadvantage in rules, paytable or eligibility to win"
+   ],
+   "condition": "Remote players participate in live games together with on-premises players in a Gaming Venue"
+  },
+  {
+   "id": "GLI-19:6.18.5",
+   "text_sha256": "6afeeb917e6c27be42e9de88734295f60c791e15ba3b6326561ce39dd475a228",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of Live Gaming Equipment that generates, detects or transmits outcome data or is used by attendants, with applicable GLI standards/regulator requirements (e.g., GLI-29 for shufflers)",
+    "Certification evidence for non-COTS equipment; for MOTS components, certification of the modifications"
+   ],
+   "condition": "Live games using Live Gaming Equipment"
+  },
+  {
+   "id": "GLI-19:6.18.6",
+   "text_sha256": "bb350a9388955edde92a6719f4e31d389443043b787a7f4a873ff92589f53ed3",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Studio Control Server recording all live gaming activity and outcome data",
+    "Equivalent-quality real-time audio/video feed incl. artwork not displayed by the platform; equivalence measured on each connection/reconnection",
+    "Established, enforced and disclosed minimum signal connection requirement",
+    "Test that no one can access outcome data before wagers are finalized",
+    "Mechanism for authorized employees to void or adjust outcome data"
+   ],
+   "condition": "Live games offered"
+  },
+  {
+   "id": "GLI-19:6.18.7",
+   "text_sha256": "572cd38975d67d03b59b0eb7d8ca1d9ff73361250cbe81c9371ed71ff17b9d58",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence outcome data is recorded by the Studio Control Server, posted to the Gaming Platform and available to players immediately after generation/detection"
+   ],
+   "condition": "Live games offered"
+  },
+  {
+   "id": "GLI-19:6.18.8",
+   "text_sha256": "aa1b0b912c781cc8cfc63e4592106937e3a5a206e82c56cfc60033f84062dd04",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Accuracy evidence for automated recognition software reporting outcome data to the Studio Control Server",
+    "Evidence the software exposes no information that could compromise the device (e.g., cards in the shoe)",
+    "Evidence the software does not modify device behavior beyond its function",
+    "Manual operation mode for correcting erroneous results (where not corrected on the Studio Control Server), with player notification when in use"
+   ],
+   "condition": "Game outcome data automatically registered by Specialized Devices"
+  },
+  {
+   "id": "GLI-19:6.18.9",
+   "text_sha256": "a03b792d5489c2b6b5246ed46995aeaf88621194b957234d3aa0c1efb5e81402",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence outcomes are digitized and securely transmitted to the Studio Control Server via Specialized Devices without alteration (unless approved)",
+    "Test that outcome data matches the device outcome; procedure treating the Physical Randomness Device outcome as correct on discrepancy"
+   ],
+   "condition": "Live games using Physical Randomness Devices"
+  },
+  {
+   "id": "GLI-19:6.19.1",
+   "text_sha256": "3c0c20c8ad036b04349924e35dea342c122d2a676ea57952e7e62133d76bcaeb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Real-time audio/video feed of host player gameplay to spectators",
+    "Evidence the host player's games meet this standard"
+   ],
+   "condition": "Spectator wagering authorized by the regulatory body"
+  },
+  {
+   "id": "GLI-19:6.19.2",
+   "text_sha256": "ebfbad9b63d912831f597852991df2adee33979d190bdd58f55d2670d4b3c9fe",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "UI indicating when spectator wagers/choices/outcomes are based on host gameplay",
+    "Description of spectator wagering functionality, settings and defaults for host and spectator players",
+    "Host control over whether spectators may participate",
+    "Spectator access to the same game information and rules",
+    "Evidence host wagers/choices/outcomes are not influenced by spectators; host not shown spectator wager information",
+    "Notification when the host is a sponsored player",
+    "Records of spectator host selections, including repeated rejection of random assignments without wagering",
+    "Spectator tipping compliant with 6.18.3"
+   ],
+   "condition": "Spectator wagering authorized by the regulatory body"
+  },
+  {
+   "id": "GLI-19:6.19.3",
+   "text_sha256": "eced7bf35a066b949dcbe762300df13712b1f87119184f8700f2d6ea18786ec1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Disclosure of proportionality rules (bet scaling, payout ratios) before game/wager",
+    "Test that spectator balance updates in conjunction with host balance",
+    "Opt in/out for subsequent linked games; no retroactive cancellation after host game initiation",
+    "Spectator choice whether to auto-wager additional credits when the host does"
+   ],
+   "condition": "Linked spectator wagering offered"
+  },
+  {
+   "id": "GLI-19:6.19.4",
+   "text_sha256": "02ec58e3e62c02521295480efff70d5b5970c01edf92c5ebb2fb928eb86888bf",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Each performance-based wager specifies the metric, settlement condition and odds/payout structure",
+    "Test that wagers can only be placed before contributing host games end",
+    "Evidence host cannot see spectator wagers on their performance",
+    "Test that wagers are voided/cancelled if the host session ends prematurely unless already resolvable"
+   ],
+   "condition": "Performance-based spectator wagering offered"
+  },
+  {
+   "id": "GLI-19:A.1.1",
+   "text_sha256": "b816d5283775f3e32c8d8fc2774b4ea56165b5109eec2d2d1b89a1db00c7d6be",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Appendix A internal control procedures are reviewed in an internal controls audit, alongside regulator MICS; responsibilities may be shared among operator, suppliers and service providers"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.1",
+   "text_sha256": "f4c94900ba5b6926d492dcbddbe5fd23fd8afd5c82cd6a7b81208d53d8f25ab8",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented internal control procedures for interactive gaming, including wager and financial transactions, established, maintained, implemented and complied with"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.2",
+   "text_sha256": "30183a299351dcca32c50fbd307471a3a449e7eaa1ccdb0bc73c90931ced50cf",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Procedures for maintaining 'Information to be Maintained' records and other required logs",
+    "Documented retention period consistent with regulatory requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.3",
+   "text_sha256": "e88e46a95699cfe8a9ea92b5aae88bd37679792beb094ea5da1e3a3196a15176",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Risk management framework document covering: automated and manual risk procedures; personnel management with access controls and segregation of duties; fraud and suspicious conduct identification/reporting; integrity and compliance controls; AML/ATF compliance program description; description of all system software applications; all forms of interactive gaming offered; all integrated third-party service providers; other regulator-required information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.4",
+   "text_sha256": "59c25bcf188a721eed09679a6571b9fc9f45104ac0656920ea635fa465835648",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Third-Party Service Provider governance framework (evaluation, monitoring, management, interface and control verification)",
+    "Register of each Third-Party Service Provider and services provided (e.g., payments, KYC, geolocation)",
+    "Process to flag third-party service interruptions/failures and incident log with date/time, duration, nature, impact on system performance and resolution"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.5",
+   "text_sha256": "eda12a2efd1a8cfd0bad2d94b05a0058527f251ce8081aa665394b0f667185d5",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Procedures addressing prohibited/restricted players: employees, subcontractors, directors, owners, officers or household members (where regulator requires; test accounts excepted); underage or deceased-PII use; operation time-out/suspension lists; regulator exclusion lists; wagering on behalf of another; other prohibitions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.6",
+   "text_sha256": "93b6c11417193ea00e82b708eb9134cab2cf7ce37d7e1256f71a3367f44318ba",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Workstation access procedures: secure logon limited to authorized personnel; configuration changes only via authorized secure process",
+    "Where user sessions are supported: login with own credentials; options tied to user account; documented inactivity timeout/lock period and re-authentication per workstation type; documented lockout controls (failed attempt count, measurement period, lockout duration, automatic release)",
+    "Documented alternative controls where listed controls are not appropriate"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.2.7",
+   "text_sha256": "51f051aec4b22ef91c5ef1dbef68242544c4114ec455e3cccd15174c385b4562",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Test account procedures: authorization of testing and assignment of accounts; issuance and segregation of test funds (who may issue, maximum amount, permitted purpose); records of all test accounts (active periods, assignees); auditing of test activity and report/record adjustments"
+   ],
+   "condition": "Operation establishes test accounts"
+  },
+  {
+   "id": "GLI-19:A.2.8",
+   "text_sha256": "c9ee5e105b28c6fd4b3fe646664c07daa6b813ee46c7ab9741235086c7825cf2",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Responsible gaming plan with policies and procedures and evidence they were followed, available to the regulator",
+    "Measures to detect indicators of gambling-related harm or elevated risk",
+    "Policies on actions/interventions for at-risk activity",
+    "Audit-trail records of responsible gaming reviews, actions and player interactions",
+    "Training on hire and regularly thereafter, with records of required personnel, training type/frequency, and training/testing completed",
+    "Socially responsible advertising standards, including encouraging affiliates to adhere",
+    "Procedures for evaluating and continuously monitoring the plan"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.3.1",
+   "text_sha256": "70e78592e9b84073b244ff02625135302a8671671ca0d26c31e0187f942546a7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence of adequate reserves covering player funds and operational liabilities as determined by the regulatory body",
+    "Player funds held in trust in a segregated account or a special-purpose segregated account controlled by an independent entity with independent director(s)",
+    "Procedures to safeguard and account for player funds and prevent commingling"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.3.2",
+   "text_sha256": "d4231413fc5458593103c5bc2439bf7c71d0b1d5b427e5e35967f92434c7aca0",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented procedures to identify taxable payouts (single or aggregate) and complete required tax documentation before payout"
+   ],
+   "condition": "Where the jurisdiction has taxation laws and regulations"
+  },
+  {
+   "id": "GLI-19:A.3.3",
+   "text_sha256": "3004ad7a36819936370487c45cad6449e0fe4b5381893dd3d8f98c698c1e77eb",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Player means to lodge complaints/disputes available 24/7 and to notify the regulatory body if unresolved",
+    "Retention of all complaint correspondence for a documented period",
+    "Documented complaint reporting and resolution process with the regulator, including response times and escalation to an independent external channel where provided"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.3.4",
+   "text_sha256": "70a0bc4a3a03f35d9fe141a309659043e9fc3d3b9050f6b44b2bb8315d628064",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Retention of chat logs and email correspondence for a documented period",
+    "Chatbot/virtual assistant: clear notice it is not human; accessible option to reach a human representative; human review of chatbot logs at documented intervals for accuracy, sentiment and policy adherence"
+   ],
+   "condition": "Operation provides chat features for players to communicate with the operation and/or other players"
+  },
+  {
+   "id": "GLI-19:A.3.5",
+   "text_sha256": "d661de8f4143ba8cb8716f75743a5d3488af068cc5fcd3c3a08094d497a98a20",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Privacy policy and handling of PII and funds-related information per applicable data privacy laws; confidentiality and authorized disclosure only",
+    "Procedures designating a responsible role; inventory of information collected, storage locations and servers/devices; protection and monitoring for suspected compromise; data breach response including regulator notification where required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.3.6",
+   "text_sha256": "fbaf0d4df0cc9d5617e67d6a7516890f5834e9da52aee36b1a9eb3b208b20ab1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "configuration_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence financial transactions comply with commerce regulations and regulator requirements",
+    "Data minimization and protection of sensitive financial information",
+    "Transaction records with unique IDs, no unnecessary sensitive data, protected with security/backup/recovery controls, reconciled at documented intervals",
+    "Monitoring of payment processing for errors, failures, interruptions and suspicious activity, flagged for investigation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.3.7",
+   "text_sha256": "cf21078ee4a17d8ab2fb96fcee8ffe9caca0f1fb3b36fbafd1c2402171fef646",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented policies for Geolocation Solution use",
+    "Procedures to identify and deploy latest approved Geolocation Solution updates/patches under change management",
+    "For secondary solutions: regulator-approved switching criteria, logs of each switch and reason, periodic review of switching events",
+    "Formal documentation and approval of any internal geolocation logic applied before requests"
+   ],
+   "condition": "Where Geolocation Solutions are used"
+  },
+  {
+   "id": "GLI-19:A.4.1",
+   "text_sha256": "90bbd8779dec7db48d9bd18a11c62025518d3c9b50f0bb37d25026ab892e9a42",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Public display content that is complete, unambiguous and not misleading",
+    "Aural content also in written form; sufficient font size and contrast",
+    "Consistent information and meaning across all languages",
+    "Change log for public display content"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.2",
+   "text_sha256": "533ecd68cac35714093fc5a1cb5dd05484dcabfd109dfd9649d89a2e5d1d2eb1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Comprehensive gaming rules available via T&Cs, help screens or other interfaces",
+    "Date/time-stamped, prospectively applied rule changes; rules at session start govern",
+    "Rules covering as applicable: accepted payment methods; merchandise/annuity/payment plan awards; malfunction and disconnection handling; non-wager purchases and prices; prohibited/restricted persons; handling of undecided wagers in interrupted games incl. documented period; contact and complaint/dispute process incl. regulator escalation; rounding method and increment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.3",
+   "text_sha256": "8989b469c0281b4e23d0d8fe3bde0ae918526dd3097755b5bb44254baf172ba9",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player protection information as required by the regulatory body, e.g.: risks of excessive play and help resources; no underage play statement; available responsible gaming tools and how to use them; methods to detect unauthorized account use; operation contact info; regulator contact info/website",
+    "Regular testing of third-party problem gambling links and interim alternative support (e.g., toll-free helpline) if a link fails"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.4",
+   "text_sha256": "1ef7e9d8cf184890b75a4773a5a5572a4a4f993c1102ad39cd2ebbb27ede93ca",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Terms and conditions available to players, including as required by the regulatory body: legal participation statement; advice to keep credentials secure; credential recovery, required changes and strength requirements; inactive account conditions and actions; treatment of undecided wagers in interrupted games before time-out/suspension/closure; deposit/withdrawal timeframes and limits incl. currencies, conversion rates and sources, and fees; notice of activity monitoring/recording; operation's rights to refuse accounts, refuse deposits/withdrawals, and suspend/close accounts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.5",
+   "text_sha256": "2ead4ca7effba450739ffb0333a1fc3349945d8806a77feb0bcff02d13d158ab",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Privacy policy available to players, including as required by the regulatory body: PII collected; purpose; retention period or criteria; disclosure conditions; affirmation of measures against unauthorized disclosure; other items required by jurisdictional data protection law"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.6",
+   "text_sha256": "af6ddd670d07c3366e37d49f5b9dd0298fff41d02bae1a361ea08107f2505ffd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player-accessible offer terms for each bonusing/promotional offer: presentation, activation and expiry date/time; eligibility and participation limits; gameplay requirements and game/paytable restrictions; qualifying criteria and issuance frequency; restricted credit conversion/withdrawal terms; order of use of bonus credits for wagers; award notification method; cancellation/expiration rules; other offer-specific information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.4.7",
+   "text_sha256": "3dc1ce8bad8ec4288f0042886c56514cf986c01bc6249f03e94447d6f808a546",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Rules available before registration/participation: entry, advancement and completion conditions; awards and distribution; scheduled start/end dates and times and initiating/concluding conditions; name of any organization conducting the contest",
+    "Procedures recording results and publishing them for registered players for a reasonable period (public for competitive contests; individual for non-competitive)",
+    "Results available on request: name, dates/times, number of entries/players, entry fees (if any), total prize pool/awards, amounts paid per category or objective"
+   ],
+   "condition": "Contests/tournaments offered"
+  },
+  {
+   "id": "GLI-19:A.4.8",
+   "text_sha256": "3596744ac7ad40a8b334ef94515be22ff855006d022c165fd39742d09007f75e",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence each language version of a game has identical RTP, odds and awards",
+    "Game instructions and information in each version's language with the same meaning across versions (international gaming terms may stay untranslated)"
+   ],
+   "condition": "Interactive gaming offered in multiple language versions"
+  },
+  {
+   "id": "GLI-19:A.5.1",
+   "text_sha256": "606911132f0b00ad1d6c88e60994f54bd89c3f860955ab7649a1c2d12ec095b5",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "RNG monitoring procedures appropriate to the design, e.g., seeding process review, statistical analysis of outputs, anomaly/degradation detection (incl. mechanical wear), verification of output-to-symbol mapping",
+    "Secure logging and escalation of detected RNG abnormalities",
+    "Restricted, controlled and logged access to RNG software, hardware and seeding mechanisms"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.5.2",
+   "text_sha256": "e9fbbee9457ae0ff28f7f2762a7153048db88c536a9f66b034e5ad315daf49cf",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Current PAR sheets with theoretical RTP for each house-banked game",
+    "Records of initial theoretical RTP and changes (dates, types, recalculated RTP), with new baseline for material changes",
+    "Accounting for bonusing/promotional credits so actual RTP is not distorted",
+    "Actual vs. theoretical RTP monitoring with defined frequency, measurement periods and variance thresholds by volatility/volume, sufficient granularity, automated alerts where practicable",
+    "Logging/escalation of abnormalities and corrective actions",
+    "Where a third party monitors RTP: data access, results available to the operation, prompt discrepancy communication",
+    "Retained records of methodology, thresholds, periods, data analyzed, results, discrepancies, investigations and corrective actions"
+   ],
+   "condition": "Applicable house-banked games offered"
+  },
+  {
+   "id": "GLI-19:A.5.3",
+   "text_sha256": "78d4c91f971f4f95217ec2a322870939b4492b0be53ce5b509ffd439869067a2",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures and controls to identify and flag errors/malfunctions in game execution, result processing, and calculation, crediting or payment of winnings"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.5.4",
+   "text_sha256": "9fb7b7c1cca35dd5db7c81f33690cdd421b9037c0f6d90baa6fa3b5e75e0c2c5",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Interrupted game handling procedures",
+    "For games that cannot continue due to system failure: return all wagers, update game history and balances, inform the regulatory body where required, disable/suspend games likely affected by the same failure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.5.5",
+   "text_sha256": "c9e84a205abe69b3f875c646c1c2b59b4b15a58e590220402e802096b07cb979",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Procedures for manually disabling/suspending games or gaming activity with records of date, time and reason for each"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.5.6",
+   "text_sha256": "200460b8e4b3d927f1673d63b0580445e0ec6c9e812d88591f24b5c18f1e5ab5",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Procedures ensuring jackpot contributions in RTP are not recognized as revenue",
+    "Jackpot transfer and modification procedures",
+    "For large jackpots over the regulator value: verification and payment with independent reconciliation and operation signoff; handling of indeterminable multiple triggers; disbursement options incl. periodic payments",
+    "Independent reconciliation of contributions and awards for configurable jackpots (paid, displayed, or held in separate accounts payable to players)",
+    "Monitoring to flag jackpot determination/payment errors",
+    "Jackpot retirement procedures for distributing outstanding contributions"
+   ],
+   "condition": "Progressive jackpots or incrementing bonus jackpots offered"
+  },
+  {
+   "id": "GLI-19:A.5.7",
+   "text_sha256": "128fe850d2528e095b0b4245a4cc8d8768c5bde815b2642bc4daf3ca1221e4ef",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Processes mitigating sponsored player conflicts of interest and unfair advantages (roles, relationships, system access, nonpublic information)",
+    "Controls preventing sponsored players placing private wagers from accessing advantage-giving software/information",
+    "Controls ensuring operation-funded gameplay funds and winnings cannot be withdrawn/transferred/retained by the sponsored player",
+    "Evidence the operation does not profit beyond applicable rake, commission or fee"
+   ],
+   "condition": "Sponsored players participate in P2P gaming or spectator wagering"
+  },
+  {
+   "id": "GLI-19:A.6.1",
+   "text_sha256": "125ca83be6fa4f0f996f3c57c234467a3b7f8592aefb2a3403f2f2466887365d",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Processes and procedures satisfying section 3.2 'Player Account Registration and Verification' for manual operations"
+   ],
+   "condition": "Player account registration, verification and/or activation performed manually by the operation"
+  },
+  {
+   "id": "GLI-19:A.6.2",
+   "text_sha256": "35017d1a8a2f23b16608642f4e880cc0869419a93c845c896a6348a1fcdf928c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures to reasonably prevent players holding more than one account (directly or via proxy) unless regulator authorizes",
+    "Investigation and action procedures for identified duplicate accounts, incl. good-faith retention of one account for inadvertent cases"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.6.3",
+   "text_sha256": "6c5934a6af0cdb6aadb52ca98b40a7abfeaa782d876150edef29f6e3cf7a987d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Procedures for player account tasks on request or as necessary: accessing/updating registration info and PII; generating transaction logs/statements; establishing/updating credentials incl. MFA settings; managing payment methods; identifying/managing inactive accounts; closing accounts and handling remaining funds"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.6.4",
+   "text_sha256": "3a1f7ea63201dd1bfb968d5c3181525c277f37140df692efb3357681f6c82dea",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Measures to verify payment methods/financial accounts are owned by or authorized for the player",
+    "Safeguards to identify and respond to elevated-risk transactions, incl. AML/ATF obligations (review, verification, restriction, rejection)",
+    "Processing of withdrawal requests within a documented period unless delayed by a complaint or investigation, with investigations documented and available to the regulator"
+   ],
+   "condition": "Financial transactions performed manually by the operation"
+  },
+  {
+   "id": "GLI-19:A.6.5",
+   "text_sha256": "4d7407004a2bb2bc955bbe563eb83d444d74a6fa1a70e7cef3c58754b81be150",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures implementing and managing responsible gaming tools per section 3.4",
+    "Monitoring to flag failures of limitation, time-out, suspension or other responsible gaming enforcement",
+    "Commercially reasonable efforts to stop direct advertising/marketing to suspended players' contact methods"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.6.6",
+   "text_sha256": "aad1b63f101b51fb9f48c16487e5323f5a9b6d74c43d8e624953eddce19d5be9",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Risk-based monitoring controls: detection of false/misleading identity information; flagging unauthorized internal or external account access/compromise and safeguards against unauthorized changes/removal; review of transactions and aggregated activity for enhanced due diligence or reporting (e.g., rapid open/close, transactions without gameplay)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.6.7",
+   "text_sha256": "3abb34464233318e82a018fc37622481bfb775a3cceb43a038ebc87aef33ac64",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented policy for fraudulent accounts: records sufficient for identification, investigation and disposition; suspension/restriction of accounts used fraudulently (incl. providing access to an underage person); handling of associated deposits, wagers, payouts and funds"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.6.8",
+   "text_sha256": "2b14e8db60b0a1f9402b2760bac2a78d8210a17c14e5ab553ab5aa0ae37a6fa5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Player-available documentation of how loyalty points are earned, accumulated, adjusted, expired, forfeited and redeemed",
+    "Evidence awards/redemptions are equally available to all players meeting the qualification level",
+    "Secure redemption transaction automatically debiting the balance",
+    "Records of all loyalty point transactions (earned, redeemed, adjusted, expired, forfeited, reversed)",
+    "Loyalty balances and history available to players on request"
+   ],
+   "condition": "As required by the regulatory body, where a player loyalty program or comparable benefit arrangement is offered"
+  },
+  {
+   "id": "GLI-19:A.7.1",
+   "text_sha256": "bb10b3fc0e468d4916b286a7143f6894d07b4b133c1de94a305ffa1f0040cfdc",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Procedures to assess Remote Player Device security and Player Application integrity information for player access risks, including unavailable, bypassed, unreliable or compromised OS security checks or attestation services"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.7.2",
+   "text_sha256": "01e3e5c63240054115f5190bd04041cbe8b0593b10ca82762cf06e403fa35988",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Procedures monitoring suspicious device usage (many accounts per device, many devices per account, devices linked to suspicious behavior)",
+    "Documented risk-based detection criteria (thresholds, monitoring periods, risk indicators) incl. regulator-specific criteria",
+    "Records of flagged activity and investigations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.7.3",
+   "text_sha256": "4054567eacc7d614ead2b71a4468e20cd1959aedfa4deb5c43afe62ca43e15b4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Incident response procedures for device/application compromise, tampering, interference or suspicious usage (e.g., logging out the player, restricting functionality, blocking wagering/financial transactions, investigating alerts)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.8.1",
+   "text_sha256": "df4e03ccf98a92aa0a0607f117cb4f2ce8d4f7bfbefb81f20db1ea494eebd30d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Complete, accurate, auditable records of integrity/fraud/AML monitoring activities, alerts, reports, investigations, decisions, actions and reasons, regulatory notifications, AML/ATF documentation and supporting evidence"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.8.2",
+   "text_sha256": "446c991b10cc5954a15d846be2cc3e4c6bfca4f4c7dea2ec0298288950410588",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Integrity and compliance program with documented policies, procedures, controls and monitoring incl. AML/ATF",
+    "Continuous system monitoring to flag security threats, integrity issues, service disruptions, improper operation, unauthorized access or exposure of sensitive information",
+    "Review/update of the program at documented intervals and when risks, experience, regulations or environment change"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.8.3",
+   "text_sha256": "5fc1c758bfdafe11a330736215d7354f614ad1d2230dd05458b95ebdbac4f700",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Risk-based procedures to identify, document, review, investigate, escalate and respond to suspicious player activity (coordinated/prohibited activity, misuse of automated tools)",
+    "Review of alerts, reports, complaints and other indications",
+    "Actions on suspicious activity (refuse, delay, suspend, void, cancel or limit wagers/transactions; restrict, suspend or close accounts) where permitted",
+    "Reporting of integrity concerns to personnel and, where required, to the regulatory body or other authorities"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:A.8.4",
+   "text_sha256": "e8e5b63f771a6214a9faabb0c3b0bbf7a56c2bdee5cacc3083a0645230cc5ffd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "AML/ATF policies and procedures",
+    "Ongoing training records for relevant personnel on identifying, handling, escalating and reporting suspicious transactions",
+    "Designated AML/ATF compliance individual(s) responsible for reporting to authorities",
+    "Automated systems/monitoring tools/data analysis detecting money laundering and terrorist financing, incl. structuring"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:B.1.1",
+   "text_sha256": "36f0fa1eddeed6df2d1d52da59bfb3a1239a856c47c7327f36401a68de023480",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Integrity and Security Assessment against applicable GLI-GSF controls and tests plus regulator-specified controls, with methods selected on scope, architecture, configuration, deployment model, data flows, third-party relationships and risk profile of the GPE",
+    "Assessments at the GLI-GSF frequency unless the regulatory body specifies otherwise"
+   ],
+   "condition": "Where required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:B.2.1",
+   "text_sha256": "4fe0a32e547d46960c80c36e56e77ee4c582c59503f298b4e7ac2f8a16f163fc",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Assessment scope covering GIS Controls Audit and GTS Assessment of GPE critical components: components handling sensitive information (PII, credentials, financial transactions, encryption keys, RNG seeds/outcomes); RNG components; gaming activity state/history components; points of entry/exit incl. interfaces and third-party connections; supporting communication networks",
+    "Inventory/data-flow documentation identifying these critical components"
+   ],
+   "condition": "Where Integrity and Security Assessments are required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:B.2.2",
+   "text_sha256": "723c4bb8d7a5251d550bf4c4bf5fa1bc74305712f59825cddffc0c285f939f1b",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GIS Controls Audit of administrative, technical, physical, environmental, incident response, risk management and gaming security controls using GLI-GSF-1 (Common Controls), GLI-GSF-5 (Online Gaming Controls) and other applicable GLI-GSF modules or regulator-required controls"
+   ],
+   "condition": "Where Integrity and Security Assessments are required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:B.2.3",
+   "text_sha256": "197a85f104a3ebb2d4b04dbafd62a4bfa10e183e015180946704ee77988d6fc5",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "GTS Assessment report per GLI-GSF-2 as applicable: vulnerability assessments (platforms, websites, applications, internal/external/wireless networks); penetration tests; cloud security assessment; firewall security assessment (configurations, rule sets); risk assessment; validation of findings excluding false positives; additional regulator-required testing"
+   ],
+   "condition": "Where Integrity and Security Assessments are required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:B.3.1",
+   "text_sha256": "1474077ff475cfe96ec02d89856c161dbc845476d1cd8496a194af7a5fb9f5e3",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Vulnerability scan reports for internal and external GPE networks per GLI-GSF-2, at the GLI-GSF frequency unless the regulatory body specifies otherwise"
+   ],
+   "condition": "Where required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:C.1.1",
+   "text_sha256": "9d979d6c358a0d2e9b1187c7888420a1871f2dbf213a6ade34d3e18da039e6a3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Appendix C covers KYC and Geolocation Service Providers and Solutions; regulator or operation may require independent third-party assessments"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.1",
+   "text_sha256": "984863658634bc4d2ab89812971a3989f75da1403e023a346f0d48769dc731a6",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "KYC Service Provider commitment (e.g., contract terms) to support and comply with regulator/operation requests for independent assessments and evaluations of identity verification accuracy, eligibility assessment and identity fraud/impersonation detection"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.2",
+   "text_sha256": "573f13e0e53d40217fcd42b063c79eadb903b8df8a1efb963ab56f3d97c7b16d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "List of identity data sources used (e.g., governmental databases, authoritative/credible sources) and justification of reliability",
+    "Use of multiple independent sources where appropriate and where required by the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.3",
+   "text_sha256": "6514af8f5c4092d372ffc7c1ed5c4c5209e924348fe72e19c24dd0c448f3eb19",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Matching rules and tests: exact match of last name (allowing suffix, punctuation, spacing, hyphenation differences; compound surname partial matches with other verified data), date of birth, and full/partial government ID number",
+    "Reasonable-variation match of first name (nicknames, variants, minor misspellings) and residential address (abbreviations, formatting, minor misspellings)",
+    "Additional review/verification for missing or conflicting apartment/unit numbers"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.4",
+   "text_sha256": "3d12be2dbb4c73e91ce7ade24d9b71a41300d13ad902ed369b2207e400ee3626",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Tests showing additional review/verification (incl. enhanced verification where risk or regulator requires) when identity cannot be verified, results are inconclusive, or matching criteria are not met"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.5",
+   "text_sha256": "56fa9cc422fa7ff65315c7109d51443a3f82f70714df647f03893b3a6e2c6349",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of enhanced verification mechanisms used (one or more of): device and contact information consistency checks with fraud history detection and escalation; government-issued ID verification (genuine, valid, unaltered, not reused) with liveness detection for biometric comparison and detection of repeated credential use; OTAC to previously verified contact information; or another lab-evaluated, regulator-approved mechanism"
+   ],
+   "condition": "Where enhanced identity verification is necessary or required by the regulatory body"
+  },
+  {
+   "id": "GLI-19:C.2.6",
+   "text_sha256": "be5140eab6f9028a5ae7597d49c8510bd112ab1f6a7ae534b356a8a1ee2834c5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description and test evidence of mechanisms detecting and preventing account creation using PII of underage or deceased individuals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.7",
+   "text_sha256": "691f51d761229b6d07b951f3774f92cd0f7f9db11c34f4222a6eb2ca999b987f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure, reliable communication of verification and eligibility results to the Interactive Gaming System",
+    "Evidence results are associated with the correct player account/request",
+    "Protection against modification, substitution or reuse of results",
+    "Mechanism to communicate subsequent material changes to previously issued results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.2.8",
+   "text_sha256": "2200dd64c123198795b9725724b595779124630f6eb24a83e2355d859f36b4f8",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Secure records (or access to them) of identity verification activities: results, exceptions, supporting evidence or references, manual review decisions",
+    "Data protection and retention of KYC sensitive information per applicable privacy laws"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.1",
+   "text_sha256": "71413c4a721271b3142085ad8d60840480fbbe7086ea4a124451e9bfba16635c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Geolocation Service Provider commitment (e.g., contract terms) to support regulator/operation requests for assessments of operational procedures and controls and evaluations of the solution's location fraud detection effectiveness"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.2",
+   "text_sha256": "3710e24f46bc64f6d6793a754f39ead5973e603926153186b22c9ff9859a4dc3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the solution determines device location using reliable, authenticated location data and a pseudonymized player identifier",
+    "Support for regulator-specified triggering actions, intervals and conditions (per 4.3.2)",
+    "Receipt and analysis of location data from devices and other authorized sources",
+    "Use of multiple independent location sources/cross-validation (per 4.3.4); IP address not the primary source unless authorized",
+    "Success/failure results communicated to the system (per 4.3.3) and support for blocking actions on unsuccessful checks"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.3",
+   "text_sha256": "e898bf5515eae5a856fe0e22a143308efc3d51b523a325d0be2907aee4886124",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of multiple detection mechanisms, including at least one not relying on built-in OS security or attestation services",
+    "Detection of runtime interference with the Player Application (code injection/hooking, overlays, memory alteration, security bypass, API call changes)",
+    "Detection of device/application compromise (rooting/jailbreaking, emulation/virtualization, OS modification)",
+    "Detection of device identifier/characteristic manipulation (GPU, screen resolution, OS info, hardware IDs)",
+    "Responses: rejecting geolocation requests, restricting functionality, generating alerts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.4",
+   "text_sha256": "bcb18e6a1e3b808f9769130acddfd1ed1a1f4ed3b9ae76401480862c0d5831a4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Detection evidence/tests for: network-based location concealment (TOR exit nodes, data center/residential proxies, anonymizers, unauthorized VPNs); location spoofing/manipulation (fake location apps, spoofing tools, Wi-Fi injection, emulators/VMs); remote access or location relaying (remote desktop, screen-sharing); suspicious location characteristics (implausible travel, conflicting signals)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.5",
+   "text_sha256": "47de24c3b9482fec9999506c9836a5fc23d7da3ffc50be7f4b5e9bc060a05582",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Cryptographically authenticated, integrity-protected communications (incl. system-side APIs) resisting interception, alteration, substitution, replay and MITM; rejection of outdated/altered/duplicated results",
+    "SDK authenticity and location data origin verification with tamper/impersonation detection (signing, attestation, server-side validation)",
+    "Detection of unauthorized/headless clients, misused cryptographic keys, and SDK simulation/emulation",
+    "Limited exposure of validation logic, keys, diagnostic feedback, rejection codes and failure details",
+    "Evidence results are bound to the correct device, player account/request reference and verification context"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.6",
+   "text_sha256": "c7a7ff1b74fa4c7f27f3d1dde02035f9b9b368ac12e7065ced110548614ba8af",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Documented policies/procedures for assessing location data accuracy, reliability and consistency and identifying conflicting/insufficient data",
+    "Procedures for correcting mapping source and boundary data inaccuracies, using accurate boundary polygons where appropriate",
+    "Method for determining accuracy radius per check (connection type, device movement, boundary proximity, travel speed)",
+    "Accuracy-radius limits and criteria for whether the location incl. radius falls entirely within the geofence, incl. buffer zone handling"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.7",
+   "text_sha256": "bcc5ff2a044e28caf288179e7de6dc5cf17a585df34cc498bb94da709296e37f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "report_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented retention period for historical location data",
+    "Real-time dashboard and data feed of all checks, filterable by pseudonymized ID, date/time, player access info, device location data, result and failure reason",
+    "Analytics detecting suspicious patterns (unrealistic travel, unusual location changes, inconsistencies, repeated failures, coordinated/relayed/automated access)",
+    "Alerts/flags for suspected fraudulent activity incl. previously blocked/flagged players or devices",
+    "Interactive mapping tool highlighting spoofing, account/device sharing and location jumping, where supported",
+    "Support for fraud reporting/investigation and information sharing with authorized operations and regulators",
+    "Compliance with applicable data privacy and security laws"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-19:C.3.8",
+   "text_sha256": "e9990fcdacfb25f154a5d726abdbf48e8dd14d4115634bfb792f685b292a5fcf",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Records of updating and testing proprietary IP/proxy/VPN/fraud databases at documented intervals",
+    "Records of Geolocation Solution maintenance (patches, configuration changes) for accurate data collection, device compatibility and evolving fraud detection, at documented intervals"
+   ],
+   "condition": null
+  }
+ ]
+}

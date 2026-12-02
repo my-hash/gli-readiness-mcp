@@ -1,0 +1,894 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-16",
+ "version": "3.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-16:1.1.1",
+   "text_sha256": "3dfd4cf59302c5ecdee1215fa34b6f3de18a893ed218fe32d4bf5ecea6b472dd",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.1.2",
+   "text_sha256": "92ebd60f6b15f69437defce5e0026ed18bb71fde5c426d559aa61188a93b711f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.1.3",
+   "text_sha256": "ed96b6ed0bead6c6f0be298af8af737aaf7e77a34394568b9343ce2092987a91",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.2.1",
+   "text_sha256": "77e9358dda3b09e975e59fc3539632b6741484a86dc0889ba07023972c964e41",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.2.2",
+   "text_sha256": "0aa6d9a3d19fc78acdbb571a68308c05c8edb3a97fecfd30ebfe5d4b6485f072",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.2.3",
+   "text_sha256": "a25238247e8c0017c8c0b3f53afeb209c168c3a41ddfc0a538f7dad44ff57d61",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.3.1",
+   "text_sha256": "13e18931f18f3393ccdf83a3a7f565009bec5cb78d488392f0a11c3394748cf1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Identify which other GLI standards apply to the system's technology"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.3.2",
+   "text_sha256": "6300be24fb1d0b5e3bb76bf572ee6717cb7dcd78010f848281e660b76d3c96c3",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Note: regulatory MICS are expected to define internal controls; MICS are not covered by this tool yet"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.3.3",
+   "text_sha256": "d5819b5b6303f9ae39b311c1118d8de52185fc5ea4c44270734b182c1ae2d3b7",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "GLI-GSF adherence is 'strongly recommended'; GSF controls are assessed during evaluations of the cashless production environment (see GLI-GSF records)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.4.1",
+   "text_sha256": "bc6c67462691c103c12095183b4f31c8d2fc6ac9ee4a85650af2de8cae714578",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: confirm the system uses player accounts or electronic payment accounts; voucher/coupon and promotional systems fall under GLI-13 / GLI-18"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.4.2",
+   "text_sha256": "5612b13eb5244fb2e4e0c35cc0babd9c15201aa818db16160db474bf31009196",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "The production configuration the operator will use, communicated to the test lab so a functionally equivalent test environment can be built"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.5.1",
+   "text_sha256": "e022089ce6c8ea8d376e9fef41c57071d4a88a79ab8f0ac23bdaca0ca087600d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "List of COTS components (unaltered) and MOTS components with their modifications, to scope certification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:1.5.2",
+   "text_sha256": "a7b610588f65d08a267a4810f271197826814737bd966c4ca37e3df05e180793",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Readiness for possible periodic internal controls audit (MICS) and GLI-GSF technical security assessment, if the regulatory body requires them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.1.1",
+   "text_sha256": "1fe9755c14c79bbc0ae845a15f364821c805b99f6e9bdf65f6e1e62c5aeedafd",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Identify the applicable GLI-13 'General Gaming System Requirements' that also apply"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.2.1",
+   "text_sha256": "f7049a639f99aec1774cf4e4e0200e650188febda09b802aff6ff24dbae23bed",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol implementation showing significant events, cashless transaction information and cashless meters are read from Cashless Devices and stored",
+    "Test results showing stored values match device values"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.2.2",
+   "text_sha256": "f3b91f8af4fb5b2e8014d9336a5c29c3fdd3394fe537530bf81200dc6ec0f1d1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "If Interface Elements are used: evidence against the GLI-13 'Interface Element Requirements'"
+   ],
+   "condition": "Where Cashless Devices use Interface Elements to communicate with the Cashless System"
+  },
+  {
+   "id": "GLI-16:2.2.3",
+   "text_sha256": "5521b01e910d969b5d83c6a58d3f5fe089a17265bd87875305f81f9a44dd745d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol implementation and test results showing cashless transactions are processed correctly according to the secure communication protocol"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.3.1",
+   "text_sha256": "714356e1ffcd7acfc64502ec22091fb6c362632fa1b4d06bdb840c7e743ea2c7",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Data retention and backup design for all recorded information required by GLI-16 and GLI-13 'Information to be Maintained'",
+    "Backup configuration and restore test",
+    "If another Gaming System assumes this: interface documentation showing the information is communicated to it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.3.2",
+   "text_sha256": "2323fcdd84fedee83cee3e31045f53f2374acbec98abd8ae1240400de57b5b59",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Event logging for each listed cashless significant event (as applicable), with sample records",
+    "Configuration of the regulator-specified large-transaction threshold (single and aggregate)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.3.3",
+   "text_sha256": "5640211d2db10c980965f23e961894c2b87599000bd1c10ec25dbecde1990e27",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Data model / sample records showing each listed field a) to g) is stored and backed up for every cashless transaction"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.3.4",
+   "text_sha256": "e3bfac2a3e378858061d90756c48e455b18ff3fbf783902cae8f5a8876bc7160",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Data model / sample records showing each listed player account field a) to j) is stored and backed up",
+    "Evidence that government ID numbers, personal financial information and authentication credentials are encrypted or hashed with an algorithm allowed by the regulatory body",
+    "Evidence that discretionary account funds are maintained separately",
+    "Account access log with date, time and location information"
+   ],
+   "condition": "For Cashless Systems which support player account management"
+  },
+  {
+   "id": "GLI-16:2.4.1",
+   "text_sha256": "048729960c9a4669f30f43dfe3e6409d959b266af4f97306df9ffeadfe3c57d4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Report outputs (or data feeds) covering every report in section 2.4, plus GLI-13 'General Reporting Requirements'"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.4.2",
+   "text_sha256": "3c839fd5df0e95dbd7703effbdfb2b9d90ba7700d2baa4f5bfd20bff3bc527a4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample meter reconciliation report comparing each device's EFT In, WAT In and WAT Out meters against system-recorded transactions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:2.4.3",
+   "text_sha256": "ee8769d5b2bd806a3fd886fcbc4683ac64eda72807cb310211333c523a300bf4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample Player Account Activity Report and Player Account Liability Report (per gaming day) with the listed contents"
+   ],
+   "condition": "For Cashless Systems which support player account management"
+  },
+  {
+   "id": "GLI-16:2.4.4",
+   "text_sha256": "01fbfb585a1e2498efd585a0fa77ecdb491f9bb613bfa329d1c206cdcc4a6c7a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample cashier summary and detail report per cashier session with fields a) to f)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.1.1",
+   "text_sha256": "244825162d5bd106689cd3336c685c60cc6ec415596dfccb5e4694171de76c37",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Inventory of all Cashless Devices (kiosks, gaming devices, ETGs, wager stations, live game components, other equipment) in scope"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.2.1",
+   "text_sha256": "9f319a40351a55ba133bcc260a62037318db463ba1e593216750f88a8c39a0c8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "The method used to show players which devices are cashless (menu items, host message, sticker), as chosen by the regulatory body"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.2.2",
+   "text_sha256": "b34d170cda443d6e06919a30c1ee8f5d6949786ba92174dbb894eb1f1000a6c0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing a configuration change that affects electronic accounting meters is impossible without an NV memory clear"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.2.3",
+   "text_sha256": "ae2b2d86ef660a4106366aed9d400c620c57877ca3e52b22940aa2796e7e14a6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logs showing diagnostic activity at the Cashless Device is reported to the Cashless System with the account(s) and individual(s) involved"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.3.1",
+   "text_sha256": "923d76ca8665c05409cf46210fa8fc2fa006297acfb4082ff173f3316a24267d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Inventory of player identification components (card readers, barcode readers, biometric scanners, etc.)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.3.2",
+   "text_sha256": "507dd8ecb3932af3b1edd6307c81d3d70f7aad996aefd44e7cefd39fce517ef8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of valid/invalid input handling",
+    "Test that the component is disabled during error conditions such as door open",
+    "Evidence of protection against manipulation, vandalism and abuse",
+    "If the component stores cashless transaction information locally: evidence it cannot be compromised and is not removed until the Cashless System acknowledges the transfer"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.3.3",
+   "text_sha256": "4de1709bf10064c93a73e5b5a3ee8b0f8efcf61ac86a2eedfb64e24ac8947bbd",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing only valid cards are read and valid card use is detected"
+   ],
+   "condition": "Card reader present"
+  },
+  {
+   "id": "GLI-16:3.3.4",
+   "text_sha256": "16c6da6a3c4a4d7f9de2b87b022ed2e755f3db9baf31b0c193458444440157c8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing barcodes (card or allowed mobile app) are associated with the external database record to identify/validate accounts or for redemption"
+   ],
+   "condition": "Barcode reader present"
+  },
+  {
+   "id": "GLI-16:3.3.5",
+   "text_sha256": "e23528bc181b0d18d5d201c3d91d28bbac00b91628f29a64ec73b7e5c6a30511",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing biometric data is matched to the external database to authenticate the player and associate the account"
+   ],
+   "condition": "Biometric scanner present"
+  },
+  {
+   "id": "GLI-16:3.3.6",
+   "text_sha256": "b9e40c0e78b319360fa290d16c5be8cdc145d4c6307851e8e84f2f45b87efafe",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the secure communication method for NFC/Bluetooth/Wi-Fi/optical links",
+    "Data corruption detection and handling (correct or terminate with error message)",
+    "Protection against unauthorized modification of sensitive information",
+    "Restriction to authorized player identification components"
+   ],
+   "condition": "Contactless/wireless communication with the Cashless Device"
+  },
+  {
+   "id": "GLI-16:3.3.7",
+   "text_sha256": "5ddf4117050bd4c08ebad65cdcf66d1200ed836d141dc0778a029d801bdc11b9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Design showing the system database is the source of account data and card/device balances are validated against it"
+   ],
+   "condition": "If allowed by the regulatory body and smart card/device technology is used"
+  },
+  {
+   "id": "GLI-16:3.3.8",
+   "text_sha256": "3a29ce0e64cd5b0f8ff66756f3001feab6c399a7683ddd212121c9d6a800d837",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Photos/drawings showing the component is in a locked enclosure, sealed casing or locked area, with only player-facing parts accessible"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.3.9",
+   "text_sha256": "ee04bb2ef153145c7e08b5c1474c0d6f31951aa8b76d76b5e6d3303a603139e8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Fault-injection tests (component malfunction, communication failure) showing an error message, component disabled, and the error reported to the connected system where supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.4.1",
+   "text_sha256": "10223dc9b5648dcb0770f99fe8faf1177984491658b0259ad4309f6931c9bb0d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of each authentication method used for cashless transactions",
+    "Test of the explanatory message on authentication failure (e.g., unknown account, invalid PIN)",
+    "Screenshot showing the account balance after authentication, with discretionary funds shown separately"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.4.2",
+   "text_sha256": "cc705dcce9fbede8b5ee59b955cb921dc8ca496abe4d18055d2c753737a9ed0c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshots of confirmation and denial messages showing transaction type, value, and reason for denial"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.4.3",
+   "text_sha256": "87123d4dce8fff7c5a9bb510f73a0c2d727957dbbf9dbabd7455968461058ad2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of player account to device transfers, including rejection of transfers causing a negative balance and partial-transfer handling"
+   ],
+   "condition": "If the Cashless Device and System support transfers between player account and device"
+  },
+  {
+   "id": "GLI-16:3.4.4",
+   "text_sha256": "822bafa2ca05668b6e4b96a57a60e21ee3f93d3a7d3c803985c857facd0cf3ca",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing wagers causing a negative balance are rejected, the balance is debited on acceptance, and wins update the balance or are available"
+   ],
+   "condition": "If direct account wagering is supported"
+  },
+  {
+   "id": "GLI-16:3.4.5",
+   "text_sha256": "7a2b34a982d7fb767305cd1c010d6b897d188237f35a52a7609bcbfa05788c0d",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence of compliance with applicable jurisdictional EFT requirements (receipting, fee disclosure)",
+    "Test of insufficient-funds handling from the financial institution or provider"
+   ],
+   "condition": "Where allowed by the regulatory body and electronic payment accounts are used"
+  },
+  {
+   "id": "GLI-16:3.4.6",
+   "text_sha256": "d38d5edefcecbf404fffc854a96233126156a567ba45c16d5a6905d407d284de",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing a transaction exceeding a configured or responsible gaming limit is only partially processed with clear player notification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.4.7",
+   "text_sha256": "b49b50dbeefca1f14d883ec8d9f6e7d9595ec28d80792b2c2a6f9acf4a9d35a0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication-loss test showing cashless operations stop and the player message is displayed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.5.1",
+   "text_sha256": "a85ec315d90245581cbd26ed99aa83238f7c72616b233ca6a72e344b615a42f8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration that cashless meters and transaction logs display on demand only through an authorized access method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.5.2",
+   "text_sha256": "50eb45c04684b0afbb7f1b1347781854aeaa63e3584df65828ab6ae56bd337c2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Meter implementation showing at least 10 digits (8 integer, 2 sub-currency), roll-over to zero, clear labels, and each required meter in item a)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:3.5.3",
+   "text_sha256": "6c48111ffbb2bf12e9b15c6fb0c9a4968c0adf94699c286ebfb898917927c122",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Screenshot/test of the 35-transaction log with fields a) to e), 24-hour time, and account ID masked to the last four digits on the device"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.1.1",
+   "text_sha256": "e4ecd12d1769622bed55fcbb9a0b6f2820255625abf5e66d4ca83b5806f2b25a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: applies to operator-maintained player accounts, not electronic payment accounts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.2.1",
+   "text_sha256": "18e3e0b47b346dc381f45bf36a7e8554547530104b9dd809b40e46a228909bb0",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.2.2",
+   "text_sha256": "178efd7e66ce9e13d687ee34625f97048a2f3d54bda2fd87c3a0646cb26e3816",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Registration flow screenshots/tests covering items a) to f): underage rejection, required-field disclosure, terms/privacy acceptance, no-sharing acknowledgement, monitoring consent, PII accuracy affirmation",
+    "How the one-active-account-per-player rule (NOTE) is enforced, unless the regulator authorizes otherwise"
+   ],
+   "condition": "Where registration is supported directly by the Cashless System"
+  },
+  {
+   "id": "GLI-16:4.2.3",
+   "text_sha256": "de96b278581d9768ba8d8e5ca11c1fddbe0307db25c17309fb0fbc1eb5f3f12f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Identity verification process (including any third-party provider) authenticating name, date of birth and government ID number as required",
+    "Exclusion list check",
+    "Evidence that verification details are stored securely"
+   ],
+   "condition": "Where verified accounts are supported directly by the Cashless System"
+  },
+  {
+   "id": "GLI-16:4.2.4",
+   "text_sha256": "b4abc3f05079c03a7ca2d7d3237b951e8f176e1f0214e293ac51659f6f692673",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing activation is blocked until age/identity verification, exclusion check, terms acknowledgement and registration are complete",
+    "Re-acceptance flow when terms or privacy policies are materially updated"
+   ],
+   "condition": "Where verified accounts are supported directly by the Cashless System"
+  },
+  {
+   "id": "GLI-16:4.2.5",
+   "text_sha256": "f5ba762c19e4f2e83beaf72d494f14ae542a8837a9f611b57e862f222d1a7cae",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration that players can update credentials, registration information and financial accounts as supported"
+   ],
+   "condition": "As supported by the system"
+  },
+  {
+   "id": "GLI-16:4.3.1",
+   "text_sha256": "643c7d25ef610e1ac37d6ce524acf14a1cc12abde6c22513f0e9a054fe46116c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Confirm whether the regulatory body allows unverified player accounts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.3.2",
+   "text_sha256": "01a7685e388926f06cccca8a6221130db5b1b9b785956d4efc483190e327a92c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing deposits over the maximum balance limit are blocked, and accounts over the limit are suspended from play until reduced"
+   ],
+   "condition": "If required by the regulatory body"
+  },
+  {
+   "id": "GLI-16:4.4.1",
+   "text_sha256": "cca89b534ccf6cc758425c116313360c10cd9290629c0447b95bea92b97dcded",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Login tests: identical error message whichever credential is wrong",
+    "Lock-out after 3 successive failed attempts in 30 minutes (or the regulator's period), and the unlock method (MFA, attendant, or automatic release after 30 minutes)",
+    "Mechanism to lock out or suspend an account when other suspicious activity is detected",
+    "If supported: MFA-based credential reset"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.4.2",
+   "text_sha256": "8b28bcf272a8257a4b269d7dab34413b5d64434c771ba2f09f6940fef515e181",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Confirmation/denial messages with type, value and reason",
+    "Deposits unavailable for wagering until received or authorized, with authorization numbers in an audit log",
+    "EFT fraud controls: lock-out after 5 consecutive failed EFT attempts in 10 minutes and suspension after 5 more (or regulator's values)",
+    "Positive identification before withdrawals",
+    "Prevention of withdrawals causing a negative balance, and suspension if overdrawn by external payment issues",
+    "Payouts only to the player's own account or address",
+    "Partial-transaction notification when limits are exceeded",
+    "Account-to-account transfers impossible",
+    "Authorization procedures and audit trail for balance adjustments"
+   ],
+   "condition": "Where financial transactions can be performed automatically by the Cashless System"
+  },
+  {
+   "id": "GLI-16:4.4.3",
+   "text_sha256": "1215ed94c37576004971946199af8319f0ae66c17941a8709945066248f4436f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample statement/log covering the listed transaction types, time stamped with unique IDs, for the past year or other required period"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.4.4",
+   "text_sha256": "0a8ddc4758ae60878ad393f1391d72bf44792e3517d1c612fd7d92e3c420abb5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Account closure flow and the procedure for refunding remaining cleared cashable funds"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.5.1",
+   "text_sha256": "3fcd1d4760219d42310a9cd2859242cb6f4a045eed37dc360bf4b8750bab5342",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-16:4.5.2",
+   "text_sha256": "e80472c2475c7ef474799e60e1b286fd710dcc51e7f6cdc0aebdda173432b7bf",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of player- and system-imposed limits over defined periods",
+    "Self-imposed limits can only be loosened after the previous period expires",
+    "Advance notice of system-imposed limits",
+    "Limits take effect immediately or at the time shown to the player",
+    "More restrictive system limits override self-imposed ones",
+    "Limits unaffected by time-outs or suspension orders/revocations"
+   ],
+   "condition": "Where the Cashless System directly manages limitations"
+  },
+  {
+   "id": "GLI-16:4.5.3",
+   "text_sha256": "e5f31bf975af3c6337542f4f50baec124e87196ab4e224b5a95db90c16cc9f00",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of player time-out up to 72 hours and operator-imposed time-out, with only device-to-account transfers allowed during the time-out"
+   ],
+   "condition": "Where the Cashless System directly manages time-outs"
+  },
+  {
+   "id": "GLI-16:4.5.4",
+   "text_sha256": "d1bf183d484f2f020b099c2a1b9274a22c2916c207be089b4c243d00b2c09a29",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Tests of player suspension (minimum 72 hours or indefinite) and operator suspension",
+    "Suspension notification contents (status, restrictions, how to resolve)",
+    "Blocked actions during suspension per item b)",
+    "Withdrawal of cleared cashable funds still possible unless the suspension reason prohibits it"
+   ],
+   "condition": "Where the Cashless System directly manages suspensions"
+  }
+ ]
+}

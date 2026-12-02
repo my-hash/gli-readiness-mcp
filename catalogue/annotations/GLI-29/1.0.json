@@ -1,0 +1,624 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-29",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-29:1.1.1",
+   "text_sha256": "6a0ad03e8f4d8cd4bed452ccfbfe919cd53351b693ae9a1f7a5776d502d610c2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:1.2.1",
+   "text_sha256": "2f6864d2b8b67501a1b45560c80f2bedc15da0a4e48bed9f2857cae6cde9e227",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:1.3.1",
+   "text_sha256": "7cb84d7d694939a26b8fc58847400c80d151082c3280aec107147b47db694e29",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:1.3.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:1.4.1",
+   "text_sha256": "6dd6a190591601ecbaba7118c9bfe46db032bb90f079d2d1345225d89fdfbdab",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: GLI-11, GLI-24 and GLI-25 may also apply depending on the device's features"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:1.5.1",
+   "text_sha256": "751ae3f608096356211e467931724869d394db2ead7453114d153f96eaf905d6",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.1.1",
+   "text_sha256": "b0cd12f64fbb80a6776c222726ad2342030ba2de1b98e1f4c34d8de2a075e398",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that random card outcomes produced by the RNG together with the shuffling mechanics are statistically independent, conform to the desired random distribution, pass recognized statistical tests, and are unpredictable",
+    "Sample of multiple random card outcomes for evaluation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.1.2",
+   "text_sha256": "5e552c3814a0968a2e1098b16263010f6a26de8e86a0d65ba90f358f72ca130f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab may apply recognized tests (chi-square, overlaps, poker, coupon collector's, permutation, adjacency, runs, interplay correlation, serial correlation) at a 99% confidence level"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.1.3",
+   "text_sha256": "8478da81058bda9763177871a04ed83d6d1f4c772e81829b36bd48a5539380e3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG is cycled continuously in the background between shuffles at a speed that cannot be timed by the player"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.1.4",
+   "text_sha256": "d6bbb4cf87dcec221ddb75aa897c36bb535ad7b5c65b4ec29dbe5281fc272a52",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Seeding design: first seed randomly determined by an uncontrolled event",
+    "Random change in the RNG process after every game (new seed, random timer, delay, etc.)",
+    "If no random seed is used: evidence that shuffles will not synchronize, and test lab approval of the alternative method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.1.5",
+   "text_sha256": "d7d9040094b44b760894ea93abee4aa2f39bbd89c6c83ac1364bb2d247173a75",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Scaling method showing all numbers in the lower range are equally probable",
+    "If out-of-range values are discarded: the discard-and-select-next logic"
+   ],
+   "condition": "A random number with a range shorter than that provided by the RNG is required within the device"
+  },
+  {
+   "id": "GLI-29:2.2.1",
+   "text_sha256": "20bcc3a3a835ad41c956b30c1a82487530ece7c9404f6fd9aa7d8f43923b6a0e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: NV memory holds data vital to continued operation, e.g., shuffling device configuration (number of decks, shuffle methods) and game configuration"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.2.2",
+   "text_sha256": "13706764d2c40f36ba99b9ec9155374cacdb2b9a87697b7c9a5a0cf387ddd872",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the NV memory error identification and correction methodology (signatures, checksums, partial checksums, multiple copies, validity codes, etc.)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.2.3",
+   "text_sha256": "b6b593e9f6182a8398d2d9310aa4b89946d1b4fa85bbb6bd1fb6b41dacb6aeb5",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that comprehensive NV memory checks run after shuffling is initiated but before the shuffle starts, and on completion of the shuffle before cards are used for play",
+    "Description of the check methodology and its failure-detection accuracy"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.2.4",
+   "text_sha256": "459e0403d183d5b8419a0550cbc728bc3208f7bd3fbb92669101758ad453ee51",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing unrecoverable NV memory corruption produces an NV memory error and the device behaves per section 2.7 (Program Interruption & Resumption)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.2.5",
+   "text_sha256": "65c3f8a4ea3000d64d0a3436dc7b7ad5072eff1f5563f5b9d18997d6d6b47187",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.3.1",
+   "text_sha256": "7639d1ad49b7dedf43cf20cb2fb795870a9cbd6ddf466e81742e1f8ac37e6da0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that all program storage devices are behind a fully closed door, panel or compartment meeting section 2.8 (Cover/Lid Open/Close)",
+    "PSD identification of software and revision level (physical label or electronically displayed)",
+    "Evidence that PSD contents are validated on power up after initial installation and on processor reset"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.3.2",
+   "text_sha256": "85cae73a2df2d503074325d99a93e2eaebcbeec6b28572f9a52394a9f82eab1a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.4.1",
+   "text_sha256": "30c80cfe8494f9291462c114f9fa68049fc81e6288d2150bd09a71ce0c762a1a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the mechanism that authenticates program files before use or loading",
+    "Evidence the control program ensures integrity of controlled components during execution and self-tests for corruption due to program storage media failure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.4.2",
+   "text_sha256": "b0d67d3a0c21e39746e3562cf15cdd84e8f40704bf414c40c5b63533aaa693e6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Integrity check method: CRC of at least 16 bit at minimum (a secured hash of at least 128 bits, e.g., MD5, is recommended)",
+    "Test laboratory approval for any other methodology"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.4.3",
+   "text_sha256": "aa1941c861bdfbffcdcd3f18e6954da8a2ca025608ace13a81f92eca3df0981e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing unexpected data or inconsistencies during authentication trigger the section 2.6 Error Conditions behaviour"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.4.4",
+   "text_sha256": "a7b5f5a6d038dc484d6e91bc42bc7cd3bba6369a860ca110e923228b73a2ff6f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the independent integrity check method for field verification (embedded third-party authentication, interface port for a third-party device, or removable media)",
+    "Test laboratory approval of the method prior to device approval",
+    "If the authentication program is in the device software: written approval from the test laboratory prior to submission"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.5.1",
+   "text_sha256": "cb8999b283c0c184a120914db619245eda08255c446f0f01a3c502790170e012",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation and test results showing the device functions as the implemented communication protocol indicates"
+   ],
+   "condition": "Device is required to communicate with another system (e.g., prior game result display device, electronic card table)"
+  },
+  {
+   "id": "GLI-29:2.5.2",
+   "text_sha256": "4326946174a93564c86df84765a3f796a34b70db114480c1f92cba0e78eeb4e7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing game results are communicated with a very high degree of accuracy",
+    "Dealer override feature to correct inaccuracies, or else section 2.6 Error Conditions behaviour on inaccuracy"
+   ],
+   "condition": "Device has the capability to communicate game results to another device or system"
+  },
+  {
+   "id": "GLI-29:2.5.3",
+   "text_sha256": "78413419883ec69882524e794f6898247d174917ba43b395432bee26a5b9303e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that protected or sensitive communication data (validation information, secure PINs, credentials, secure seeds and keys) is not viewable through any device display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.6.1",
+   "text_sha256": "68011528e01fff1e26b074a3d53a1a0adb2e86dd3b087cd97243a7def3f9f407",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Error condition tests showing the device locks up and an indicator (e.g., audible alarm or light) notifies the operator",
+    "If a display screen is present: message describing the type of error"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.7.1",
+   "text_sha256": "dd41a09be77b3055706e2c73803fe1472a7b6aea854106003bbb946206dc7f58",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of program interruption (processor reset, error conditions) showing lock-up, nullification of the shuffle or deal, and section 2.6 Error Conditions behaviour"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.7.2",
+   "text_sha256": "bca8df597c228a558e44be2cb0e82441a7a33234844ce1470caf5c1302f40afb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing that after power down in an error condition, the specific error message is still displayed and the device remains locked up on power restore (unless power down is part of the reset procedure or the error is re-checked and no longer exists)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.7.3",
+   "text_sha256": "d5368b07bc029292013a96fa9a5fce52d0bdc28cef71ddf87b18bc3359a37c20",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of simultaneous or sequential activation of inputs and outputs showing no malfunctions or invalid results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.7.4",
+   "text_sha256": "9753eaec867d253edf88f017de9f1eb748995234c539c43a2725497eab6601cd",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing section 2.4 Control Program Requirements (program authentication) are met on program resumption"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.8.1",
+   "text_sha256": "77e35582f9e93b79a3a9fb1497a79cef62bbb8145548141e7beb615c1ae82b1f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Detection mechanisms for opening of the cover, lid or other critical portions, including areas containing the program storage media and the cards after shuffling has been initialized",
+    "Test showing detection triggers section 2.6 Error Conditions behaviour"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.9.1",
+   "text_sha256": "462d7b2bdd4f5f02c1d773da3a26e77c3b007716a9a283f3561c8680e3b2ba97",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the device passes sections 2.1 through 2.8",
+    "Declaration of the certification type(s) sought: Type 3 and/or Type 2"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:2.9.2",
+   "text_sha256": "2d1e4454eef6033c8e4f35af301c168dfaad31eea244a30c829daf68b279e940",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Shuffle outcome data passing section 2.1.2 Applied Tests with each card treated as unique",
+    "Note: if not met, Type 2 may be applied where the intended game rules allow"
+   ],
+   "condition": "Device is submitted for Type 3 Certification"
+  },
+  {
+   "id": "GLI-29:2.9.3",
+   "text_sha256": "8433d86df5d7181cc7a255c367f624da2ada78c90a40a85f8f1a62bfe25a1c0a",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Shuffle outcome data passing section 2.1.2 Applied Tests with cards imperceptible to the player treated as indistinguishable"
+   ],
+   "condition": "Device is submitted for Type 2 Certification"
+  },
+  {
+   "id": "GLI-29:3.1.1",
+   "text_sha256": "9e4f2b72becb6de33d0a5a8578b5f99df21b95b115af65af4831145aa3675546",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Device marking with manufacturer name, unique serial number, model number and date of manufacture"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:3.1.2",
+   "text_sha256": "449fce8baf1466e2c368a0c9c5d4588503512f7dc5f4319a360fbccf1aa7007d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Housing earthing design so static discharge does not permanently damage or inhibit the electronics",
+    "ESD test up to 27KV air discharge showing recovery and completion of interrupted play without loss or corruption of control or critical data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:3.1.3",
+   "text_sha256": "5cc6f9da60f643088ebf812dbdd952275cd5a747f7dc4d2ab8505975df8d126c",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence that electrical and mechanical parts and design pose no physical hazard to a person",
+    "Note: Safety and EMC testing is the manufacturer's or purchaser's responsibility; the lab makes no finding"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-29:3.2.1",
+   "text_sha256": "224d34049617c20a5deacdd007c8e777adae94ad163f23cd2ad4eb7ad6c39ace",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test showing patterns introduced before loading are completely eradicated",
+    "Test showing interference or interruption (other than power off) is detected",
+    "Evidence cards are dispensed without marks, scuffs, abrasions or damage making them identifiable",
+    "Evidence no real-time current-game information is provided that aids outcome projection, card tracking, probability analysis, or play/betting strategy",
+    "If ancillary devices are used: evidence they do not affect shuffle or deal outcome and perform to the manufacturer's design and operating specifications"
+   ],
+   "condition": "Device is a card shuffler"
+  },
+  {
+   "id": "GLI-29:3.2.2",
+   "text_sha256": "8904d2879a51a984f18b454545ae52230a7f64cf5ed1adecd56c3272eaea8339",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Mechanisms and controls preventing tampering with cards loaded into the shoe",
+    "Evidence cards are dealt without revealing face value",
+    "Cover obscuring the back of the cards (exposure only as needed to deal)",
+    "Evidence the shoe leaves no markings on cards that could help predict outcomes",
+    "Evidence of no hidden compartments"
+   ],
+   "condition": "Device supports a card shoe"
+  },
+  {
+   "id": "GLI-29:3.2.3",
+   "text_sha256": "406a70cd684200d7efda02c20450bf9f80e67e85ef3729c91c2122d39ea9da7b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Accuracy test results for identifying card value and suit",
+    "Evidence no information is provided that could compromise cards in the current shuffle or shoe",
+    "Evidence the software does not modify device behaviour beyond its own function",
+    "If supported: role based access control restricting access to game history"
+   ],
+   "condition": "Card recognition software is used"
+  },
+  {
+   "id": "GLI-29:3.2.4",
+   "text_sha256": "9cdf2c61c1719e6fc169bdc4bd4f354365c1ddec277dcc42587b0ac3ba426559",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test results showing an accurate card count"
+   ],
+   "condition": "Card count technology is used"
+  },
+  {
+   "id": "GLI-29:3.2.5",
+   "text_sha256": "228bcbdaa9c3ad5fee903f2ca11613e68e325374e7c25db366f2428e885e428e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence all hands dealt meet section 2.1 RNG requirements",
+    "Test showing the correct number of cards per hand with a very high degree of accuracy (no extra cards dealt)"
+   ],
+   "condition": "Cards dealt (hand formation) technology is used"
+  },
+  {
+   "id": "GLI-29:3.2.6",
+   "text_sha256": "322b1349ed58fd2516d2d2dae417adaac5bfba8ac9726e2dd97a013c0d109608",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing displayed game result history is 100% accurate (voided rounds due to malfunction may be excluded)"
+   ],
+   "condition": "Device is capable of displaying the history of game results"
+  },
+  {
+   "id": "GLI-29:3.2.7",
+   "text_sha256": "61acfcca0e64d801208271dea19230f25b451ee6cafd51509a1934982990bfd7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Indication of the current game (and variant) being shuffled or dealt, e.g., display screen or sequence of lights"
+   ],
+   "condition": "Device is capable of shuffling or dealing more than one type of game"
+  }
+ ]
+}

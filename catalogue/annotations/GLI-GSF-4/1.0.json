@@ -1,0 +1,1302 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-GSF-4",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-GSF-4:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.1",
+   "text_sha256": "712e630f8e5c1cdc50cb1c2065a1185775ea9926a4f9dc1b8cc7fae3870c2f10",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: additional GIS Controls for landbased gaming GPEs; evaluated as a companion to GLI-GSF-1 (not covered by this tool)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.2",
+   "text_sha256": "086f91a71d0c55f0c90abe1764f1d7c5a3f10165d42c993f6a56a6ec10e20145",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "NOTE: entities making up the Gaming Enterprise must agree on responsibility for each GIS Control"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.3",
+   "text_sha256": "bd635ac51e314ad96c44a29bbbdd92ab1b96f39abd289e806aef1e5346394446",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.4",
+   "text_sha256": "93c29c686e4e71cd7cf1dd7a6df5dc5c25877a0f4aca8551461ebd3053397eff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.5",
+   "text_sha256": "b15852814cee5096b5d9063ea6eb21b41c9f01999ae194b8c0a99155b1bf13cb",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Clearly defined and documented GIS framework established and upheld for landbased gaming"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.6",
+   "text_sha256": "21c95ad7dc9cf88e685a16225fb833aec4d4c0879c24780f41856f5dd95d577d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:1.7",
+   "text_sha256": "6fd49f72ba379dad44cbd7483febf314b8cd6f7b764ad206cbbcd850a8dd1748",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Check which parts of GLI-GSF-4 the Regulatory Body has adopted"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.1",
+   "text_sha256": "cf318933271e726168009ef1640d7aae504d9917cc507494464da418408ad313",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.2",
+   "text_sha256": "d04b1cdb177f7a4b284ca867f1a83206951bf518b3681fd9a1c8ba5d48c36356",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Expect assessment by interview, examination and testing: make personnel, documentation and systems available"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.3",
+   "text_sha256": "f1b366589cfb67d9ed3e26981052e77047ac0699054f2d81ce3a989e02dc352d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Also identify applicable GLI-GSF-1 Appendix controls and any regulator-required controls (not covered by this tool)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.4",
+   "text_sha256": "6697d61a6b4f0fa8c9ebffd4a9c58bc662c90400986a470899e925685d5cd151",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "LGIS Controls Audits performed by an ISF at the GLI-GSF-1 'Audit Frequency' (frequency not stated in this module)",
+    "Records of any additional audits requested for critical changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.5",
+   "text_sha256": "710b9dbe726e9b91247687797369ed775ccb82618ca4af6c8c53feba6e0f4c2a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "LGIS Controls Audit report meeting GLI-GSF-1 'Audit Reports' requirements (not stated in this module)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.6",
+   "text_sha256": "5c856be5348114d4655e6e5560636cb3d7a6c7fabfccf44f524c0a5647024d00",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Remediation plan and risk mitigation plans with actions and schedule, provided to the Regulatory Body (and the ISF if required by the Regulatory Body)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:2.7",
+   "text_sha256": "0164df1688971cc261ff3d1653f6ca45f2ffc0c98cb680be39734a3d002edc15",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the ISF individuals meet the GLI-GSF-1 ISF qualifications (unless otherwise specified by the Regulatory Body)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:Appendix",
+   "text_sha256": "3a1b014f9800a4cb2e2ba872bea33a620b74b41f67b87e24a1397147e8c4fa36",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Applies in addition to GLI-GSF-1 Common GIS Controls for GIG1/GIG2/GIG3 (as applicable)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.1.1",
+   "text_sha256": "4f99915c9b698928d468cd3efd9533d3036dd9ed89e7371439d7398b3673c84e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented procedures for periodic and on-demand integrity verification of critical control programs, hardware components and significant configurations",
+    "Evidence verified items are authentic, unaltered and identical to ITL-certified, regulator-authorized versions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.1.2",
+   "text_sha256": "02adca9d1cc1f1480c11d165ca79e1c48dcfc059eb7dc1f9820172249bc83eed",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Risk assessment underpinning the verification procedures",
+    "Procedures specifying tools, responsible personnel and documentation requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.1.3",
+   "text_sha256": "ea84b153f796d081302e6e07a2f28a9505433e01f87cce8731e58000920ac081",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Defined verification intervals: initial installation, after critical control program or component replacement, after significant maintenance, periodic per risk assessment (e.g. daily or weekly for critical parameters), on demand",
+    "Verification records matching those intervals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.2.1",
+   "text_sha256": "f0ecf72b8ef708ca9b13024582cfcb7bec65029307cd062cda965fe23814e108",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Verification audit log recording all integrity verification activities",
+    "Evidence the log is accessible to the Regulatory Body on demand"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.2.2",
+   "text_sha256": "36245d7d5c3d8f2290e7d00beb896fb5565182fcc9b96be2f6ed3e6ddd33969c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Log entries with date/time, components or configurations verified, discrepancies or failures, corrective actions and resolution status, and initiator identity for on-demand verifications"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.3.1",
+   "text_sha256": "b6b527e733a71b08c6da466d5c55a09860791bdeb47a4b4bf2c8d295515453a0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Test/records showing an integrity verification failure of a Critical Control Program generates a notification to the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-1.3.2",
+   "text_sha256": "fcaca12ecd4f11a0dee448c73501ff07ae9f2b0eac3a7555d80557124f20d60d",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Reports to the Regulatory Body of integrity verification failures and corrective actions, made without undue delay"
+   ],
+   "condition": "The Regulatory Body requires reporting of integrity verification failures"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2.1.1",
+   "text_sha256": "fb30d080eba70116a14114b80bd41c977d9469c4c631bed1e0627227487a5d20",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Controls/procedures to detect, identify and respond to a master reset on any Critical System Component"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2.1.2",
+   "text_sha256": "7d8e8dabc388fe88be37d2347a75a5681c6e9cec03df0b5cfc4a274566b1309b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Log entry for a master reset event with timestamp, Critical System Component identification and user context"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-2.2.1",
+   "text_sha256": "af223267cbcec22dd0a65a553b30686c7c05dd75cf1521cbc3d91092eb02ef54",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Full documentation of the copy protection method and verification that it works as described, or",
+    "Individual verification of the copy-protection program/component by the Regulatory Body-approved methodology"
+   ],
+   "condition": "Copy protection is implemented for licensed software, including Critical Control Programs"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.1.1",
+   "text_sha256": "d748074c444b2be244a47aff6fe2b8fa37a6667e39b2fedf5de8174edcc8d4b1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Organization chart/reporting lines showing IT Personnel operationally independent from gaming-related functions in the Gaming Venue",
+    "Separation of duties and access controls enforcing that independence"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.1.2",
+   "text_sha256": "d8dca594ba72b6115a94cc6e53b62bb03eb21e413ad8243e0fac08f8d6361bd4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "GIS policies and documented procedures for functional separation between IT Personnel and financial or gaming operations staff"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.1.3",
+   "text_sha256": "fbf565f402bf6d698c3eabdeca88a3f121f7194d3863af1312fcd163183842ae",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Policies/procedures covering logical and physical access restrictions, RBAC, and monitoring, audit trails and access reviews"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2.1",
+   "text_sha256": "e3eb9f87bf2548184aa5c58a19f5d27f514aa4dd1f79b7f183ecea937395b7f1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Written procedures documenting all IT responsibilities and restrictions",
+    "Evidence roles/duties communicated to relevant personnel and reviewed periodically"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2.2",
+   "text_sha256": "69a58b2830d61dc2487b0936a382d1558da779a4311e44f94b2b706f8eb84079",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Access controls/procedures preventing IT Personnel from handling financial instruments or liquid assets, revising accounting records/audit documentation, initiating/authorizing/approving ledger entries, and accessing payout forms"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2.3",
+   "text_sha256": "daf2154570e18b73ea7e073f94a3c3f2746aa427619e95f372fc7f4c33db1ecd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Signatory authority records showing no IT Personnel signatory authority over financial instruments or payout forms/instruments representing player value"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2.4",
+   "text_sha256": "cb52c7db2c2b2f2c3fc4d519d0a4c5d60ff424386844d2b2710e61fa9f9dd799",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Controls precluding IT Personnel unauthorized access to server consoles and user terminals in gaming areas, source documents, and live production data files",
+    "Authorization records for any testing/troubleshooting access to live production data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-3.2.5",
+   "text_sha256": "6c964a9e86b640ba07b73374adf4497cbf706d726d04843293d87408ea842644",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Controlled conditions established by the Gaming Enterprise for IT Personnel access to test data in non-production environments"
+   ],
+   "condition": "IT Personnel access test data in non-production environments"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.1.1",
+   "text_sha256": "1c6800cb98569f7a8703f0fa206d785a89d451fc45e44be10290030d77db49a7",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Site inspection showing all locally installed Critical Control Components and non-gaming IT infrastructure housed in secured server areas/data closets inside the Gaming Venue"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.1.2",
+   "text_sha256": "2e61500db3b0c5e5c7c355af90bb755dcf5a9210f5c94c492b6b7a3ad064d306",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Physical security of server areas/data closets against unauthorized access, environmental damage and interruption of service"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.1.3",
+   "text_sha256": "f5ec3225ad7172160ab2509537ed7e1df97a856b4724f3a413558e88b3224c9e",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Location of server areas/data closets away from areas with high risk of physical damage or unauthorized observation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.1.4",
+   "text_sha256": "6337644f09f3832733a107a8f800064d6b002f2987dbf5c9314fa2a3ea2d9df2",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cabling in server areas/data closets properly maintained and protected from environmental hazards and interference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.2.1",
+   "text_sha256": "33fb7db1ecec6e11c4025b2037a9548c4746724b6f955f03237cd153b50700aa",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Surveillance coverage of the gaming area, secured server area and data closets, and all access methods to them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-4.2.2",
+   "text_sha256": "a197fd21942d3e72dbc6fe7e5c3a3240c0e7b1e46f602fe44c87ddd924015d53",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented compensating controls, such as restricted key card access logs"
+   ],
+   "condition": "Surveillance coverage of the secured server area/data closets is impractical"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.1.1",
+   "text_sha256": "3ccca33811e8d92d0f3c09ac4a21589f0bfc792f28151e571ce93c0b4dbd4166",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Formal access control policies and procedures defining authorized personnel for the secured server area and data closets",
+    "Evidence access is restricted to those personnel"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.1.2",
+   "text_sha256": "169e1710d54b5e9fb582425b6aad7b095144cd48eec8db888b5e1a33e98cfdd5",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Role-based authorization records limited to operational necessity"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.1.3",
+   "text_sha256": "fb5a7bed41931b750020df0eae4abc735adb91fe460cc1f6a038ade8124838d1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Up-to-date access log or record of all personnel with secured server area access privileges"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.1",
+   "text_sha256": "40b8fd89f126783f4873e83cc5b06e5314eaa7e21a3f4250ad8dbad2803852c8",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Access devices uniquely numbered and assigned",
+    "Evidence access devices are controlled by personnel independent of IT operations and gaming functions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.2",
+   "text_sha256": "2044dc11bf93b932d287d8dbbd1bfd2aab32cc6e0a69f909bff517034467fb62",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documentation of each access device type, its functions, and the job positions authorized to be assigned and use it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.3",
+   "text_sha256": "aa1ff363c15d3b4f0f181d8d039d4bee33111f0dee7fac8659b74e90d6e5df25",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "GIS Policy assigning responsibility for issuance, revocation and auditing of access devices"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.4",
+   "text_sha256": "bdc7c83171ea41f68d839e369be9fa7b734639f835e9a58b5beefddd98b16357",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Access device assignments limited to personnel needing them for their duties",
+    "Evidence devices are used only by the assigned person"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.5",
+   "text_sha256": "0d320c9f41f96eba45f8a9cea3bb9715aad0a19378f5d7cf8b79336ea912efe0",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of all access device numbers and the personnel assigned to each"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-5.2.6",
+   "text_sha256": "d0b4f14847c36b558d3f84ec688d4516367b355917bb7f92994efa44981765fc",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence such access devices are handled as sensitive keys"
+   ],
+   "condition": "An access device could be used at multiple Gaming Venues"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.1.1",
+   "text_sha256": "7b1fbf18b4d0621aea9c7dbfc8b895af8bfaa71110dd3d00b14e6029bef11116",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logical access controls including user authentication (unique IDs, strong passwords, biometrics, MFA, etc.), RBAC with least privilege, system/network segmentation, audit logging and monitoring of access, automated alerting for unauthorized/anomalous access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.1.2",
+   "text_sha256": "fbc7ac79fda60684785c73843dbb48ce4fb099e3b3b5c44ea3e7db8745affd24",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence only authorized personnel can logically access locally installed Critical Control Components and non-gaming IT infrastructure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.2.1",
+   "text_sha256": "334593313c270a4de0814277163b646a74feb0c90f8e5cd64a757859a5fb2b40",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configuration of automated equipment identification (e.g. MAC filtering, device certificates, hardware tokens, cryptographic techniques) authenticating connections from specific equipment and locations"
+   ],
+   "condition": "Automated equipment identification methods are employed"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.2.2",
+   "text_sha256": "2b6365e090a1c7648135a4e2622f8ba94da173ae7cbca7430f49436d24410863",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Documentation of identification method, authorized equipment and associated access rights",
+    "Integration into logical access control procedures",
+    "Inclusion in periodic access rights/privilege reviews",
+    "Logs associating access with both authenticated user and verified equipment (non-repudiation)"
+   ],
+   "condition": "Automated equipment identification methods are employed"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.3.1",
+   "text_sha256": "f36aa0bf038b55b34e4ed5b35e25da424df024536a9389499085dd03b451c4d8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Automatic locking after a defined inactivity period on server consoles, workstations, user terminals, portable electronic devices and kiosks in the Gaming Venue"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-6.3.2",
+   "text_sha256": "ca6d8b09372eb8822d5e7fe24b6568d288e1e6e6585b744baf53575fc4b80c03",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "GIS Policy defining session locking methods/procedures per device type",
+    "Inactivity period determined by management via risk assessment",
+    "For portable devices and kiosks: available functions/applications, user access controls, network security procedures while in use",
+    "For portable devices: physical safeguarding and distribution controls"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.1.1",
+   "text_sha256": "4a23d5f4b2de2b36699a455052d2707f415e16f3c28b83c39645a2788302a32c",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Restrictions on vendor remote access to Electronic Gaming Equipment, Gaming Systems and other Critical System Components in the Gaming Venue"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.1.2",
+   "text_sha256": "9ac7bc9ae08afcd8ad1d057412ef6ed88819c30b28f119ae3f09ba690c51a1b2",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "MFA enforced on vendor remote access"
+   ],
+   "condition": "Vendor remote access is required for maintenance or administration"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.1.3",
+   "text_sha256": "93c688f35f65c89069927c814f4836c9288241024c1e34c28de385614a59f059",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence remote access methods are maintained, controlled and monitored by the Gaming Enterprise, not the Vendor"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-7.2.1",
+   "text_sha256": "4e7cb1b2901d32a09379d59376ff497013e18f49bb8ffbfd71a788afb35a0f18",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Remote access log with authorizing employee, programmer/Service Provider representative, reason, work performed, and date, time and duration"
+   ],
+   "condition": "Remote dial-up to Electronic Gaming Equipment, Gaming Systems or other Critical System Components is allowed for software support"
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1.1",
+   "text_sha256": "7437696a169ed7ea1635abc881708d6aa7fee3c80a34f1b1c2914bc09585a39c",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that only authorized equipment can establish communications between Critical System Components"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1.2",
+   "text_sha256": "301a43491d75e45fba2b9e24bdb37bfbab6464b8e7d4e223d524f11e0acb27c6",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Method for mutual authentication between authorized equipment and valid networks",
+    "Method to enroll/un-enroll Critical System Components",
+    "Method to enable/disable specific Critical System Components"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1.3",
+   "text_sha256": "3e908e9ee3958ce41db2e3019c37fd9271f854dda18491e6c28caeed86e5cd46",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that only enrolled and enabled Critical System Components participate in gaming operations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1.4",
+   "text_sha256": "ddcb49eb48ab0a4fa39cca529013770d1fc3c8e7ce2c500b49d35a15c389ac5a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence the default state of Critical System Components is un-enrolled and disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.1.5",
+   "text_sha256": "5b9f91ad028c859db54909269a34dd03a24ad2442f110826663e58f6f00c2aa0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Audit log entries for establishment, loss and reestablishment of communications between Critical System Components"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.2.1",
+   "text_sha256": "4a08a190256ebe241b2e848d87ad72e318f2a0737e7a1fb7468398c051d38c01",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence Electronic Gaming Equipment connects to Gaming Systems only via secure, authorized network connections"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.2.2",
+   "text_sha256": "947746e977d4a9a8b1c8585c90db3f41c61f14de4d48da206e57a05c8001df73",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Records of regular audits of Electronic Gaming Equipment network connections and configurations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.2.3",
+   "text_sha256": "e3d8b3a356a152181c0d99084db074ca520ce7fe117d6d1d436e52933f4f01be",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented justification for any deviation from approved connection methods"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.3.1",
+   "text_sha256": "889a9062b51739f0ed5588d54c30f2bb1b9f4fb4b8b3966d3506511dbabdd349",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Network diagrams/configuration showing the gaming network logically and/or physically segmented from corporate, guest and other non-gaming networks"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.3.2",
+   "text_sha256": "1585627b346ad62cd2f6f021fa32624d0d6bc4eafb922c5209e5ac0964882d49",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "VLAN configuration for logical segmentation",
+    "Evidence separate physical switches were considered for highly critical segments"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.3.3",
+   "text_sha256": "4d0900f422e105b433d96ae23dc93f64fd022e7572589bc9a19beef164a671dd",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Documented gaming/non-gaming communication paths with source, destination, ports, protocols and business justification",
+    "IT management approval",
+    "Firewall/boundary device rules with implicit-deny posture"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4.1",
+   "text_sha256": "7f2251d487a972ae7ecb92a0c5c43726719b88bfbbd9a77fa6bd11756d39fa94",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "WAPs, WDPs and other publicly accessible connectivity points physically/logically secured, or disabled if not in use"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4.2",
+   "text_sha256": "26e554fb656c8b3ceefd2fd12cb6c660cec13eafc8bc5bc8e766dadaf161bd1e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "NAC port security or equivalent (e.g. 802.1X, MAC filtering) on active WAPs and WDPs preventing unauthorized device connections"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4.3",
+   "text_sha256": "d38cb9d61d4cdb59bada57156586cdd5ec9a875fdae377b02e7c0e622e32bf9a",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "WAP/WDP locations that minimize unauthorized direct physical access by the general public"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4.4",
+   "text_sha256": "1991bdcb2b1934f9e4f498f69fb5f438c487402496d00d5b272bd0725b786872",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Physical locks, tamper-evident seals or port blockers on unused WDPs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-4:LGIS-8.4.5",
+   "text_sha256": "266179ddd390efc5540ef09a3a0a1ed2b849aa96b850b570ffd6fb76c0757851",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Surveillance coverage of WAPs, WDPs and other publicly accessible connectivity locations"
+   ],
+   "condition": null
+  }
+ ]
+}

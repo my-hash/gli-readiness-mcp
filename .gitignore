@@ -1,0 +1,13 @@
+# Built from your own copies of the GLI and CIS PDFs (copyrighted; never commit these)
+catalogue/index.json
+catalogue/GLI-*/
+catalogue/CIS-Controls/
+*.pdf
+*.pdf.txt
+# Outputs
+examples/sample-casino/output/
+gli-readiness-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

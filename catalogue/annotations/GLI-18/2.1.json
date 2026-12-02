@@ -1,0 +1,443 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-18",
+ "version": "2.1",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-02",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-18:1.1.1",
+   "text_sha256": "034ed5c6720f01b39dabe86504e19bde58acc8f42f48d5bead9064d4bb8bccb3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that promotional awards are metered uniquely by the gaming device so they do not affect hold percentage calculations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.1.2",
+   "text_sha256": "05c434fbd1989d829a8c41f7d85445fba2f3af661e1cbb449287ca54f9bba4fb",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Plan for both certification phases: initial laboratory testing with EGDs assembled, and on-site certification of communications and set-up on the casino floor before implementation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.3.1",
+   "text_sha256": "8dafcdd643e45c4d7bf5da5c28950b6236baff257493dc198f94d85dad2d7089",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.3.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.3.3",
+   "text_sha256": "3dc1bdb8f075cfd00a7d9f62d456d07f22a1a253c57bbf4e63869d5a1a9a9438",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Promotional Host Systems and device requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.3.4",
+   "text_sha256": "fa2a1aaa34c226b5499ae12b76eb18f1f092ba884b8ee9b3df14518071a6d6eb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: cashless features fall under GLI-16 and bonusing under GLI-17"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:1.4.1",
+   "text_sha256": "70df48adcef78c8fc9adba6bfc89e2d067949fda5ddf4794ef37c51551d073ac",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Identify applicable GLI-11 and GLI-13 requirements and jurisdictional internal control procedures (not covered by this tool)",
+    "NOTE: promotions should be formally submitted to the local regulator for written approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.1",
+   "text_sha256": "982748feb757031537e3b117d3eccdeb8578f4181532d0c220c6c976ddb197b4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Promotional devices must also meet GLI-11 and GLI-13 requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.2",
+   "text_sha256": "47a8c06b1f0830d07577a47980d6b1c16566b39f4abc9c6e7c8d31b1eb1be206",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the device meets the GLI-11 configuration setting requirements cited (GLI-11 Section 2.13.4 as referenced by GLI-18)"
+   ],
+   "condition": "Gaming Device allows Promotional gaming as a selectable feature"
+  },
+  {
+   "id": "GLI-18:2.1.3",
+   "text_sha256": "4ef10a89f5fdc0290b8f69b031ea11161794ff46f2a06b7684d9a9f4fd2cba8b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of the last 25 promotional transactions received and last 25 transmitted (or a single 100-event log if bonusing/host-cashless are also enabled)",
+    "Displayed fields: type (with restrictions if single log), value, time and date"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.4",
+   "text_sha256": "fca03d2c9d73d5a845f8f671c6178ed8a057515c17243a2c660f265273732c96",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that mandatory GLI-11 meters are not directly impacted by promotional transactions",
+    "Promotional In/Out meters split into restricted and non-restricted, as applicable",
+    "If credits are co-mingled: test that restricted credits are wagered first"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.6",
+   "text_sha256": "efc6da78a3523f0dbcc6437be56f54ec262f62159c9ec4eeb64aced2cacef72e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing failure messages for invalid PIN or player ID (with re-entry up to the maximum allowed) and unknown account"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.7",
+   "text_sha256": "ffb8cb06a15bae740448193cfcc17e5f483d7e8741b6e1544a7e816646bc5a12",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing a transaction exceeding game limits is only partially processed with clear patron notification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.8",
+   "text_sha256": "a830fa5dbddd836690d151df724d6cd036441f6294eb6440d11e64547d618710",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "The method used to identify participating machines (menu items, host message, sticker), as set by the jurisdiction"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.9",
+   "text_sha256": "4934a70492125ea4231380922301ecbd37a621501dcb153a5c326dde53df7f00",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Notification method (host message, sound, visual) acceptable to the jurisdiction",
+    "Device display, meters and logs reflect all promotional awards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.1.10",
+   "text_sha256": "c485009fe10bacdd8ad37dbb6e5cf8928d046fc7ffb37ec6474df79d6df96504",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Disclaimers and expiration display follow jurisdiction rules"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.2.1",
+   "text_sha256": "9a88d3000be27e5a3f9a55028b4868d2887a301ea9aad5463eff8224d4892f87",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure parameter-change mechanism on the host system",
+    "Communication design that identifies and logs failure events for audit and reconciliation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.2.2",
+   "text_sha256": "f43f6ee50da7b7c171d0092edaa21c60a5f63445c065bb5cd459f5cfc4037aea",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Audit log of parameter changes affecting redemption frequency or amount: who, parameter, time/date, before/after values, reason"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.2.3",
+   "text_sha256": "0b60111ae83d0bf648d0c7d2ad4f3b5ca3b4a68eb2946c26446ccd1fc82c42de",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Network hubs in a locked/monitored area and login required on every node",
+    "Limited access stations and limited users with permission to change critical parameters",
+    "Procedures/features to flag suspect and 'hot' accounts, invalidate accounts and move balances, and role separation in configuration applications"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.2.4",
+   "text_sha256": "1e3a761acbe2d50ab7c298f9f159c720097c6e08b77f725837e9b8918b30229d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logs showing diagnostic activity is attributed to specific account(s) and individual(s) so meter-affecting diagnostics can be audited"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.2.5",
+   "text_sha256": "c9ea5158299dd9f7e2f9b60bc884ad4f96fe51f0291989b6826ae2e1f4410816",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication-loss test showing promotional transfers are not processed until communication returns (player message recommended)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.3.1",
+   "text_sha256": "c17dbc02382a27ac90962279cd2424b80898c81ef5599192af16dc737a8d591f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Central system log of complete promotional transactions with the device audit-log fields, filterable by machine number, patron account or promotional ID"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.3.2",
+   "text_sha256": "85a2c643714ca6d5b64af55955e0430493ebbf56cca70ac5a90127659db8d10f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Means for the player to review a complete transaction report of all promotional transactions with amounts (at the device or via floor staff query)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.4.1",
+   "text_sha256": "72fc294f502e14b13349f745dd8519f99dbf3639f07ae46ca4346eaa3b150fab",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample Patron Promotional Account Summary/Detail, Liability, and Promotional Meter Reconciliation reports with the listed contents"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.5.1",
+   "text_sha256": "0ecc91af30477cafd9e55a8b48af961535f12ce257eb70377834a5d072cf8d42",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that patron-account promotional transactions are secured by card insertion or other protected means"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.5.2",
+   "text_sha256": "7d1a46d8ae900f56b2e72a9609e0c5ab1fa4c818234e3622e6bcd1e281bc081a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Ways promotional credits leave an account: download to device, cashier redemption, expiration"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.5.3",
+   "text_sha256": "1211d8c4631d56d5a6402c9c7857cfea5fa84a8d4a5cb4a5b88d5211f032e08d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.5.4",
+   "text_sha256": "abe6d21f97534643a6a57103b5f6c6f086f00aa0bfdf37cd01daf613a9ad7066",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence that patron identification and PIN information is kept secure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.5.5",
+   "text_sha256": "0ed3a5eae8a05363fe8614350258592fe6b96006314c23b644084da026d61b1d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Balance and activity available on demand after identity confirmation",
+    "Discretionary (expiring) funds maintained separately",
+    "Security of the information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-18:2.6.1",
+   "text_sha256": "ca588a3f0cb07733d8c5a77ad0c5085627bd339c07a5581d52a4e84cee2db576",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Independent integrity check method for each integrity-critical component's software (third-party device or embedded program), approved by the test lab",
+    "If embedded: written approval from the test lab before submission"
+   ],
+   "condition": null
+  }
+ ]
+}
