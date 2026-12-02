@@ -18,6 +18,7 @@ Environment:
 | Variable | Purpose |
 | --- | --- |
 | `GLI_CATALOGUE_DIR` | Catalogue folder (default `../catalogue`) |
+| `GLI_MICS_DIR` | MICS library folder (default `../mics`). Loaded and hash-checked on every MICS tool call; see [docs/MICS.md](../docs/MICS.md). On a hosted server, import documents into it with `tools/import_mics.py` on the server's machine (`ingest_mics` is local mode only) |
 | `GLI_MCP_API_KEYS` | Comma-separated API keys. Clients send `Authorization: Bearer <key>`, `X-API-Key`, or `?key=` in the URL. If unset the server is open (local use only) |
 | `GLI_MCP_SIGNING_KEYS` | `keyid:secret[,keyid:secret]` used to sign report.json. The first key signs; all keys verify, so old reports still verify after a key rotation. If unset, a temporary key is used and signatures stop verifying after a restart |
 | `PORT` | HTTP port |

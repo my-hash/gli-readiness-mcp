@@ -3,7 +3,13 @@
 This guide covers installing the server, connecting it to an AI assistant, running a review, re-checking later,
 and every tool in detail.
 
-> Reminder: the output is a readiness review, not GLI certification. For jurisdictional MICS, see [MICS.md](MICS.md).
+> Reminder: the output is a readiness review, not GLI certification. For jurisdictional MICS (loading a
+> jurisdiction's package and running a MICS review), see [MICS.md](MICS.md).
+
+> **You supply the standards.** No MICS, GLI, CIS or ISO text is included, because it is copyrighted. The operator
+> is responsible for obtaining the latest versions from the regulator or publisher and loading them: the GLI and
+> CIS PDFs through the catalogue build (section 2), and MICS through the MICS import ([MICS.md](MICS.md)). The tool
+> cannot tell whether a newer version has been issued, so check before each review.
 
 ## Contents
 
@@ -70,7 +76,7 @@ claude mcp add gli-readiness \
   -- python3 -m gli_mcp.server
 ```
 
-Start Claude Code in your project and run `/mcp`. `gli-readiness` should be listed as connected with 12 tools.
+Start Claude Code in your project and run `/mcp`. `gli-readiness` should be listed as connected with 19 tools (12 for GLI, 7 for MICS).
 
 ### Claude Desktop
 
@@ -255,6 +261,13 @@ Optional `previous_report` or `previous_report_path`.
 ```
 
 `include_gli_text_in_csv: true` adds the GLI text as a CSV column (off by default to keep files small).
+
+### Jurisdictional MICS
+
+`list_mics`, `mics_checklist`, `get_mics_requirement`, `search_mics`, `validate_mics_findings`,
+`build_regulator_package` and `ingest_mics` (local mode only) load a regulator's MICS from the MICS library and
+build a line-by-line regulator response. `start_recheck` also accepts a `mics-report.json`. See
+[MICS.md](MICS.md) for the step-by-step guide and every option.
 
 ## 7. Findings: format and statuses
 
