@@ -7,7 +7,8 @@ code and documents; the server supplies the GLI requirements, checks the assista
 rules, and writes the reports.
 
 It is **not** certification. Only GLI or an independent test laboratory can test and certify. Every report says so,
-and says that jurisdictional MICS are not covered.
+and says that jurisdictional MICS are not covered by the GLI review. A regulator's MICS can be overlaid as a
+separate library with its own line-by-line regulator report: see [MICS.md](MICS.md).
 
 ## How it works
 
@@ -184,4 +185,7 @@ report records `previous_report_verified: false`.
 | `server/gli_mcp/catalogue.py` | Loads the catalogue, annotations and CIS safeguards; SQLite FTS5 search |
 | `server/gli_mcp/assessment.py` | Scope rules, checklist, finding validation, signing, re-check logic, `report.json` |
 | `server/gli_mcp/reports.py` | Gap report, evidence pack, submission package |
+| `server/gli_mcp/mics_import.py` | Imports a regulator's PDF (text layer or OCR) into hashed MICS records |
+| `server/gli_mcp/mics.py` | Loads and re-verifies the MICS library at call time; same interface as the catalogue |
+| `server/gli_mcp/mics_reports.py` | Third-party document requests and the regulator package (line-by-line PDF) |
 | `server/gli_mcp/server.py` | MCP tools, resources and prompts; stdio and HTTP transports |

@@ -24,7 +24,7 @@ DISCLAIMER = (
     "This is a readiness review prepared with an AI assistant and the GLI readiness MCP. "
     "It is not GLI certification, it is not a test result from GLI or any independent test laboratory, "
     "and it does not replace testing or assessment by GLI. Jurisdictional Minimum Internal Control "
-    "Standards (MICS) are not covered. Findings are the reviewer's own and should be checked against "
+    "Standards (MICS) are not covered by this GLI review. Findings are the reviewer's own and should be checked against "
     "the GLI text cited."
 )
 
@@ -127,7 +127,7 @@ def suggest_scope(cat: Catalogue, components: list[str], online: bool | None, ma
         "gsf_gig": gig_note,
         "unknown_components": unknown,
         "known_components": {r["component"]: r["label"] for r in SCOPE_RULES},
-        "not_covered": "Jurisdictional MICS are not covered.",
+        "not_covered": "Jurisdictional MICS are not part of the GLI scope: use list_mics and build_regulator_package.",
     }
 
 

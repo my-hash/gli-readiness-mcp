@@ -9,10 +9,13 @@ gaming operators get ready for a GLI audit. Your AI assistant (for example Claud
    report of what appears to meet the GLI text and what does not meet it yet.
 4. **Re-check** a later version of your code against an earlier report and show what was resolved, what is still
    open and what regressed.
+5. **Overlay a regulator's MICS** (Minimum Internal Control Standards) or technical standard: import the
+   regulator's PDF under a jurisdiction name, then build a line-by-line response to every clause for the regulator,
+   with the third-party documents it relies on, combined with the GLI review into one report.
 
 > **This is not GLI certification.** The tool never says pass, fail or compliant. It prepares a readiness review
-> and evidence; only GLI or an independent test laboratory can test and certify. Jurisdictional MICS (Minimum
-> Internal Control Standards) are not covered.
+> and evidence; only GLI or an independent test laboratory can test and certify. The same applies to a MICS response: only the
+> regulator decides whether its standard is met.
 
 ## Standards covered
 
@@ -64,6 +67,7 @@ Full instructions, including Claude Desktop setup and every tool: **[docs/USAGE.
 | --- | --- |
 | [docs/USAGE.md](docs/USAGE.md) | Install, connect to Claude Code or Claude Desktop, run a review, re-check, every tool with examples |
 | [docs/BUILDING_THE_CATALOGUE.md](docs/BUILDING_THE_CATALOGUE.md) | Which PDFs to download, building and verifying the catalogue, importing a new GLI revision |
+| [docs/MICS.md](docs/MICS.md) | Importing a jurisdiction's MICS, the line-by-line regulator report, third-party documents |
 | [docs/DESIGN.md](docs/DESIGN.md) | How it works, the ground rules, finding statuses, the report and `report.json` formats |
 | [server/README.md](server/README.md) | Server configuration and deployment (Docker) |
 | [examples/sample-casino](examples/sample-casino) | A small test codebase with planted gaps, and an end-to-end test script |
@@ -73,10 +77,11 @@ Full instructions, including Claude Desktop setup and every tool: **[docs/USAGE.
 
 ```
 server/        the MCP server (Python), tests, Dockerfile
-tools/         PDF import tools: parsers, word-for-word verifier, OCR helper, annotation tools
+tools/         PDF import tools: parsers, word-for-word verifier, OCR helper, annotation tools, import_mics.py
 scripts/       build_catalogue.sh
 catalogue/     schema/ and annotations/ (interpretation notes); the built catalogue goes here too (git-ignored)
 examples/      sample-casino test fixture
+mics/          your MICS library (git-ignored: it holds the regulator's text)
 docs/          documentation
 ```
 

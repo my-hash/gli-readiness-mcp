@@ -3,7 +3,7 @@
 This guide covers installing the server, connecting it to an AI assistant, running a review, re-checking later,
 and every tool in detail.
 
-> Reminder: the output is a readiness review, not GLI certification. Jurisdictional MICS are not covered.
+> Reminder: the output is a readiness review, not GLI certification. For jurisdictional MICS, see [MICS.md](MICS.md).
 
 ## Contents
 
@@ -35,7 +35,7 @@ pip install -r server/requirements.txt pdfplumber jsonschema
 # Debian/Ubuntu: sudo apt install poppler-utils tesseract-ocr   macOS: brew install poppler tesseract
 
 scripts/build_catalogue.sh /path/to/folder-with-gli-pdfs /path/to/CIS-guide.pdf
-cd server && python -m pytest -q tests      # 23 tests should pass
+cd server && python -m pytest -q tests      # all tests should pass
 ```
 
 [BUILDING_THE_CATALOGUE.md](BUILDING_THE_CATALOGUE.md) lists the exact PDF file names, and explains the word-for-word check and how to import new GLI revisions.
@@ -53,6 +53,7 @@ one working folder, which is normally the project you are reviewing.
 | `GLI_CATALOGUE_DIR` | if not run from the repo | `<repo>/catalogue` |
 | `GLI_MCP_WORKDIR` | recommended | The project being reviewed. File paths given to tools must be inside it. Defaults to the folder the server starts in |
 | `GLI_MCP_SIGNING_KEYS` | recommended | `keyid:secret`, used to sign `report.json`. Keep it the same between runs, or re-checks of earlier reports can't verify them. Generate one with `openssl rand -hex 32`. If you rotate keys, list the new one first and keep the old one: `new:secret2,old:secret1` |
+| `GLI_MICS_DIR` | optional | The MICS library folder ([MICS.md](MICS.md)). Defaults to `<repo>/mics` |
 | `GLI_MCP_API_KEYS` | hosted mode only | Comma-separated API keys for HTTP mode |
 
 ### Claude Code

@@ -4,9 +4,13 @@ catalogue/GLI-*/
 catalogue/CIS-Controls/
 *.pdf
 *.pdf.txt
+# MICS library: the regulator's text (copyrighted; never commit). Default GLI_MICS_DIR.
+mics/
+*.review.md
 # Outputs
 examples/sample-casino/output/
 gli-readiness-*/
+regulator-response-*/
 __pycache__/
 *.pyc
 .pytest_cache/

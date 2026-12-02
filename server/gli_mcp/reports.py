@@ -191,7 +191,8 @@ def gap_report(b: Bundle, report_id: str | None = None, created_at: str | None =
 def outside_review(b: Bundle, heading_level: int = 1, heading: bool = True) -> str:
     h = "#" * heading_level
     lines = ([f"{h} Outside this review\n"] if heading else []) + [
-             "- **Jurisdictional MICS** (Minimum Internal Control Standards) are not covered.",
+             "- **Jurisdictional MICS** (Minimum Internal Control Standards) are not covered by this GLI review. A "
+             "separate regulator response can be built with the MICS tools (build_regulator_package).",
              "- **Testing by GLI or an independent test laboratory** is not replaced by this review.",
              ]
     hw = [i for i in b.all_ids if (b.cat.annotations.get(i) or {}).get("domain") == "hardware"]
