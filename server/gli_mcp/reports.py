@@ -268,7 +268,7 @@ def submission_package(b: Bundle, signer, evidence: list[dict] | None, include_g
     c = b.counts
     cover = [b.header("GLI readiness package: cover summary"),
              f"Report id: `{rid_}` · produced {created}\n",
-             "## Scope confirmed by the user\n",
+             "## Scope used for this review\n",
              "- Standards: " + ", ".join(b.scope["standards"] or ["(by requirement id)"]),
              ]
     if b.scope["chapters"]:
