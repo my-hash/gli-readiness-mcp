@@ -219,8 +219,9 @@ def build_pdf(b, report: dict, files: list[str] | None = None) -> tuple[bytes, s
         src = f"{cat.standards[cc['standard']].title} v{cc['version']}, page {rec.get('page')}"
         block.append(_p(src, S.small))
         if with_quote:
-            block.append(_p("GLI text (word for word):", S.label))
-            block.append(_p(rec["text"], S.quote, keep_breaks=True))
+            for label, wording in cat.wording(rid):
+                block.append(_p(label, S.label))
+                block.append(_p(wording, S.quote, keep_breaks=True))
         block.append(_p("Finding", S.label))
         block.append(_p(f.get("note") or "", S.body))
         refs = "; ".join(f"{r.get('type', 'other')}: {r.get('ref')}" for r in f.get("evidence_refs") or []) or "none"
@@ -237,8 +238,9 @@ def build_pdf(b, report: dict, files: list[str] | None = None) -> tuple[bytes, s
                             S.small))
         text.extend([src, "GLI text (word for word):", "Finding", "Evidence", "Suggested fix",
                  "Evidence likely needed (interpretation, not GLI text): "])
-        story.append(KeepTogether(block[:4]))
-        story.extend(block[4:])
+        n = 2 + 2 * len(cat.wording(rid)) if with_quote else 2
+        story.append(KeepTogether(block[:n]))
+        story.extend(block[n:])
         story.append(Spacer(1, 4 * mm))
 
     for status, heading, intro in (

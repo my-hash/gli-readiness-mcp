@@ -150,8 +150,9 @@ def gap_report(b: Bundle, report_id: str | None = None, created_at: str | None =
             out.append(f"{c['standard_title']} v{c['version']}, page {c['page']}"
                        + (f", {c['section']}" if c['section'] else "") + "\n")
             if quote:
-                out.append("GLI text:\n")
-                out.append(_quote(cat.records[f["requirement_id"]]["text"]) + "\n")
+                for label, wording in cat.wording(f["requirement_id"]):
+                    out.append(label + "\n")
+                    out.append(_quote(wording) + "\n")
             if f.get("carried_over"):
                 out.append(f"*Not re-checked in this run; finding carried over from {f.get('carried_from')}.*\n")
             if f["requirement_id"] in (b.change or {}).get("clause_changed", []):

@@ -185,6 +185,25 @@ class Catalogue:
             out["interpretation"] = self.interpretation(rid)
         return out
 
+    def wording(self, rid: str) -> list[tuple[str, str]]:
+        """What to quote for a requirement in a report, as (label, text) pairs.
+
+        Most records quote GLI text. GSF-1 CIS rows carry only a title in the GLI document, so for those the CIS
+        safeguard wording is quoted instead, labelled as coming from the CIS guide and not from GLI.
+        """
+        r = self.records[rid]
+        if (r.get("text") or "").strip():
+            return [("GLI text (word for word):", r["text"])]
+        if r["ref"].startswith("CIS-"):
+            out = [("GLI text:", f"The GLI document lists this safeguard by title only: \"{r.get('title') or ''}\".")]
+            c = self.cis.get(r["ref"])
+            if c and c.get("text"):
+                src = f"{self.cis_meta.get('title')} v{self.cis_meta.get('version')}"
+                out.append((f"{src} safeguard wording (from the CIS guide, not GLI text):", c["text"]))
+            return out
+        return [("GLI text:", "The GLI document gives a heading only for this item; its sub-clauses hold the "
+                              "requirements.")]
+
     # ---------------------------------------------------------------- search
     def search(self, query: str = "", standards: list[str] | None = None, domain: str | None = None,
                applicability: str | None = None, verification: str | None = None,

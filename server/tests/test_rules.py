@@ -264,3 +264,14 @@ def test_api_key_required_when_configured(monkeypatch):
         assert c.post("/mcp", json={}).status_code == 401
         assert c.post("/mcp", json={}, headers={"Authorization": "Bearer nope"}).status_code == 401
         assert c.post("/mcp", json={}, headers={"Authorization": "Bearer k1"}).status_code != 401
+
+
+def test_title_only_cis_rows_quote_the_cis_wording_labelled():
+    rid = next(i for i, r in CAT.records.items() if r["ref"].startswith("CIS-") and not r["text"].strip()
+               and r["ref"] in CAT.cis)
+    parts = CAT.wording(rid)
+    assert parts[0][0] == "GLI text:" and "title only" in parts[0][1]
+    assert "not GLI text" in parts[1][0] and parts[1][1] == CAT.cis[CAT.records[rid]["ref"]]["text"]
+    fs = A.require_valid(CAT, [f(rid, "gap", [], "missing", "add it")])
+    b = R.Bundle(CAT, fs, {"ids": [rid], "standards": []}, {"name": "Demo"}, None)
+    assert parts[1][1].split("\n")[0] in R.gap_report(b, "id", "now")
