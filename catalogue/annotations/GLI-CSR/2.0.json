@@ -1,0 +1,774 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-CSR",
+ "version": "2.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-CSR:1.1.1",
+   "text_sha256": "593e8eed4e061d0ffb2710c7d6a4dfe3e59b91044d36a63b4cf66d9c4c79adb8",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Complete submission package covering every item this document lists for the equipment type",
+    "Process for promptly answering GLI requests for missing information (gaps can cause denial or delays)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.1.2",
+   "text_sha256": "5fd28ddbcbc2aa989b6fec064bda0a1cd52fcfa8f599d3eaef6e12383ba2efec",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Clear references to documentation already supplied on prior submissions, easy for GLI to locate",
+    "Updated versions of any prior documents made inaccurate by new or modified functionality"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.2.1",
+   "text_sha256": "c2455ff9d745db767f3720dedafb69f7dcc872a622e1e2291d4bfccc59d3fec1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence submitted items are functionally identical to field units (wiring, components, firmware, boards, track cuts, patch wires)",
+    "Change records showing any field difference is also certified, or is an exact-equivalent substitution",
+    "Consumables (e.g. raffle tickets, card decks, bingo cards, ticket stock) supplied where the submission needs them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.2.2",
+   "text_sha256": "2715b97ee8374fbbb5486d3765541f14c294ccd69b44f0d7f099d13bdd772740",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Single submitting company identified as primary contact, with part numbers of all components",
+    "Multi-party agreement covering all joint-venture suppliers",
+    "Request on the submitting company's letterhead; licensing questions raised with the jurisdiction"
+   ],
+   "condition": "Gaming Equipment is a joint venture (two or more companies manufacture one platform)"
+  },
+  {
+   "id": "GLI-CSR:1.2.3",
+   "text_sha256": "3950eaa5905303b6d790064c009254add9c4b96178a757ed47ec2115373ccdee",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Request letter on company letterhead, dated within 1 week of GLI receipt",
+    "Letter lists jurisdictions, items, software IDs/revisions, hardware manufacturer/model/part/revision numbers, any UL or equivalent certification documents",
+    "Named engineering point of contact"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.2.4",
+   "text_sha256": "3f185a8a98e7daefc63c19c12d09005c96ed2d75bdc6cc84e977ccaffc8f179d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Compatibility documentation of supported hardware, software and peripherals used in the field with this submission",
+    "ID number and revision level for each listed component (or a supported-revision range)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.2.5",
+   "text_sha256": "946ca10b1af4969a7b355cc1aea0af2d4fc7213ce18102e5a9c83cd59b5d3e90",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "GLI may request extra information per submission; credentials/server addresses for digital submissions should be provided at submission via an agreed secure channel"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.3.1",
+   "text_sha256": "ace9c1b86f21d7cbf9cd562f88d84c156d3c2e2eb50d4d436e7131d013720d40",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition: Prototype (full submission) is a first-time submission; modifications follow the partial-submission section"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.3.2",
+   "text_sha256": "c509b3aec926f6021cbc574e206797e316e4117cfe50464c1f0da2411965f7bd",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Two sets of program storage devices plus digital copies of all submitted software",
+    "Complete source code with link maps/symbol tables or equivalent; NV memory/media authentication schema if applicable",
+    "Math clone indication, required test tools, and official signatures for all software",
+    "Extra media and labels if required by the requested jurisdictions"
+   ],
+   "condition": "Prototype (full) submission of new software"
+  },
+  {
+   "id": "GLI-CSR:1.3.3",
+   "text_sha256": "9b8c20d917419ce5e2a2b49e1f5f40f341aea20045318dd6e6f6c8e0b89aaf76",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "All diagrams, technical documents, manuals and schematics",
+    "UL/CSA/EC/AS3100 or equivalent certifications where applicable (may follow later)",
+    "Field-companion equipment (e.g. printer/bill acceptor download kits) with procedures, accompanying software, and any specialized test equipment with manuals"
+   ],
+   "condition": "Prototype (full) submission of hardware"
+  },
+  {
+   "id": "GLI-CSR:1.3.4",
+   "text_sha256": "31352b255fa69865b8e0cf2c599fd7cefaaaa59f88f1e62b5433ecfa3cdd880e",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Extension cables for door detectors (if requested) and for emulator access to the processor board, not affecting operation",
+    "Non-removable ID tag with the information required by the requested jurisdictions"
+   ],
+   "condition": "Player-facing Gaming Equipment such as gaming devices and kiosks"
+  },
+  {
+   "id": "GLI-CSR:1.4.1",
+   "text_sha256": "6eba3c87f0fc87a04276e8a79ba0ce9a01b05ac3e892a375a332101baaa82e68",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Submission letter plus modification information for each updated submission",
+    "Plan for re-testing and re-certification of every modification"
+   ],
+   "condition": "Updated submission (revision to hardware or software under review, certified, or reviewed and not certified)"
+  },
+  {
+   "id": "GLI-CSR:1.4.2",
+   "text_sha256": "bf01ff92220d379c2f31c437d737a9ccfccf0f38e4bca08354869bde157eeaef",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Identification of the previously submitted software version",
+    "Plain-language change description with change management classification and test case scenarios",
+    "List of affected modules and new source code for the entire program"
+   ],
+   "condition": "Modification to existing software or creation of new software functionality"
+  },
+  {
+   "id": "GLI-CSR:1.4.3",
+   "text_sha256": "66c09d9c14472eee484867f80dac4ee0dba7bc71bc22c4b4bc08cbd7378da6d2",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Identification of previous hardware version and what was modified and how",
+    "Complete schematics, diagrams and data sheets for the change, with the reason",
+    "Updated/new equipment with description and connection method; updated test equipment (e.g. emulation boards) if affected"
+   ],
+   "condition": "Modification to existing hardware"
+  },
+  {
+   "id": "GLI-CSR:1.5.1",
+   "text_sha256": "35ff3082692becb5f7238d3dc724bc567f2eeb4d2e018787410af032b0d812b2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (should): source modules carry module name, brief function description and edit history (who, when, why); GLI may review/compile at the lab or supplier site"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.5.2",
+   "text_sha256": "3a0e7970f0ba843747b702c5eb7d6798146b90ba17a6c4dc13e905dc38788c58",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (should): comment source code so a reader without deep platform knowledge can follow it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:1.5.3",
+   "text_sha256": "f2d12ee5ac80a440a884357eaa5b84fcc8a6bf103e9b1ffebc1b2f17a1033b48",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Complete, correct, compilable source code",
+    "Evidence the compiled output matches the submitted media, or an agreed method proving functional identity",
+    "Agreed compilation method (at GLI, witness build at manufacturer, or other agreed method)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.1.1",
+   "text_sha256": "5da0a6a482065540860d4695146d8183d246b7d8dfca7614c66c81f3b1e8e5cc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Chapter 2 adds equipment-type-specific requirements on top of Chapter 1"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.2.1",
+   "text_sha256": "1e85833b2af5190feb5baaae72417cfe1746c76a0597f4c61b696909bc2bf956",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Overview of GLI RNG testing; read before preparing an RNG submission"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.2.2",
+   "text_sha256": "b433171ae930feb82d81aa3f3ddb52c433e59cce7fad573602c1636d7297eef0",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Determination of whether the RNG must be (re)submitted, with rationale",
+    "RNG submission package where code/implementation changed, platform changed, output scope expanded, or RNG never certified under this standard"
+   ],
+   "condition": "RNG code/implementation changed, certified RNG moved to new hardware, RNG used outside previously tested scope, or RNG never certified under this standard"
+  },
+  {
+   "id": "GLI-CSR:2.2.3",
+   "text_sha256": "2ab11844e00e76ad76b42bd3cdca4f05d63d83a125a9e68c5f01b5a4a0d70368",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "RNG analysis = source code review, statistical data analysis and software verification; conclusion applies only to the RNG identified by verification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.2.4",
+   "text_sha256": "0c6cab96a5c5c3d654edeaf88d56860eb1efe45ea2534d37ccd9b1e226917995",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Final source code package for the RNG and game software",
+    "Source code of any test application used to pull RNG data, showing it generates data the same way as production"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.5",
+   "text_sha256": "c2527d980199621a476b45e1b469702e30422023496e07197ae0a388c4145faa",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Data collection method matching field outcome generation as closely as possible (including any hardware RNG)",
+    "Ability to generate large computer-parsable outcome files per GLI's test cases (example given: 51,000,000 records)"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.6",
+   "text_sha256": "80b18666b1777883ae21d9e975dabee973ff7b45a017da1a9c75087fb1e2bb01",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of key software components affecting the RNG for the scope of testing",
+    "Source code and compiled files for GLI independent build signature comparison, or a witnessed compile",
+    "Identification of any hardware seed source and evidence it is used in data collection and field outcomes"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.7",
+   "text_sha256": "c17c5dd04db2280cebc4aa707ec2250c95cbdbcb68ee73bd2d70865df782b618",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Final release source code (not test/development) delivered in full with compiled binaries",
+    "Build setup allowing GLI to compile and take signatures"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.8",
+   "text_sha256": "7cb6fbba82640ed2bf34c8c260826c020d6db17ee4100766d220c2944b7fee4e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Data collection tool and its source code using the same RNG and methods as live outcomes",
+    "Tool input for number of draws/games and computer-parsable output",
+    "Capacity planning for very large draw counts, raised with GLI early if a concern"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.9",
+   "text_sha256": "6ac86e018dd6f1bff33ed95222a383486034a665be4b6d19ae476bed56b60fa2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Binary raw-output collection tool capturing RNG output before scaling/shuffling (approx. 96 million bits), or un-scaled ASCII output"
+   ],
+   "condition": "Required by the scope of work"
+  },
+  {
+   "id": "GLI-CSR:2.2.10",
+   "text_sha256": "9f177a54d909336c19aaed19bc0cd097c355c335a6173166046326f5f9368d98",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Technical description of RNG design and construction",
+    "Description of output manipulation methods (scaling, shuffling, selection algorithms)"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.11",
+   "text_sha256": "3291d0b4a9007fed55eb3d07b608943f13359e25d48709a6714b777b68e041be",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Game rules document; help screens and paytables available if GLI asks"
+   ],
+   "condition": "RNG submission"
+  },
+  {
+   "id": "GLI-CSR:2.2.12",
+   "text_sha256": "0af2d988fe896d8f1d9fedc26dfdfe96996318b927d18f388692835f1e5a8cd4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (requested/should): source code explanation document letting a reader trace logic from RNG instantiation to final outcome"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.3.1",
+   "text_sha256": "b1e3ef67de92c24018d40801f124b4ceddcb4073561d369a8880f42a89fce07d",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Legible color copy or digital image of all artwork for each game",
+    "Independent English translation of artwork wording if GLI requests it"
+   ],
+   "condition": "Game submission"
+  },
+  {
+   "id": "GLI-CSR:2.3.2",
+   "text_sha256": "892bf17e81de603cea2631c1e0c97c443c45187910fcef592579eea3d227c86b",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Complete game description: rule/paytable artwork, winning combinations with pays and hits, denominations, min/max bet, bonus features with weight tables, emulation instructions",
+    "Game-type specifics as applicable: slot/reel strips and symbol mapping, blackjack, poker, keno/bingo/lottery, craps, roulette, skill, virtual event wagering, progressive/incrementing jackpots"
+   ],
+   "condition": "Game submission"
+  },
+  {
+   "id": "GLI-CSR:2.3.3",
+   "text_sha256": "e75014583fc39d82b2fafa7a05c3dbfa32b036d6fda40538a7872cb079623e02",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "PAR/calculation sheets for theoretical return covering base game and all features",
+    "Separate calculation per player option that varies the paytable",
+    "Source code and compiled executable of any program used to solve game math"
+   ],
+   "condition": "Game submission"
+  },
+  {
+   "id": "GLI-CSR:2.4.1",
+   "text_sha256": "a0d102281421457661f1f84907781e7c8b7720db3319c23c4cc5e46dbe0d86af",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Statement of Verification that a previously certified RNG is used; master manual (diagnostics, meters, configurations, errors)",
+    "Protocol support, critical NV memory clear procedure, allocation addresses and checking method, block diagrams/flowcharts incl. RNG selection and authentication",
+    "Compilation tools (or agreed alternative) and forensic NV memory download/upload method reproducing last game state",
+    "Third-party program storage verification method; procedures to verify low battery and meter rollover"
+   ],
+   "condition": "Gaming Device submission"
+  },
+  {
+   "id": "GLI-CSR:2.5.1",
+   "text_sha256": "b95d1da06185e92f920207fd18f29ee6a52d19313aa83af054f4849671577f92",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Controller architecture overview; supported jackpot/pool types with configuration instructions and hardcoded limits",
+    "Per-type incrementation, pool architecture and triggering; meters and accounting; communication protocols; tilt codes",
+    "Display method, controller location/housing, supported display count, win events, NVRAM clear method",
+    "RNG submission materials if mystery jackpots use a controller RNG"
+   ],
+   "condition": "Jackpot controller submission"
+  },
+  {
+   "id": "GLI-CSR:2.5.2",
+   "text_sha256": "689500ee59d6fbbbcba20e62c9825cfa426ad23b0706d65f15f380aa3c7d45cd",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documentation of display driver interface to the controller and display interface to Gaming Equipment, including multi-tier operation if applicable"
+   ],
+   "condition": "External jackpot display submission"
+  },
+  {
+   "id": "GLI-CSR:2.6.1",
+   "text_sha256": "c11e7cc873f914e281a39d0bb38040525cb38da9abb06bcefd6c8f705b789b33",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "All components (communication, bill acceptor, printer hardware/software) to configure the kiosk as in live use",
+    "List of compatible systems and interface applications with minimum version numbers",
+    "Instructions for adding the kiosk to the host system, including identifying flags/fields"
+   ],
+   "condition": "Kiosk submission"
+  },
+  {
+   "id": "GLI-CSR:2.7.1",
+   "text_sha256": "938a2494013fbaba859a81ae9b478982d4779fdb4ce3a8b410531d3a8e421bbc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Systems are reviewed individually for custom submission requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.7.2",
+   "text_sha256": "48a9404ed94a394058001844f026ca5e25bd78eef89043e248aa6840672da9c1",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Server, databases, front end/data collector/game controller and ancillary stations covering listed functions, with peripherals",
+    "Interface element devices, wiring harnesses, and magnetic (or equivalent) cards in the quantities stated",
+    "Network cabling/switches/wireless components, test consumables, and UPS for critical components"
+   ],
+   "condition": "System hardware submission"
+  },
+  {
+   "id": "GLI-CSR:2.7.3",
+   "text_sha256": "f4110de984bbce5aa49f66dffae0714a0db6279e9f26ed55ab5d0b8e5203136c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Component locations and user manuals with system overview, setup/integration and block diagrams",
+    "Functional descriptions (logging, communications/protocols, player accounting, financial reporting, payment interfaces); connectivity manual; configurable parameters",
+    "Example reports with formula summaries; software verification algorithm description if used",
+    "Default user/role list with access method and privileges; manufacturer test plan and results if done"
+   ],
+   "condition": "System software submission"
+  },
+  {
+   "id": "GLI-CSR:2.7.4",
+   "text_sha256": "2409184edf90fbb01921ba41cdfdc5e5561ba3fc5d26438f99882bbd38a75500",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "New function: complete description, amended manuals and new source code if applicable",
+    "Modification: change description, affected modules, new source code and validating test cases",
+    "Assessment of whether supporting-environment changes alter component functionality (re-certification if so)"
+   ],
+   "condition": "New or modified system functionality"
+  },
+  {
+   "id": "GLI-CSR:2.8.1",
+   "text_sha256": "6525aa4b30ad6f1031bef82e1cf8d14468b7d5f3caf9560872231231faa64b2c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Functional description of Player Account Management components (incl. website pages where online)",
+    "Descriptions of registration, identity verification, login, player interface, player protection, privacy policy, deactivation",
+    "How verification, registration and account data (incl. card data) are protected; player authentication method",
+    "Unclaimed prize register and treatment of expired unclaimed wins"
+   ],
+   "condition": "System with Player Account Management components"
+  },
+  {
+   "id": "GLI-CSR:2.9.1",
+   "text_sha256": "6745f628b4a23e58b10883aa18697fca2ac90629ac42d35997d9d2504f8e577c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Functional description of system components incl. website pages and geolocation software where applicable",
+    "List of all games/events hosted or offered"
+   ],
+   "condition": "System directly involved in gaming or wagering (e.g. server-based, interactive, event wagering, wireless gaming)"
+  },
+  {
+   "id": "GLI-CSR:2.10.1",
+   "text_sha256": "e5fc16b11fd1eb041cab7099715209000f28c892683af7287370607e0c395515",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "PUI System with operator manuals and technical specifications (each manufacturer submits its own component)",
+    "Documents covering functional options, capabilities, protocols and display recall",
+    "Video mixing hardware/software not previously approved; source code for Game Window re-mapping; validation tools if required"
+   ],
+   "condition": "Player User Interface (PUI) System submission"
+  },
+  {
+   "id": "GLI-CSR:2.11.1",
+   "text_sha256": "9e04c0033b2057075d95ae888846e2fecf3f223e250a95b94fa4f1bf8aa5a4ca",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition: Information Systems Security covers physical, environmental, administrative and technical security features"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CSR:2.11.2",
+   "text_sha256": "2aaf5b8e2be66de0e66169363730bb5dcb155386add47d693b72cc5ad5af9b54",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Information Security Policy covering physical security, information categories with risk assessment and protections, password systems/algorithms",
+    "Transaction logging, self-monitoring, encryption of stored critical data, console/account access controls",
+    "Incident management, disaster recovery, available audit reports, and evidence of how often the policy is reviewed"
+   ],
+   "condition": "System submission subject to Information Systems Security review"
+  },
+  {
+   "id": "GLI-CSR:2.11.3",
+   "text_sha256": "3cf79b48ac34a4c5ab65f624aeb05e639a3e93b0c772fea468a72d855f7feb9d",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Details and functional specifications of production platform hardware (servers, firewalls, IDS, consoles, gateways, network gear)",
+    "Operating systems, applications, audit subsystems, duplication strategy, disk subsystem and back-up facilities"
+   ],
+   "condition": "System submission subject to Information Systems Security review"
+  },
+  {
+   "id": "GLI-CSR:2.11.4",
+   "text_sha256": "4d12fd8964d4ff0147c03903a9a77ae74d19e2438cfe19f201ee01e2a7a64701",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network architecture diagram: topology, devices, internal/external IPs, LAN/VLAN design with subnets and firewalls",
+    "Controls against unauthorized device configuration changes; Internet and remote connection details"
+   ],
+   "condition": "System submission subject to Information Systems Security review"
+  },
+  {
+   "id": "GLI-CSR:2.11.5",
+   "text_sha256": "7896ad6e48b1e61af2575a294cb7a241d567872245fd1533b99593d30b8dfeff",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of non-production and third-party systems connecting to the system",
+    "Per connection: method, data each direction, initiator, protocol, and controls against wider access, misuse and eavesdropping"
+   ],
+   "condition": "System submission subject to Information Systems Security review"
+  },
+  {
+   "id": "GLI-CSR:2.11.6",
+   "text_sha256": "eec4f67362cdc64d9514be907e1b71f482ab7febee28f2876472426612398f1d",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network Management system location, authorized personnel class, execution locations and protocol",
+    "Read-only vs read/write managed devices; access, audit and unauthorized connection/equipment detection controls",
+    "Secondary DNS server locations and physical/logical security"
+   ],
+   "condition": "System has a Network Management system on the internal production network"
+  },
+  {
+   "id": "GLI-CSR:2.11.7",
+   "text_sha256": "12a8e0ca9370a09e51a2a77bbd632d0937bb357c9718272d29477496bce9057c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Message authentication algorithm: description, theoretical basis, suitability analyses, key selection/change/generation/protection rules",
+    "Game play/wagering encryption: algorithm, key size, generation, storage, session and subsequent exchange, revocation, and any unencrypted data"
+   ],
+   "condition": "System submission subject to Information Systems Security review"
+  },
+  {
+   "id": "GLI-CSR:2.12.1",
+   "text_sha256": "8f56c1b007c848a283b41a21b1188623116c3ac64fa1d236dc8d92176b4c0cc7",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Agreed case-by-case submission list with GLI",
+    "Likely items: network build components, application source, build instructions, database scripts, installation policies, network diagrams, installation-variable components",
+    "Expect a phased evaluation including the live network"
+   ],
+   "condition": "Network security certification submission"
+  }
+ ]
+}

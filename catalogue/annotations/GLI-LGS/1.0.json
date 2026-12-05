@@ -1,0 +1,1227 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-LGS",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-LGS:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:1.1",
+   "text_sha256": "46e4aa6e95759a68e96fe193798cefd47b5c96c3d196a41bce8eb796768b1430",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: procedures and practices for implementing and assessing a Live Gaming Studio (LGS Assessment) for Live Gaming Operations, suppliers and Independent Test Laboratories"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:1.2",
+   "text_sha256": "ed96b6ed0bead6c6f0be298af8af737aaf7e77a34394568b9343ce2092987a91",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:1.3",
+   "text_sha256": "515879d02a2ce2c04a846de7eb608a465acc12b3d7cdb91bda1b0ad3453cf5ce",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Background: why an LGS Assessment is needed (integrity, fairness, regulatory compliance of live gaming)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:2.1",
+   "text_sha256": "cd921582c63efb8a59139becadffccc84fd5b9b58cf74ec85aa6414a33af7218",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Formal evaluation report from an Independent Test Laboratory (or regulator-authorized entity) covering this guide's controls and the regulator's rules, completed within ninety days of commencing live operations unless the regulator advises otherwise",
+    "Regulator authorization and updated schedule for any postponement",
+    "Guidance (recommended, aimed at the regulator): flexible schedules so multi-jurisdiction studios can consolidate audits"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:2.2",
+   "text_sha256": "17b3dc2640362eb4515e225bb6feedaba8814105eaf384030de71e94816a3222",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Annual full evaluation report from an Independent Test Laboratory or regulator-authorized entity (unless the regulator specifies otherwise)",
+    "Any hardship waiver granted by the regulator for an extension",
+    "Guidance (recommended, aimed at the regulator): flexible schedules so multi-jurisdiction studios can consolidate audits"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:2.3",
+   "text_sha256": "a8d44a14c42c65539c045d12789264480e16a9560bba0ef2eab00a6f21175084",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Annual Integrity and Security Assessment against applicable GLI-GSF controls/tests and any regulator-identified controls, unless the regulator specifies otherwise",
+    "Assessment includes a GIS Controls Audit and a GTS Assessment of the Critical Components of the studio's Gaming Production Environment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:3.1",
+   "text_sha256": "a169189c12af3d73598e42be645d288972c3b2404bb4addfa0af151b2da36a72",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Certification documents for Live Gaming Platforms, Remote Player Interfaces and Live Gaming Equipment against applicable GLI Standards and/or regulator technical requirements",
+    "Component inventory identifying unaltered COTS items (no certification) and MOTS items (modifications certified), unless the regulator directs otherwise",
+    "Note: guide points to GLI-19 (interactive play), GLI-29 (shufflers) and GLI-11 (gaming devices) depending on how the component is used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:3.2",
+   "text_sha256": "c359bac2e6f7000c3b465431311215b22c3c4edcfb8f6005582339550c47f15e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Submission package to the Independent Test Laboratory: game summary, draft rules incl. equipment and dealing procedures, misdeal/malfunction remedies, true odds/payout odds/house advantage per wager",
+    "Samples of new or modified equipment or consumables and sketches/pictures of layout and equipment",
+    "Live game certification from the lab against regulator rules and/or adopted GLI Standards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1.1",
+   "text_sha256": "f56947b15de487f535b96655f74ac1a2b13e8b248312ca5cc1b2d3c788e3a4c2",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Remote player disclosures: wager acceptance/rejection rules (incl. partial acceptance), minimum connection requirements, possibility of human/system error and how it is resolved",
+    "Evidence feed equivalence is measured and verified at connection and on reconnection after an interruption",
+    "Feed shows required game information, attendant (and other players') actions, studio date/time with time zone, table/game ID and location",
+    "Information linking the player's wagers/selections to what the feed shows, incl. physical chips or tokens and values"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1.2",
+   "text_sha256": "c61db399d5482c80748c810c8cf523d01f79439707abd54572bee257b00f943e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Player notice that live transmissions may be delayed or interrupted, and disclosure of the scale of any apparent delay",
+    "Interruption procedures (incl. internet outages and server malfunctions) and player-facing interruption rules",
+    "Procedure for games that cannot continue: return wagers, update game logs and player funds, inform the regulator as required, disable the affected game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1.3",
+   "text_sha256": "298411068f5b62d7236ea5aa0e2ec1d896b24b3ee931ee2f68c92db263a8fd8d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Controls that reasonably prevent remote players using real-time aids or unauthorized assistance (outcome prediction, card tracking, probability or strategy analysis unless allowed by game rules)",
+    "Monitoring/detection records showing the controls operate"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1.4",
+   "text_sha256": "85b4260fb48a39f87db0d81b8a9d7c128a24ad6882ce2d5a4f0e497440fd675f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence the game rules are programmed into the Live Gaming Platform and legitimate wagers are accepted per the rules",
+    "Verbal wagers read back and acknowledged before confirmation; each wager's accepted/rejected/partial status (and amount) shown individually",
+    "Attendant/wager messages clearly worded, timely, conspicuous and visible long enough; audio and displayed messages reasonably synchronized",
+    "Post-game outcome and win notification and funds update (immediately or on exiting the game)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.1.5",
+   "text_sha256": "1b62505d2a3dd07de5fb7704431adcd1538f18e73ad10974f0916fc3b5b4ac06",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Surrogate player procedures: records of assignments, repeated rejections and reassignment requests",
+    "Private viewing of the player's cards/items where applicable (e.g. hole-card camera positioning)",
+    "Chip/token handling by surrogate: withdrawal to buy chips, value declarations, safeguarding during interruptions, cash-out and deposit back to the account",
+    "Note: use is reviewed by the lab and approved by the regulator case by case"
+   ],
+   "condition": "Where the regulatory body authorizes surrogate players placing wagers on behalf of remote players"
+  },
+  {
+   "id": "GLI-LGS:4.1.6",
+   "text_sha256": "f9ff2f27535b0c4240dda1b1459925152f5d2e23a2d6f899da09f6bdd1a24af3",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Revenue accounting, reconciliation and recording procedures for commingled games",
+    "On-premises players informed they are filmed for a live feed",
+    "Control preventing one player participating in the same game both on-premises and remotely",
+    "Comparison showing remote rules, artwork and functionality give no more/less information and no advantage or disadvantage vs. on-premises players (promotions excepted)"
+   ],
+   "condition": "When remote players take part in live games together with on-premises players at a physical Gaming Venue"
+  },
+  {
+   "id": "GLI-LGS:4.1.7",
+   "text_sha256": "35f3fab653f0e26658672ca3915c8cd1eb0fce01b5774b493808adb7db311ea6",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Sponsored player controls ensuring no disadvantage to other players or integrity compromise",
+    "Procedures mitigating role/gameplay conflicts and blocking access to non-public information",
+    "Evidence operator-funded sponsored play funds are non-withdrawable and restricted to authorized gameplay",
+    "Evidence the operator does not profit from sponsored play beyond rake, commission or fee"
+   ],
+   "condition": "Where the regulatory body authorizes sponsored players in P2P live gaming or spectator wagering"
+  },
+  {
+   "id": "GLI-LGS:4.1.8",
+   "text_sha256": "9f83df53b424357abd62b599799305cd38cacb1ab5b35f14198f82322fdea4ca",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Chips/tokens identical except for denomination and distinguishable by denomination when stacked",
+    "All denominations made available (displayed or selectable) so players are not forced above the minimum wager",
+    "Documented accounting procedure for physical chips or tokens"
+   ],
+   "condition": "Where physical chips or tokens are used in live games"
+  },
+  {
+   "id": "GLI-LGS:4.1.9",
+   "text_sha256": "c85ee90e8ec99b6c3a77fc9596fe7c522c5723b135ff02d3d857db5cb50feb19",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Tipping procedures: optional, player-initiated, independent of wagering, processed and accounted for; collusion risk controls over collection, counting and distribution",
+    "Evidence tips do not slow play or affect outcomes/RNG/equipment and are shown and recorded separately from wagers",
+    "Confirmation screen before a tip is finalized",
+    "Tips deducted from in-game winnings, credit meter or account balance; tips refused if they would make the balance negative"
+   ],
+   "condition": "Where functionality lets a remote player tip a gaming attendant or a host player"
+  },
+  {
+   "id": "GLI-LGS:4.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.2.1",
+   "text_sha256": "02c6d36bba90bbbdd222becba35b699c736e842adb8db00505e2178527fa42db",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented studio security policies defining and demarcating the studio and protecting secure areas, equipment and consumable storage/preparation areas",
+    "Role-based access permissions limiting sensitive areas to authorized personnel",
+    "Controls and monitoring of access points incl. delivery and loading areas",
+    "Records of security policy reviews at documented intervals and a security incident response procedure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.2.2",
+   "text_sha256": "7a6258aa5dca9994bc0e9ef543a674ffbcb06160718c8293f9ea5658df750194",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Description of the studio's operating environment and the matching security controls",
+    "Gaming Venue floor: Venue security rules applied; Venue area not open to on-premises play during opening hours: delimitation, alert barriers and security supervision",
+    "Private studio / closed hours / unsupervised areas: physical barriers and access security systems"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.2.3",
+   "text_sha256": "0bd3d0103b1d2c373d017bd5c3a6d0805d01301e744b90e7fdea33bb2013a131",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedure granting the regulator continual and unrestricted access to the studio, equipment, consumables and all live audio/video feeds"
+   ],
+   "condition": "If required by the regulatory body"
+  },
+  {
+   "id": "GLI-LGS:4.2.4",
+   "text_sha256": "0ad6d78952346ffa81eef97f949b5e2cb790fe9f4137351507938277909cb746",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Controls (physical and logical) preventing unauthorized manipulation or influence of live games, equipment or game outcome data production"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.1",
+   "text_sha256": "e3012473e0b2dbfea71dce3ebfa7cbae507645fa962baaa47dc5e29b1d474aba",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Surveillance system recording continuous unobstructed views of all live play and consumable storage/preparation areas",
+    "Secured surveillance locations; operation rooms secured, access limited and access logs kept",
+    "Controls giving authorized personnel priority access/control where surveillance is distributed",
+    "Camera installation that resists obstruction, tampering or disabling"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.2",
+   "text_sha256": "8433dbaa21683cb1cbbe5d363bb85ab40af31186551234588280b37f7418f223",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures for real-time monitoring and investigation of live gaming activity",
+    "Evidence authorized personnel have real-time access to required camera views and display capability",
+    "Documented staffing, monitoring and display arrangements based on studio scale, configuration and risk (unless regulator specifies)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.3",
+   "text_sha256": "1e3daf5913f03a897733140578b0aec89f49908bf72d1cdb97e4f9e18bfcc0ea",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Continuous recordings allowing each live game to be reconstructed per regulator game recall requirements",
+    "Date/time stamp on recordings that does not obstruct the view, is synchronized with relevant systems, with time zone shown or documented",
+    "Evidence the sequence of games can be determined from recordings"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.4",
+   "text_sha256": "bbc21cde0f1af13a77212d214a5cb90663c8aab3f4fd113255d497a4633d9a7d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Records showing compliance with recording storage, identification and retention requirements",
+    "Logs of material surveillance activities: incidents, investigations, access to systems or recordings"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.5",
+   "text_sha256": "61135e709477531055c1e3743daa27c1f0005b21ba5fcb4fae44c48561359bdd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Recording procedures ensuring enough detail to verify game rule compliance",
+    "Controls preventing unauthorized alteration, interference or deletion of recordings",
+    "Recordings available to operator and regulator for complaints, disputes and investigations",
+    "Documented retention period, with preservation of recordings linked to incidents or investigations until resolved"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.6",
+   "text_sha256": "1719f1d9c73660dd78688e5f03b89b092bf8c2ed10b62f419e97a25aaefac3f2",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Training records for all surveillance personnel on the surveillance equipment and the live games"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.7",
+   "text_sha256": "467ca3154f6988e89e54fc0efb2615bb7290624bcdd166a83546e13242da053f",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedure for reporting suspected crimes and suspicious activity, with example reports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.3.8",
+   "text_sha256": "b44c7b1856265f127ef74ede8e4a703786458aae81ecdc263f8b432906592fc5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Inspection schedule at documented intervals and inspection records",
+    "Malfunction and repair logs with documented repair initiation timeframes",
+    "Alternative security measures or backup power that restores coverage immediately on loss of surveillance",
+    "Procedure for notifying the regulator of prolonged material loss of surveillance capability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4.1",
+   "text_sha256": "979c0968cd2479c7c4884d3c0de648eebd5e9c1a7754ea35381a2a5ab41c3915",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence consumables meet the regulator's prescribed standards and specifications (specs, supplier certificates)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4.2",
+   "text_sha256": "7097d1b64834f4914863a14d208ca07d2bab5c7541bfa308b239ca01b176e261",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures for secure storage of consumables and access controls preventing unauthorized access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4.3",
+   "text_sha256": "1a2b94eb70e0cc3f2a2392dd443d7ff1c90d1279af3870f242962494907ff5a0",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Consumable inventory tracked from receipt through storage, installation, use, retirement and destruction",
+    "Audit trail of which designated personnel accessed consumables and when"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4.4",
+   "text_sha256": "aa7c4b1cadf71d64f370c9e0526665442ea623c2002b8f6bcbbe367e7696b406",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedures for inspecting consumables before use and at documented intervals through their lifecycle",
+    "Defect checks before processing by Live Gaming Equipment",
+    "Inspection records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.4.5",
+   "text_sha256": "0d39dec6958166599699f63e498022f911aee2300a62b03cf1a9fa16f2d0b1bc",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Destruction procedure making used consumables permanently unusable, with destruction records",
+    "Retention of consumables subject to investigation until it is complete"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.1",
+   "text_sha256": "385751f5bb2d97aae49a8624c488bd4b70e717032d22fde0317a84b5218ed928",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence Live Gaming Equipment meets the regulator's prescribed standards and specifications"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.2",
+   "text_sha256": "6b9c4abfb2bba975fa784820c031a70dc00f11eb4de201ec878dde6912250ad2",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Change control processes and procedures for Live Gaming Equipment aligned with the regulator's recognized change management program (e.g. GLI-CMP), unless the regulator specifies otherwise",
+    "Change records showing the process is followed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.3",
+   "text_sha256": "848397d004bbc44f2aaf5e3db68a307d6fbbce3d3b49d9d5b650d2b1f2a6d51c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Secure shipping arrangements and a supplier-operator shipping/receiving communication procedure",
+    "Shipping notifications with supplier name/address, description, hardware serials, software versions, method/date of shipment and expected delivery, plus certification documents",
+    "Receiving records verifying contents against the notification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.4",
+   "text_sha256": "590d9430b14461ea521ba0677554d578f942efde838d5ab9d58960800420611e",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Installation plan siting/protecting equipment against environmental hazards, unauthorized access, power and utility failures",
+    "Records of installed Live Gaming Equipment",
+    "Installation test records",
+    "Protection of power and communications cabling carrying game outcome data or live game information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.5",
+   "text_sha256": "661be3607f76a0b3e96e245afc08e28d8d880578a07dcabd804266f7ba55462c",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Procedure to independently verify that Critical Control Programs in use match certified versions",
+    "Records comparing third-party verification signatures to those in certification documents",
+    "Investigation and resolution records for signature variances"
+   ],
+   "condition": "For Live Gaming Equipment with Critical Control Programs evaluated or certified by an Independent Test Laboratory"
+  },
+  {
+   "id": "GLI-LGS:4.5.6",
+   "text_sha256": "0cdf49d522ed53b25c20736a3e402acea8d48119117e355bc5dd4fe56c24d4ff",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Access controls for equipment software and hardware proportionate to risk; any alternative controls documented and shown to give commensurate protection",
+    "Authorized secure process for access and configuration changes, with secure logs",
+    "Where user sessions are supported: authenticated logon, privileges tied to the account, documented inactivity timeout/lock settings per equipment type",
+    "Documented account lockout settings (attempt threshold, measurement window, lockout duration, any auto-release)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.7",
+   "text_sha256": "fd45f2d26291f496f3fb40f652034fb38253fa5c7df72e20be51b4f7ba968562",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Maintenance, inspection, testing and servicing schedule at documented intervals performed by designated personnel",
+    "Maintenance and servicing records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.8",
+   "text_sha256": "c1867c7c26be6bd61965c4be5a58ae144444bf1233ab1e5b6643fcd753fed02c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Malfunction policy covering cause determination, review of records/logs/surveillance, repair or replacement",
+    "Integrity verification before equipment is returned to operation",
+    "Malfunction investigation records (incl. unacceptable error levels)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.5.9",
+   "text_sha256": "3f4bb7e880ff04f9a4dde9edd445f3453a0120d41ec6bd80fc7bb2a23c655e78",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Removal/retirement procedure with records of unique identifiers, descriptions and system record updates",
+    "Records of removing or securely overwriting licensed software and sensitive information on storage media",
+    "Where destruction is authorized: destruction method, witness or surveillance, and signed attestations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.6.1",
+   "text_sha256": "eb3b69162f50783974eac30d70facb8b71680c806792db1fddea62252530442b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence game outcome data is recorded by the Studio Control Server before posting to the Live Gaming Platform",
+    "Outcome made available to the remote player for review immediately after generation/detection (subject to game timing rules and normal delays)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.6.2",
+   "text_sha256": "1d7b741c52146411b4bbdb92b4bc662058d58a6b27740f4b494fe89c011fd599",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Studio Control Server recording all live gaming activity and game outcome data",
+    "Evidence outcome data cannot be accessed before wagers are finalized",
+    "Void/adjust mechanism limited to authorized personnel, with conditions documented in operating procedures per regulator rules"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.6.3",
+   "text_sha256": "0f6620683d88c4e31032ed9322597a2ec94323e8f8df15522add0147214ed436",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Accuracy evidence for automated recognition reporting to the Studio Control Server",
+    "Evidence the software leaks no information that could compromise the device and does not alter device behaviour beyond its function",
+    "Manual operation mode for correcting erroneous results, with player notification procedure and usage tracking"
+   ],
+   "condition": "Where game outcome data is automatically registered by Specialized Devices"
+  },
+  {
+   "id": "GLI-LGS:4.7",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.7.1",
+   "text_sha256": "77f170ad34f2fbef1981456c273b72c39007f5f6d89a691c3fe55bd8489413a5",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "report_review",
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Independent Test Laboratory randomness certification for each Physical Randomness Device per regulator-adopted requirements",
+    "Controls ensuring randomness components (e.g. balls, cards) are only replaced with approved equivalents"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.7.2",
+   "text_sha256": "c5ad5600cd1e24db565e0815f10bb5481f8d0aeb7d4406af7e00f9b4cf02e252",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Inspection schedule at documented intervals and inspection records tracking component degradation over lifespan"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.7.3",
+   "text_sha256": "f8821c09fa399718572f8e4e3d415c0d1070904835baf635d75edee229715934",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence device outcomes are digitized and securely transmitted to the Studio Control Server via Specialized Devices without alteration (unless regulator approved)"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.7.4",
+   "text_sha256": "ec1d21bfc2f1a3b92d323cd82806592b19d25e32f84f85fb3b31853da28caa6e",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence game outcome data matches the device outcome (apart from human error or manual override corrections)",
+    "Documented rule that the physical device outcome prevails in a discrepancy"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.7.5",
+   "text_sha256": "3af9d41e2d8e7ed8be0f22fb893d9f9b185bd1f3e3da067a7fbe16cb4b6841cf",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Operating procedures covering care/preventive maintenance, security with recorded camera coverage, and secure transport",
+    "Documented maximum lifetime or cycle limits",
+    "Operational safeguards (starting position not correlated to output, device kept level)",
+    "Commissioning/decommissioning procedures incl. sealing and unsealing"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.7.6",
+   "text_sha256": "422008e9d5fc26312a4169d95a10ffc3e50f86f707b3b8ff4a72cb11f087d121",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Monitoring plan per device: seeding review where software-dependent, statistical analysis of outcomes for bias/patterns, anomaly and wear detection, outcome-to-data mapping checks",
+    "Secure logs and escalation records for detected abnormalities"
+   ],
+   "condition": "Where Physical Randomness Devices are used"
+  },
+  {
+   "id": "GLI-LGS:4.8",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.1",
+   "text_sha256": "4a75729226520b95793fbf05f4cb87d62c64f54715ca8bb3c8d74f5916cc6b80",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Separate documented procedures per live game in place before the game is offered",
+    "Records of procedure reviews at documented intervals with risk and contingency analysis"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.2",
+   "text_sha256": "700922799b66f04f03c9327b9707b14c688396001ff34e6aedcd6250ba037151",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Risk-based suspicious player activity procedures (identification, review, investigation, escalation, response)",
+    "Records of player table/game and attendant selections, rejections and reassignment requests",
+    "Detection of irregular wagering patterns and coordinated activity among players, attendants or personnel",
+    "Handling records for player reports of cheating, collusion or unauthorized assistance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.3",
+   "text_sha256": "5a9935b2ac1267726297f8aa8612e3f691a47bb85ba6370d9fbacfd06d02d11d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented procedures for anomalous events: equipment malfunction/incorrect detection, dropped cards, misdeals, re-spins/re-draws, aborted games",
+    "Records of table/game suspension or closure with date, time and reason",
+    "Evidence personnel are trained on and understand the procedures"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.4",
+   "text_sha256": "251b086c3510a4fa078cca7ea65fd605e23725e3a7d2f9becebcb352a07a0f35",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Shuffling procedures covering card count verification, shuffle frequency and reshuffle triggers",
+    "Surveillance recordings or logs of shuffling"
+   ],
+   "condition": "For card games"
+  },
+  {
+   "id": "GLI-LGS:4.8.5",
+   "text_sha256": "c9101039eb98f60c2d25b9efcc575860d5bde93db33f25afca452c8ca6a69f39",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Procedures making loaded card shoes and similar equipment tamper-proof before and during play"
+   ],
+   "condition": "Where card shoes or similar loaded Live Gaming Equipment are used"
+  },
+  {
+   "id": "GLI-LGS:4.8.6",
+   "text_sha256": "809f2885df8c5333502053395fda0a8578f09cb4500e0089da2f47f948464f22",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Game procedures incorporating operational variations of equipment to maintain randomness comparable to Gaming Venues"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.7",
+   "text_sha256": "20b9e835106d2b573be5c11f86c1becca1226b81513cb1a6941159caebaf69b4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Live game logs",
+    "Statistics and trend analysis by game performance, personnel, shifts, studio locations, violations, incidents and errors",
+    "Generated performance reports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.8.8",
+   "text_sha256": "f48c8bbb51a54b7b9f256993912219e7dc785a3baeef2bb45c41b6024721ce9c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Current documentation of theoretical RTP per live house-banked game and a change history with recalculated RTP and new baselines",
+    "Monitoring methodology: actual vs theoretical RTP, frequency, measurement periods and variance thresholds, granularity, automated alerts where practicable",
+    "Bonus/promotional amounts accounted for without distorting actual RTP; third-party monitoring arrangements if used",
+    "Records of discrepancies, escalations and corrective actions, available to the regulator"
+   ],
+   "condition": "For applicable live house-banked games"
+  },
+  {
+   "id": "GLI-LGS:4.8.9",
+   "text_sha256": "18dd2d6ed5aa58e237a1e6e7df1ba382db2b5c614216ce821d22b83a095ac5d9",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Jackpot procedures: contributions in RTP not recognized as revenue; transfers and modifications",
+    "Large jackpot verification/payment with independent reconciliation and sign-off, simultaneous-trigger handling and disbursement options",
+    "Independent reconciliation of contributions and awards for configurable jackpots",
+    "Jackpot retirement procedure for outstanding contributions"
+   ],
+   "condition": "For live games offering progressive or incrementing bonus jackpots"
+  },
+  {
+   "id": "GLI-LGS:4.9",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.1",
+   "text_sha256": "d723e908a134eaa6843514bd1443fd65653927af0af7808b1424a60cc02e1887",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented hiring and termination procedures"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.2",
+   "text_sha256": "08a3274e8a2151ae5abeae83107254543b7dec7539d5a3df9372888171329abd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Screening procedure at documented intervals incl. criminal background checks where lawful",
+    "Screening records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.3",
+   "text_sha256": "d9b9ee8cbf537d9eea3f3992d5389a1151ea47c43de55381b265d953e83ad421",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Qualification and training records for personnel organizing live games",
+    "Training material on prohibited/mandated physical behaviour (hand signals, talking, card handling) and refresher records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.4",
+   "text_sha256": "2fbee7d84076c43b16e989bb11c1b244914965b1f2cc7543cc85dadd33a38d06",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented rotation, shift, allocation and exceptional-change policies",
+    "Evidence attendants are allocated without prior knowledge of their tables/games and table time is limited",
+    "Staffing logs per table/game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.5",
+   "text_sha256": "0aedb341f07c5aa3b1c9c3e63fcf2aa918a9b568d0b0b19eb1357e6a7d8598ed",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Secure retention of personnel records that supports audits and investigations (who was where and when)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.6",
+   "text_sha256": "09615610dd544bcc38beb1dd67c04170fd1950f1a6d62ff265a6790db5ff2e58",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Organizational chart of personnel responsible for conducting live games"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.7",
+   "text_sha256": "53743d5e9515117407c65d284a6815b381dba57ffcfbd4b6458ba72456ee6878",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Supervision structure with supervisors of equal or greater authority",
+    "Evidence a supervisor is available whenever live games run (rosters, shift logs)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-LGS:4.9.8",
+   "text_sha256": "a33fc7b38230ba837026987236b2dc53c4257431f0716829fc0bb57f6e1cfe87",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Segregation of game management duties before, during and after play so no single person performs them all",
+    "Monitoring of segregated duties to detect errors and prevent concealment of fraud"
+   ],
+   "condition": null
+  }
+ ]
+}

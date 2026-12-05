@@ -1,0 +1,758 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-20",
+ "version": "2.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-20:1.1.1",
+   "text_sha256": "f6b1d9cc9bd4052f86a6fb34433232e06958f52ccb57d8f97f6b69c7ecdadbb6",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.1.2",
+   "text_sha256": "1ed9ac8bbf9d8a11afe505cde29331e63ffa579958f3da15dced740b48faca62",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.2.1",
+   "text_sha256": "c7920f3c149d37cd84255c205d151bc7335da86c9f67d81f33ea0f5c3343fcff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.3.1",
+   "text_sha256": "455898537aae1788bb327a092d3b10bc8bc01e619e63a90f8b8649b7ee26782e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: electrical, health and safety testing are left to specialist labs and are the manufacturer/purchaser/operator's responsibility unless the standard says otherwise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.3.2",
+   "text_sha256": "39abbfbd6d85f01e2b714ff232ec34116bfa6c7bb60cbc340d8d9365ceba42a6",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Interpretive note: technology not mentioned in the standard is not thereby prohibited"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.3.3",
+   "text_sha256": "9aa8d2b622fd67f8285816af1cfe750f6a252731a48abe7065ad15cf6ab9b540",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.4.1",
+   "text_sha256": "fb492ea6e67ce426441fcccd832d22a64b3a2cf2f65984c66d976941c8aa443e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: other GLI standards may also apply depending on the kiosk's technology"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:1.5.1",
+   "text_sha256": "4347a782ca78319885d06cb7ecbf7bcc6215bd7bc9ffec706ae55a18e852e4b4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: identify which regulated operations the kiosk performs (voucher/coupon issue or redemption, player accounts, event wagering, consumables, bill breaking) and the matching host-system GLI standards",
+    "Out of scope: marketing information display and redemption of promotional points for merchandise/services"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.1.1",
+   "text_sha256": "aa57a0cb1e051184e45f43d25debcdc7b475b8dee95a1dda2de432b06b1fcdc9",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: chapter applies to proprietary kiosk devices; not to unaltered COTS-only kiosks unless the regulator directs; for MOTS components only the modifications are in scope"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.2.1",
+   "text_sha256": "df1bed82bd454586d9bea6961f24a41555e5a1c331e182aa184b5314e07491d4",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Design review showing electrical and mechanical parts pose no physical hazard to players",
+    "Product safety / compliance marks from other testing parties (lab may inspect for them; EMC/RFI is the manufacturer's or purchaser's responsibility)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.3.1",
+   "text_sha256": "da778468bbcb995187c4e788ed210e160c4ad2bcf30d9fcea2711367dad776a9",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: integrity (ESD/surge) section applies only where the terminal has locally stored critical NV memory and/or installed software that can influence regulated operations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.3.2",
+   "text_sha256": "bcf1c067c4380ed71593db7e04c7f010412ad983f6ca34832b7e72ae155250d0",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Kiosk sample prepared for laboratory ESD and power surge testing"
+   ],
+   "condition": "Kiosk terminal has locally stored critical NV memory and/or installed software that can influence regulated operations"
+  },
+  {
+   "id": "GLI-20:2.3.3",
+   "text_sha256": "5f94d035a459975d101d7d077fe6707dfbe764d183e9ead73c8b2e36ede9335a",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Cabinet earthing design so static discharge causes no permanent damage",
+    "ESD test results (15kV air discharge severity) showing recovery and completion of interrupted operations without loss or corruption of stored critical data"
+   ],
+   "condition": "Kiosk terminal has locally stored critical NV memory and/or installed software that can influence regulated operations"
+  },
+  {
+   "id": "GLI-20:2.3.4",
+   "text_sha256": "b8d2df1f44c5c6facd22f3af65de9365b9edd294a0c7dc0642fbbbfc029feef9",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Test results for supply voltage surges/dips of ±10% showing at most a reset, with no damage or unrecoverable data loss",
+    "If a UPS or battery backup is used instead: evidence it lets the current transaction complete before operations cease"
+   ],
+   "condition": "Kiosk terminal has locally stored critical NV memory and/or installed software that can influence regulated operations"
+  },
+  {
+   "id": "GLI-20:2.4.1",
+   "text_sha256": "1327f9f03be0209a3700d38ba307cde33a99f160f7a130713ae42f26f008e806",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Terminal identification showing model number, manufacturer identification and any regulator-required information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.4.2",
+   "text_sha256": "a5f3504edbb5dd4a3d1848b6f1d99faaee8ccc909fa0c28fbb264fb92566713f",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Photos/drawings showing the power on/off switch inside a secured area with clearly labeled positions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.4.3",
+   "text_sha256": "74119af95929f511696b71c4714e4bd48a21e75dc4a8b1efaee13f675dbde74e",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Touch accuracy test results",
+    "Calibration method (or automatic self-calibration) where the design requires it"
+   ],
+   "condition": "Touch screen displays are used by regulated operations of the kiosk"
+  },
+  {
+   "id": "GLI-20:2.5.1",
+   "text_sha256": "cb4dbfd472b13b3c95c06a6de063fff6d448d27ed3aa1f76b11e7f4cd196a700",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: section applies only to custom and modified hardware components that can influence regulated operations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.5.2",
+   "text_sha256": "04aa2fc9f653e40ae0b8ed271647d96a3162ad59910d39e16b9e34304bd41243",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "PCB identification (alphanumeric ID and revision where applicable)",
+    "Revision history showing a new revision number assigned for any track cuts, patch wires or circuit alterations"
+   ],
+   "condition": "Custom or modified hardware components that can influence regulated operations of the kiosk"
+  },
+  {
+   "id": "GLI-20:2.5.3",
+   "text_sha256": "f789dae6cbbb0f8812eb096bea4e935b814b5742b2009c49acb586ee5eb208ad",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Full documentation of all switches and jumpers and their settings for lab evaluation"
+   ],
+   "condition": "Kiosk contains switches and/or jumpers on custom or modified hardware"
+  },
+  {
+   "id": "GLI-20:2.5.4",
+   "text_sha256": "00a79c75e67146acfa409228e1c9b28a5692fec6ac271e4056ac5ce329e65550",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cable routing design showing power and data cables in/out of the terminal are not publicly accessible"
+   ],
+   "condition": "Custom or modified hardware components that can influence regulated operations of the kiosk"
+  },
+  {
+   "id": "GLI-20:2.5.5",
+   "text_sha256": "56ec0b18763781a7b69147a4ac1b310625232101ce63f2333cc886cf7f327b9a",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Photos/drawings of wired communication ports showing labels and secure housing inside the terminal"
+   ],
+   "condition": "Custom or modified hardware components that can influence regulated operations of the kiosk"
+  },
+  {
+   "id": "GLI-20:2.5.6",
+   "text_sha256": "162e62450c369868efa7f54f80a89021a1fc28abd2ca4259d2097699882295f2",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Fusing/electrical protection details for the charging mechanism",
+    "Test showing no data transmission through the charging mechanism and no impact on regulated operations"
+   ],
+   "condition": "Kiosk is equipped with an externally accessible charging mechanism (e.g., USB charging port)"
+  },
+  {
+   "id": "GLI-20:2.6.1",
+   "text_sha256": "8d2a9aa1cdd31b0f0be235bfdac21def22a838f47b26c9d424635410d78723e1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: doors and security section applies to terminals that transact through internal peripherals and/or have locally stored critical NV memory or installed software influencing regulated operations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:2.6.2",
+   "text_sha256": "21e486f208093e4c01f79bf7faa14647ed724bea5bca4b6820e706eb9a94d28b",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cabinet construction details showing resistance to forced entry into secured doors/areas/compartments",
+    "Evidence that forced entry leaves conspicuous tamper evidence"
+   ],
+   "condition": "Terminal transacts via internal peripherals and/or has locally stored critical NV memory or installed software influencing regulated operations"
+  },
+  {
+   "id": "GLI-20:2.6.3",
+   "text_sha256": "a7669df0465bacc289c3b48fec5b7cf3f476d4222d3111e0310004754a3ba989",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Door and hinge materials/construction resisting unauthorized access, with conspicuous tamper evidence",
+    "Door seal design: test that an inserted object cannot defeat the door open sensor when fully closed without leaving evidence",
+    "Lock provision on all external doors"
+   ],
+   "condition": "Terminal contains external doors into secured areas or compartments (and falls within the section scope in 2.6.1)"
+  },
+  {
+   "id": "GLI-20:2.6.4",
+   "text_sha256": "a1bd52e2bd45fc6cfcda9dffb0f07b69eba230d7f4dc07c2d25e644d9f678ef2",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Door access detection software registering open when a door leaves the fully closed and locked position (with power applied)",
+    "Test showing the kiosk ceases operation with an error message on door open, and reports it to the back-office platform where supported"
+   ],
+   "condition": "Terminal transacts via internal peripherals and/or has locally stored critical NV memory or installed software influencing regulated operations"
+  },
+  {
+   "id": "GLI-20:2.7.1",
+   "text_sha256": "8e5a0fd80a17b7cb5a8e6c0c1050178fbeed35d08f7a9af71b1a55d27c9ea67a",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "List of supported peripherals mapped to jurisdictional requirements, or GLI-11 sections as referenced where none exist (bill validators/stackers, coin acceptors, player ID components, hoppers/printers)",
+    "Peripheral error conditions communicated to the back-office platform where supported (tower light/alarm not required)",
+    "If bill validator recall or voucher-out log is omitted: show these transactions are in the transaction log"
+   ],
+   "condition": "Kiosk supports peripherals used in regulated operations"
+  },
+  {
+   "id": "GLI-20:3.1.1",
+   "text_sha256": "7f56f259f93f1b116a5daa6379d9cdc94f4eb0e02cedc394452a9ba0e5ee304d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: kiosk software includes software installed on the terminal, run from the back-office platform, or both"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.2.1",
+   "text_sha256": "54a519adfb1b78731d29d2e6c438a65940d3e6d7f172dad355db4c7dfef1fbb2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Method of displaying or reporting the software revision level"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.2.2",
+   "text_sha256": "6270cc477872a9a6e4d758ff18cfdb50f0518d6c74b1d99dbfb8f33ca0318d4c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Authentication design covering all regulated critical components at each load and on demand where supported",
+    "Hash algorithm used with digest of at least 128 bits (or alternative method for case-by-case review)",
+    "Test showing failed authentication stops operation with an error message, reported to the back-office platform where supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.2.3",
+   "text_sha256": "93fe8eea629660d1c7f6c9f68f794aff64b9bfd6236a8f52daa4a214d13cc327",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the independent integrity check method (third-party application, third-party device, or removable media verified externally) for lab evaluation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.3.1",
+   "text_sha256": "f3fd448f892f02c7dfc752178cf055a3b3c5ef14a5ec64a4616aee492cefb180",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Data map showing critical NV memory holds all electronic meters and logs, current player balance (as applicable), configuration data and operational state",
+    "Statement of whether critical NV memory is held by the kiosk, the back-office platform, or both"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.3.2",
+   "text_sha256": "77e73bf1ef5eaf9e0ba4d5fe1608de13552465c5a1389fa0d8632210b38c04b9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Backup/archive capability and recovery procedure for critical NV memory after a failure"
+   ],
+   "condition": "Kiosk operation relies on locally stored critical NV memory"
+  },
+  {
+   "id": "GLI-20:3.3.3",
+   "text_sha256": "64a89a5ccd225a6f308d8065b24b723c62e2e5c462c5ce5e866dcf24dd94cea0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the error-identification methodology (signatures, checksums, redundant copies, database error checks, or other regulator-approved method)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.3.4",
+   "text_sha256": "14dea307629bb0bdd9f70e122a1d43d224181892407b99650da8f5dd940edb01",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that comprehensive critical NV memory checks run at power up and program resumption"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.3.5",
+   "text_sha256": "36e2bf672a8c118a50c79620eb969e429cc51542d9d603fc9361ad848024e86d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test showing unrecoverable critical NV memory corruption causes an error, stops operation with an error message, and halts all external communication",
+    "If alternate storage (e.g., hard disk) is used: how equivalent critical data integrity is maintained"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.4.1",
+   "text_sha256": "4e27440e937336c47e92818befa6e7a3b685bbbccf714e273036fad26c68e7e6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Review that all button/touch/click point functions are clearly indicated or in the help menu, with no hidden or undocumented functions",
+    "Test that resizing/overlay keeps touch/click points mapped correctly",
+    "Player instructions and service information that are clear and accurate (abridged version allowed on small screens with full version easily reachable)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.4.2",
+   "text_sha256": "5caaac1d5ad8fa0cd21e652aabb11893b4f29e40fdd7ce2b02b7291060dc2b18",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test results for simultaneous and sequential activation of inputs/outputs showing no malfunction or invalid results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.4.3",
+   "text_sha256": "f4c3970eb989479b353e03b18150c9272e9f32865141fb125c58fc9ef9d088e6",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing current player balance displayed whenever a transaction may be conducted (except tilt/malfunction or informational screens) and updated after every transaction"
+   ],
+   "condition": "Kiosk maintains a current player balance (where applicable)"
+  },
+  {
+   "id": "GLI-20:3.5.1",
+   "text_sha256": "ab82c1b95ef91eba1c46b0208bc256f0db25cab32d2cc8a548f9673f89c44916",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the secure means (authentication/access control) required to change regulated configuration settings"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.5.2",
+   "text_sha256": "33d7a1f63c3a25027fd52f85219e9845c3b2849090472fcf2f7db2bdce52bb22",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Configurable transaction limits",
+    "Test that an over-limit transaction is only partially processed with clear notice to the player that less was transacted than requested"
+   ],
+   "condition": "Transaction limits are required by the regulatory body"
+  },
+  {
+   "id": "GLI-20:3.5.3",
+   "text_sha256": "f36942caf7e4c4901efc3f4db7c8dc750cfaa3c831ca3e5dbd84323ec03b35a8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Bill-breaking dispense options (preset amounts, player selection or settable amounts)",
+    "Display of selectable denomination options when dispensing"
+   ],
+   "condition": "Regulatory body allows bill breaking/dispensing and the kiosk supports it"
+  },
+  {
+   "id": "GLI-20:3.5.4",
+   "text_sha256": "cd9d76e2c8ffea6e6c76fbc22e3e43620fb1215638c59de130525199e199b339",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the ATM network does not interact with the host system",
+    "Reports that separately identify and summarize ATM transactions",
+    "Note: lab does not certify ATM functionality; banking-regulation compliance is the manufacturer's and ATM provider's responsibility"
+   ],
+   "condition": "Regulatory body allows ATM functionality and the kiosk supports it"
+  },
+  {
+   "id": "GLI-20:3.5.5",
+   "text_sha256": "dd62f2b36e53da18617f0f592072e8c6d923f012a16afdbdcd09dac8a74656e4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure means of entry to test/diagnostic mode",
+    "Clear on-screen indication while in the mode; fund-moving tests completed before resuming normal operation",
+    "Test that funds accrued during the mode are cleared automatically on exit"
+   ],
+   "condition": "Kiosk supports a test/diagnostic mode"
+  },
+  {
+   "id": "GLI-20:3.6.1",
+   "text_sha256": "30a901aa116d3d26df4198326535de94c573b339651e8b26909ebdc5090dd97b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Protocol conformance evidence and description of secure communication with authorized components only",
+    "Test that external communication waits for program resumption and self-test to complete",
+    "Test that host communication loss stops related operations with an error message (non-system transactions may continue)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.6.2",
+   "text_sha256": "48016473e9feb5b5c2b2104d5ae6319d0c0d71fa5b5bdd55bbbe404bddaaf87b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Review that protected or sensitive data (validation numbers, PINs, player data, seeds and keys) cannot be viewed on any kiosk display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.6.3",
+   "text_sha256": "23f6fcb2691b6585c1050a684cb237a14b4c503baf67c7b65e69e76541d16440",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Protocol robustness evidence: erroneous data or signals do not affect kiosk integrity or operation"
+   ],
+   "condition": "Kiosk is capable of bidirectional communication with associated or other equipment"
+  },
+  {
+   "id": "GLI-20:3.6.4",
+   "text_sha256": "fa7165b80f4901e9b9543ed115631c2bfac0246011e60731baac7f0352d46b8e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the internal clock shows accurate time/date and synchronizes to the host system clock"
+   ],
+   "condition": "Kiosk maintains an internal clock"
+  },
+  {
+   "id": "GLI-20:3.7.1",
+   "text_sha256": "a22a1862e9b0c85d2a0e12e6510fb5df70614392cdc9ff807187648a930a0a98",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Access controls restricting meters and logs to authorized persons",
+    "Secure on-demand display of meters and logs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.7.2",
+   "text_sha256": "0c7494b1bd617267d3499149de309577b2ed9abdd3e6330c1902d25f93f34714",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Meter list mapped to the kiosk's supported functions (handpay, coin, bill, voucher, EFT, WAT, CEP, NCEP, coupon, other)",
+    "Evidence meters are at least ten digits (eight dollars, two cents), roll over to zero at maximum, and are clearly labeled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.7.3",
+   "text_sha256": "6546ed87cc94b1cf8f3ef75985d5b2605606e67e5707fb3226abd4e2f4e352ff",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Occurrence meter list mapped to supported functions (external doors, stacker door, bill denominations in/out, wagering instruments accepted/issued)",
+    "Evidence occurrence meters are at least eight digits and clearly labeled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.7.4",
+   "text_sha256": "832ff9629335c07f7c0c8ec0ff0568e3cf7368cb8e04cad823b83b8e78815dd0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of the last 35 transactions affecting bill, wagering instrument, EFT and player account meters",
+    "Fields: value, 24-hour time, date, validation number rules for vouchers, player account transaction type/restrictions and account or transaction number",
+    "If bill or voucher items are omitted: the timestamped bill validator recall log (last 5) or voucher-out log (last 25) used instead"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-20:3.7.5",
+   "text_sha256": "e25357f7100d31ab0467e0aa1512ddf0f3dc1da6e220c1ddea7f9640fba8d026",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Secure, player-inaccessible significant event log(s) holding the last 100 timestamped events",
+    "Coverage of applicable events: verification/NV errors, configuration changes, communication failures, power resets, handpays, secured-area access, peripheral errors"
+   ],
+   "condition": null
+  }
+ ]
+}

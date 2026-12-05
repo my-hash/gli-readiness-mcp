@@ -192,7 +192,12 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
     @tool()
     def suggest_scope(
         components: Annotated[list[Literal["interactive_gaming", "event_wagering", "gaming_device", "cashless",
-                                           "promotional_system", "card_shuffler"]],
+                                           "promotional_system", "card_shuffler", "progressive_jackpot",
+                                           "monitoring_system", "finite_ticket_system", "bingo_keno",
+                                           "bonusing_system", "kiosk", "client_server", "electronic_table_game",
+                                           "dealer_table_game", "wireless", "player_user_interface",
+                                           "raffle_system", "live_gaming_studio", "vendor_ancillary",
+                                           "change_management_program", "gli_submission"]],
                               Field(description="What the product includes")],
         online: Annotated[bool | None, Field(description="True for online, False for land-based")] = None,
         max_gig: Literal["GIG1", "GIG2", "GIG3"] | None = None,

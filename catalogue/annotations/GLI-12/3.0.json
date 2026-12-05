@@ -1,0 +1,1039 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-12",
+ "version": "3.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-12:1.1.1",
+   "text_sha256": "131e2bd998acbd4913ece044b1ab7aa9e0f6bca1682a2a4dd4c680000ff35fd9",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.1.2",
+   "text_sha256": "92ebd60f6b15f69437defce5e0026ed18bb71fde5c426d559aa61188a93b711f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.1.3",
+   "text_sha256": "ed96b6ed0bead6c6f0be298af8af737aaf7e77a34394568b9343ce2092987a91",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.2.1",
+   "text_sha256": "4c9e5a13c706cf3539d7359a510c8448a5437a90a4423bf1d4da86d10c9a1943",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.2.2",
+   "text_sha256": "0aa6d9a3d19fc78acdbb571a68308c05c8edb3a97fecfd30ebfe5d4b6485f072",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Interpretation note: a technology not mentioned in the standard is not thereby disallowed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.2.3",
+   "text_sha256": "829ede8d6389bfd05a1c70dfb90a598037e962ea9cc837a460cf5e7dd7768e99",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: a regulatory body may adopt this standard in whole or in part; confirm which parts apply"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.3.1",
+   "text_sha256": "3438423908cec9c6b6b32bd1385e652ecb267e1967a6e35c4d917c460697ee6a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: other GLI standards may also apply depending on the technology used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.3.2",
+   "text_sha256": "24cce4b6019988cf38f3f2bb3006536207841fe6eb7b40346bd0abfb1fbfc04e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Operator MICS for jackpot transactions and system/component controls are expected (jurisdictional; not covered by this tool)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.3.3",
+   "text_sha256": "9ac44da466f672f1894871970914c03751b262a3f0b20dc8fff880c8dc9e397f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (strongly recommended): adherence to GLI-GSF for External Jackpot Controllers; production environment may be assessed against it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.4.1",
+   "text_sha256": "fd5e21c822c8ee6927184bf4dce789e2ed31ffa5f9f4a11de71915138f08198d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: covers jackpots that grow with credits wagered; restrictive incentive credits, single-cycle features, persistence features and experience-based award levels are excluded; other growth methods reviewed case by case"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:1.4.2",
+   "text_sha256": "60eb517e33118b87438c26cb6741a7740679a22808a5aef9edd5f1f55ad05727",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: classify the jackpot as standalone, linked or multi-site (multi-site may include an Interactive Gaming System where the regulator allows)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.1.1",
+   "text_sha256": "4e1b1d4bd75fca87ec7c892fe74f91b055163f351093a14c7f90c00b2e2d13b9",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: chapter applies to all progressive jackpots and components, internal or external to the Gaming Equipment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.2.1",
+   "text_sha256": "807562147880edfac7ad4faa1c38dae81c36edd6a4658568067c370dd9cc3052",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Inventory of jackpot displays by type (mechanical, electrical, electronic, in-game video)",
+    "For external displays: evidence against the External Jackpot Displays and External Jackpot Component requirements"
+   ],
+   "condition": "Jackpot Display is external to the Gaming Equipment (External Jackpot Display)"
+  },
+  {
+   "id": "GLI-12:2.2.2",
+   "text_sha256": "6f2157b22f6c89dce840ed1a48579c031b04bf7070377212cd8b2e01f46c9ed2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstrate the alternation rate gives players a reasonable opportunity to read each item"
+   ],
+   "condition": "Multiple items of information are shown alternately on a Jackpot Display"
+  },
+  {
+   "id": "GLI-12:2.2.3",
+   "text_sha256": "097d0196cf06ae41ed97df77d19c1711093c56ce2b79b65b1c0ff609d79ece36",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Jackpot Display visible to all eligible players, showing each payoff in credits or local currency",
+    "Timing test: display updated at least every thirty seconds from the incrementing game event (paced/odometer displays allowed)",
+    "If the display has a digit limit: ceiling configured (or max display value acts as ceiling) and ceiling rules met",
+    "Mystery payoffs handled under the Mystery Jackpot Payoff Features rules"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.2.4",
+   "text_sha256": "a39595d76bc21a9e8d01c02cd2cbdba3d16bdb42951428a3298ba39ca874ec7e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test payoff stays at the ceiling until awarded",
+    "Test contributions after the ceiling go to an overflow or diversion pool (unless regulator specifies otherwise)",
+    "Any disclosed ceiling matches the configured value; operator notice near the game where the regulator requires disclosure"
+   ],
+   "condition": "Progressive jackpot supports a maximum jackpot payoff limit (ceiling)"
+  },
+  {
+   "id": "GLI-12:2.2.5",
+   "text_sha256": "9e483ce2397728fec1d7f1396e1474f93b3aac1f81c6bcaf035a9c0f332042b3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Jackpot descriptions (text, graphics, audio) reachable without funds deposited or a wager",
+    "Content covers qualifying wagers and possible winning outcomes/combinations",
+    "Operator: stickers, signage or brochures where the game does not display it, as required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.2.6",
+   "text_sha256": "bf023ef035d1347d80c04f636e514a727bee1d51f8d3f86c8789a431e49aaefa",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of minimum mystery payoff (unless the minimum possible award is zero)",
+    "Display of maximum mystery payoff where a ceiling is supported",
+    "Display of the conditions when the payoff value depends on amount wagered or other factors"
+   ],
+   "condition": "Progressive jackpot offers a mystery jackpot payoff whose actual amount is not displayed"
+  },
+  {
+   "id": "GLI-12:2.3.1",
+   "text_sha256": "85e89afc03890e919c306c1faa06d5c7ecb5a8a559f0873ffe4909d5f55f6f17",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the game meets the GLI-11 Game Requirements chapter (or the regulator's applicable requirements) as referenced"
+   ],
+   "condition": "Progressive jackpot is offered in an Electronic Game"
+  },
+  {
+   "id": "GLI-12:2.3.2",
+   "text_sha256": "0c1e29af48a3596d3042d496696bc6689ce68f4812367ea15d5fc40a359c5146",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Live Game Jackpot System in place, enforcing the live game's rules",
+    "Where supported: Electronic Wager Stations or other method acknowledging wager placement",
+    "Where supported: Live Game Management Component with a lock-out that stops recognition of further wagers"
+   ],
+   "condition": "Progressive jackpot is offered on a Live Game"
+  },
+  {
+   "id": "GLI-12:2.4.1",
+   "text_sha256": "1d929c940ca04a9e67ec7a316d41c32e438393861d46e2c142d7c750eeba5ffb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RNG evidence against the GLI-11 RNG Requirements chapter (or regulator's requirements) as referenced",
+    "Inventory of every RNG and RNG implementation in the jackpot, each evaluated separately"
+   ],
+   "condition": "Progressive jackpot uses a random number generator"
+  },
+  {
+   "id": "GLI-12:2.4.2",
+   "text_sha256": "a94391b1b7438a60e370f93aa06639995a794ae977b18623272dfecc2f76a66e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "RTP calculation using the lowest available jackpot parameters over the expected lifetime of the game",
+    "Show the regulator's minimum RTP is met (or the 75% GLI-11 minimum where none is set)"
+   ],
+   "condition": "Jackpot is included in RTP calculations for a house-banked game"
+  },
+  {
+   "id": "GLI-12:2.4.3",
+   "text_sha256": "e581542753718de61877b478880a55b02d9587416cbd261250183823975cbe2d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Odds analysis for each explicitly advertised jackpot across all wager categories, including bonus/feature entry odds and combined paths (wild/non-wild, base game and features)",
+    "Odds at least once in 100,000,000 games, or artwork shows actual odds (or external-trigger message that odds exceed this)",
+    "Where player choices matter: odds assume optimal informed choices",
+    "Each advertised jackpot shown to be winnable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.4.4",
+   "text_sha256": "179799652157902954b5572aa497f1352c549e7125961e763543cf96d43057b9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Expected-value/odds analysis showing equivalent odds per jackpot level across denominations and total wagers, within the 1% tolerance method in the NOTE",
+    "Or: clear player disclosure where odds are not equivalent"
+   ],
+   "condition": "Linked jackpots"
+  },
+  {
+   "id": "GLI-12:2.4.5",
+   "text_sha256": "c95bbb1759d5f9abe73608a0e31957d7c41a6cb0ee18fdd453e140f2e9de7c22",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Math showing the diversion scheme has no infinite mathematical expectation",
+    "Test that contributions beyond the diversion limit are accounted for, not truncated",
+    "RTP calculation assumes an empty diversion pool where the pool funds the reset value"
+   ],
+   "condition": "A Jackpot Diversion Scheme is used"
+  },
+  {
+   "id": "GLI-12:2.4.6",
+   "text_sha256": "bc02faf0364171e74e1368413c73cd05823955502b2a3e0bb8283977e7341311",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Design showing awards are triggered by a random event",
+    "Hidden trigger threshold chosen randomly at startup and each reset, within startup/reset value to ceiling",
+    "Evidence the threshold cannot be accessed or learned (UI, logs, storage, protocol)"
+   ],
+   "condition": "Mystery-triggered jackpots (threshold rules apply where a hidden trigger threshold is used)"
+  },
+  {
+   "id": "GLI-12:2.4.7",
+   "text_sha256": "ff30c9c411f79306b669549dc986d320c753921d77949861e086d69dff3dfa25",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test win notification by end of the game in play, or within thirty seconds of trigger recognition for External Jackpot Controller awards",
+    "No lost contributions; payoffs not rounded down/truncated unless carried to the reset amount",
+    "Credit-meter transfer only under the listed conditions; otherwise play stops with a message pending attendant payment",
+    "Payoff resets to the reset value afterwards (or disables/decommissions if so configured)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.4.8",
+   "text_sha256": "d0399e60f952ef7608ce1098e70399c0d2f354c0fce52acf5fd27e0f989eb39d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test overlapping winning combinations pay the highest value, unless game rules explicitly define otherwise"
+   ],
+   "condition": "Game offers multiple jackpot levels and one outcome can match more than one paytable combination"
+  },
+  {
+   "id": "GLI-12:2.5.1",
+   "text_sha256": "fe583192c7505de243d5ba4ae6c995c480ade1552ddad608b5acc35c62daf230",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Secure, authorized-only access for entering, viewing and modifying jackpot parameters",
+    "Screen or report showing each listed parameter per jackpot (ID, participants, current value, overflow/diversion pools, reset/startup values, increments, ceiling, diversion limit, time limit, reconciliation data)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.5.2",
+   "text_sha256": "bc82bbab55fb69fb02bb4545863df0d0788511ac5a8c484b0740975768cf67bf",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Increment-rate changes affecting RTP deferred until the jackpot is won, unless a reliable reconciliation method exists",
+    "Ceiling changes only above the current payoff, or deferred until win",
+    "Test that parameter changes never decrease the odds of winning the current jackpot",
+    "Hidden threshold reselected (current payoff to ceiling) when a change could cause an immediate trigger"
+   ],
+   "condition": "Parameters are modified after player contributions without decommissioning the jackpot"
+  },
+  {
+   "id": "GLI-12:2.5.3",
+   "text_sha256": "c6507bb8b792d72be24ffe306a861f3e7dece39cdbf29ae75fb8fb807c758bf6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Secure function for transferring/combining contributions from decommissioned jackpots (including their overflow/diversion pools) and for error corrections",
+    "Access control on that function"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.5.4",
+   "text_sha256": "82b3084991af303bd549701b5bb101a641670925018fdff56af334376fe4ddd6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Message to affected players that the jackpot is unavailable",
+    "House-banked games disabled if the regulator's minimum RTP is no longer met",
+    "Test no increment or win is possible while disabled",
+    "Resume restores identical parameters and payoff; any threshold reselection stays within current payoff to ceiling"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.6.1",
+   "text_sha256": "beb8a0252b97c0aed2b27b380768b40b9cc7db7d4fd27e639c82787c56bde623",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: section applies to internal, external and combined Jackpot Controllers; internal controllers also expected to meet program storage, critical control program and critical NV memory requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.6.2",
+   "text_sha256": "0019d8db3324372aba55c2ec6217c9defbe772e4bb8d8c2d9047692956d61136",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test accuracy of contribution processing",
+    "If unreasonable-contribution detection is supported: such contributions ignored, error shown, jackpots disabled per Jackpot Disable",
+    "Error condition reported to a Gaming System where a compatible system and protocol are supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.6.3",
+   "text_sha256": "215007bfb9adf8795b3f6b6461224bcaf83ceef1ff2610a07f2761fa5cc61e9c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test near-simultaneous triggers: order recorded and first trigger receives the full payoff",
+    "Exact-simultaneous triggers (e.g. multi-player game): full payoff to each winner unless distribution rules are disclosed",
+    "Operator disclosure signage where required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.6.4",
+   "text_sha256": "6bd41435cc0e5edf93ec39517f830f93ce9b85ef5e99cbf7d9c12e79736fbcbf",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Per-jackpot accounting meters for payoffs paid: at least ten digits (eight integer, two sub-currency), auto rollover",
+    "Per-jackpot occurrence meters of at least eight digits",
+    "Clear meter labels, or evidence an external Gaming System keeps these meters"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:2.6.5",
+   "text_sha256": "6a9d3f604315b0ad8031f285daccab4865bd5f21280fba33c2d1239b9e0d1353",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Only one Primary Jackpot Controller active on the link at a time",
+    "Test primary failure: affected jackpots disabled per Jackpot Disable unless another primary takes over",
+    "Error condition reported to a Gaming System where a compatible system and protocol are supported"
+   ],
+   "condition": "Linked jackpot with the Jackpot Controller internal to the Gaming Equipment"
+  },
+  {
+   "id": "GLI-12:2.6.6",
+   "text_sha256": "8fc48aacb8f8a05af145a78baa13228c3d396f424fef8d9f8246603f6e4c09f9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test communication loss and controller malfunction: affected jackpots disabled per Jackpot Disable",
+    "Error condition reported to a Gaming System where a compatible system and protocol are supported"
+   ],
+   "condition": "Gaming Equipment uses an External Jackpot Controller"
+  },
+  {
+   "id": "GLI-12:3.1.1",
+   "text_sha256": "3f738b7a479b692b6b3c88de918d7bc5166877217e88a4717699ffb363b9dbea",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: chapter adds requirements for external components (External Jackpot Displays/Controllers, Multi-Site Jackpot Systems, Live Game Jackpot Systems)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.2.1",
+   "text_sha256": "feef93380508e9e67654e67805634d511169ad668e3d83fb345f13f6e9e4e64e",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of jackpot hardware marked proprietary, unaltered COTS (exempt unless regulator directs) or MOTS (modifications assessed)",
+    "Hardware installed in a secure, authorized-access location"
+   ],
+   "condition": "Proprietary jackpot hardware, or modifications to MOTS components"
+  },
+  {
+   "id": "GLI-12:3.2.2",
+   "text_sha256": "bb68358a3ef7a547fa6a9c16213c763a6969791b21a92f77d2c2177e90864350",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Design review showing no physical hazards to players",
+    "ESD test (8kV air, 4kV contact): only temporary disruption, recovery without loss/corruption of stored control info or critical data",
+    "Earthing design documentation"
+   ],
+   "condition": "Jackpot hardware for external components accessible by a player (e.g. External Jackpot Displays)"
+  },
+  {
+   "id": "GLI-12:3.2.3",
+   "text_sha256": "a60a8414384a23325026b09fcd91faed1fea7354a90f2e9382ed0862580a4c9b",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Each PCB marked with an alphanumeric ID and revision number where applicable",
+    "New revision number assigned for track cuts, patch wires or other alterations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.2.4",
+   "text_sha256": "6b6278211c7b139707cc973aaf82542f568526eb489fd1e9d5d962cefe6612b1",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Documentation of every switch/jumper and its settings for the test laboratory"
+   ],
+   "condition": "Jackpot hardware contains switches and/or jumpers"
+  },
+  {
+   "id": "GLI-12:3.2.5",
+   "text_sha256": "9f47b2edccfb5381123ca00d32b742edab21d6a10ec49154828e5bb953f7a1cd",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Clear labels on all wired communication ports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.2.6",
+   "text_sha256": "e9fee5c55dcb52746c71bf10b1cbf40525a714e7ad8fd7007a7e3f9859f3fec9",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Touch accuracy test",
+    "Calibration method, or automatic self-calibration, where the design requires it"
+   ],
+   "condition": "Jackpot hardware uses touch screen displays"
+  },
+  {
+   "id": "GLI-12:3.3.1",
+   "text_sha256": "424ec794623dd8973596e7925f77d684ec1e7c7c47c7a028291b98a18f942630",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Software name and version identifiable from the software"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.3.2",
+   "text_sha256": "ecc2da41b469cbc8892fe4e6a86b9b00c24ce664586171a4922c3d464eb831cc",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Independent integrity check of all jackpot-integrity software from an outside source (third-party application, third-party device, or removable media)",
+    "Documentation of the check method for laboratory evaluation before approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.4.1",
+   "text_sha256": "7f032718ce073294ece3f77e6ff3332f68a006cbb5e947b7f2afe4e8a5e38632",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence interface elements meet the GLI-13 Interface Element Requirements as referenced, plus jurisdictional requirements"
+   ],
+   "condition": "Gaming Equipment uses interface elements to communicate with the External Jackpot Component"
+  },
+  {
+   "id": "GLI-12:3.5.1",
+   "text_sha256": "e8a6af2b8ac99bfde018590896632d4618c50f2dc9ea19a82ef2a171a4aaeb20",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: External Jackpot Displays must also meet the Jackpot Displays requirements and this chapter's hardware/software requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.5.2",
+   "text_sha256": "e0fff60502ba3960634947d0041d63e270635b5b359f9f2db67e10e8c417b40f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configured resolution is one supported by the jackpot software",
+    "Visual check: payoff and required jackpot information not clipped or missing"
+   ],
+   "condition": "External Jackpot Display has a configurable display/monitor"
+  },
+  {
+   "id": "GLI-12:3.5.3",
+   "text_sha256": "eaf06a7a25dbfbefa1544de297aefd9120442002225d0fec62db16eb1540c12c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test display malfunction and communication loss: error indicated to players and/or personnel",
+    "Where a possibly incorrect payoff remains shown, the fault is clearly indicated on the display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.1",
+   "text_sha256": "7e4df17b78d271eeaa557e360e545fcef92f720e730d846f97387172b8255b3f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: External Jackpot Controllers must also meet the Jackpot Controllers requirements; on-site lab testing on request or where the regulator requires"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.2",
+   "text_sha256": "e27b75916d0801047ec1502b51cb2a8d499d3c8b3640a48b7cee194b2c78cac9",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Self-verification of critical components at each software load and after program interruption",
+    "Hash algorithm with a message digest of at least 128 bits (other methods reviewed case by case)",
+    "Test failed authentication: controller ceases operation and Controller Error Conditions are met",
+    "Error condition reported to a Gaming System where a compatible system and protocol are supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.3",
+   "text_sha256": "c628acd5678d213c51359dc239d31123bcea3f87ef40fae170675842ddebbb23",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Unique ID per connected Gaming Equipment used for jackpot tracking",
+    "Test that duplicate ID entries are rejected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.4",
+   "text_sha256": "91b240f0d60482645812e638277efcc951409e4f077efa119210fc9994aea395",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation showing robust bidirectional communication",
+    "Test erroneous data/signals do not affect jackpot integrity or operation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.5",
+   "text_sha256": "72eda9ebe911f20118c435155123728df0f816a98ba27d89d78fd7cbcb05cefb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol conformance test results",
+    "Communication only with authorized Gaming Equipment/components over secure communications",
+    "On trigger, payoff sent to the game for metering; Jackpot Displays updated continuously during play"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.6",
+   "text_sha256": "3d2ebb5ce1ca5ffa54691fd0bb9a4eaf16f9262d050a175db342c1745f12d7bc",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test each listed error (comm loss with all equipment, program/signature mismatch, critical NV memory error also stopping external comms, configuration lost, unreasonable contribution, meter mismatch): message shown, jackpots disabled per Jackpot Disable",
+    "Error condition reported to a Gaming System where a compatible system and protocol are supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.7",
+   "text_sha256": "6abdd90d57adf0956f48e298721798e5b6d82d3d6a9619f3488f14c3410acd74",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Program interruption test: controller recovers to its prior state",
+    "Communications start only after the resumption routine and self-test pass and components are re-authenticated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.8",
+   "text_sha256": "5dc9530ac32f76a25ddc1a5189ea5dbe17b673d271ab0001d2435241bb25963c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Per-jackpot records: ID, availability date/time, parameters, multi-site venues, award details, status, change history (user, reason, before/after), decommission date",
+    "Export mechanism (e.g. CSV, XLS, PDF)",
+    "Or evidence an external Gaming System or internal controls hold this information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:3.6.9",
+   "text_sha256": "53ce74efc8ef15dd7c663b209cec06daf40444ff4e99fcb1a3802149b1599005",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample balancing report: changes in jackpot amounts and payoffs for all participating games vs current amounts plus payoffs",
+    "Test the report stays accurate across Jackpot Management events and controller errors",
+    "Or evidence a separate Gaming System produces it"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.1.1",
+   "text_sha256": "9862430fd9dfd4671b579d693e7424507512d850f0eb9a98f4d9489f8f9dd216",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: applies to Multi-Site Jackpot Systems; regulator may require periodic MICS internal-controls audits and/or GLI-GSF technical security assessments"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.2.1",
+   "text_sha256": "fc59f264955f212c2ce239b2d92dc8c5a1d2d1ac65c941d6b71b6926ad0372d6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Architecture description of Central Controller, Local Controllers and display connections",
+    "Evidence the system and inter-controller communications meet this document's applicable requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.2.2",
+   "text_sha256": "b1bc89d001d52bcf8154b6e64dc3c5866c10400fb9ceb079ee6b9acae1f6e54c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Unique ID per Local Controller used for tracking",
+    "Test that duplicate ID entries are rejected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.2.3",
+   "text_sha256": "fb3c9e2f39de3acbbe2f2e2a160305232e6f593afc9519e2bcf1fcdfa04b105b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Time synchronization design/configuration between Local Controllers and Central Controller",
+    "Test time-based communications remain valid"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.3.1",
+   "text_sha256": "fdc609f63483a12391fde82205f554ea9ff3147acc3969a1b529665845c12d20",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Error detection and recovery in multi-site communications; protection against intrusion, interference, eavesdropping and tampering",
+    "Cryptography applied to jackpot data between Central Controller, Local Controllers and Gaming Equipment",
+    "Communication failure events logged for audit and reconciliation",
+    "Authentication data protected from capture and manipulation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.3.2",
+   "text_sha256": "00081c8dc65f514098c5bb5fc681fb10b9718f2634742a2959850ec850d90f99",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test contributions, central triggers, parameter changes and status changes are communicated at least once every sixty seconds"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.3.3",
+   "text_sha256": "dfadea8c804cd72c550ea51de969378c576ac9d383d6cdc03e5611d71008a65e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test external trigger: Central Controller informed promptly; win message (value, reset) to the winning Local Controller and reset message to the others",
+    "Mid-polling-cycle trigger: higher of the two amounts paid",
+    "Contribution attribution around the trigger follows the NOTE"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.3.4",
+   "text_sha256": "954fbe3172832fcdff285d2dc13d3c01ab0b75dd92f0de6879df4e30e7e889ad",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "On-request automated real-time meter readings from all Local Controllers",
+    "Comparison showing central readings match the Gaming Equipment meters (no manual substitution)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.3.5",
+   "text_sha256": "18fcf9187f2372c3a451a6a2e123543d74ceb422a7cba6526b1279b87fa17b0c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test Local-Central communication loss: jackpot data buffered",
+    "Buffer full: error message, affected games disabled, Gaming System notified where supported",
+    "On reconnect: buffered data relayed and system-wide totals updated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.4.1",
+   "text_sha256": "438867c01467d9427591b930a8329dbef0f7ef9d8dd052e7c74171f4e6f3808c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Reports available on demand, daily and for regulator intervals (e.g. MTD, YTD, LTD)",
+    "Report header: provider name/identifier, title, interval, generation date/time",
+    "No Activity indication and clearly labelled fields",
+    "Or evidence a separate Gaming System produces them"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-12:4.4.2",
+   "text_sha256": "f1283d66cdcbe24c41293e6c049aa990a912e66de43535cc1eb60a981e3e3a45",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample Summary, Aggregate, Payoff and Liability reports for each multi-site jackpot",
+    "Payoff report traces contributions from the polling cycle after the previous win through the trigger cycle",
+    "Or evidence a separate Gaming System produces them"
+   ],
+   "condition": null
+  }
+ ]
+}

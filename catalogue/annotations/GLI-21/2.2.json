@@ -1,0 +1,668 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-21",
+ "version": "2.2",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-21:1.1.1",
+   "text_sha256": "fc01f07792209dbe7f9cc7a90d13c869cfdcf85205a7c095a6906ead40230fea",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.1.2",
+   "text_sha256": "31ed44b85726842dc3fa69893b1f212df86d0899699de98e4b5581145b4896d0",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.2.1",
+   "text_sha256": "12a8b1656c516b4af4c6bcdbd727675cf17b122919b9128139ce8b908719b740",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: source list includes regulator documents, NIST SP 800-57 Part 2, Nevada technical standards and GSA G2S/S2S protocols (acknowledged, not imposed)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.3.1",
+   "text_sha256": "d856e33b26b760f6bc8889e5a76527cc292ca5a87d87f9bc7e029ab17866928d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: non-gaming testing (e.g. electrical) and health/safety are outside this standard unless specifically identified"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.3.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.4.1",
+   "text_sha256": "9db6216ca5b5a6a9d0213dbbb8e284fdd07cabaef360d66423454edf4bfd54d4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: other GLI standards may also apply"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.5.1",
+   "text_sha256": "c451906c387af572599924c364fbac8b429003b701656b3370d3e62ae6ccfde2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definitions: SBGS (game content on server; client cannot function disconnected) vs. SSGS (software downloaded; client determines outcome and can run disconnected)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:1.6.1",
+   "text_sha256": "1199e3216445a607dd94aef49486f5a96ab6189cff4e02be3453c0d3812e47ed",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Test plan covering both phases: laboratory testing and on-site testing after initial install to confirm security configuration",
+    "Note: the test lab provides regulator training, field audit procedures and internal-controls help on request"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:2.1.1",
+   "text_sha256": "aa1016a77b6d66c093a9f12cea4881c2b285f4193a19a0bcc12ece89256ede1c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: communications between CSS servers, Interface Elements and Client Terminals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:2.1.2",
+   "text_sha256": "379b4c957b5342dc2e021f335ce5daf5c3af493db17f73838cc396f2dac18b8f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation and conformance evidence for each CSS component",
+    "Description of error detection and/or recovery mechanisms designed to prevent tampering",
+    "Guidance (strongly recommended): encryption with secure seeds or algorithms; alternatives need regulator approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:2.1.3",
+   "text_sha256": "31eb0f6e7f036a9bfb1ddbb33512455cb49068934f70c17f12ab15c587fc7217",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing the client becomes unplayable when server communication is lost",
+    "Test of game recovery to the point of loss (or, multi-player, abort with wager refund)",
+    "Means (e.g. handpay) for patrons to cash out credits shown at the time of loss"
+   ],
+   "condition": "Server Based Game System (SBGS)"
+  },
+  {
+   "id": "GLI-21:2.2.1",
+   "text_sha256": "a55bbea4754f679fbbc33027d3768cd1a298be1415a8e16031857946798487b5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network diagram showing all traffic, including Remote Access, passes through at least one approved application-level firewall",
+    "Evidence there is no alternate network path, or that any redundant path also passes through such a firewall"
+   ],
+   "condition": "The CSS Server is used in conjunction with another network"
+  },
+  {
+   "id": "GLI-21:2.2.2",
+   "text_sha256": "08ab656765643ea46cdf9fc2df39ce2375c79c5597e51bc62dddf307c213eee1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Firewall audit log covering configuration changes, successful/unsuccessful connections, source/destination IP, port and MAC addresses",
+    "Test showing communications are disabled and an error event raised when the log is full",
+    "If a failed-connection threshold is used: denial of further requests and notification of the system administrator"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:2.3.1",
+   "text_sha256": "26716786efea89bc6782abbc66b1ae9215c51358f61af41197c3d77f5f04add5",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Authentication of every remote computer system per the CSS or firewall authorized settings",
+    "Evidence remote users cannot perform unauthorized user administration, database access (beyond existing retrieval functions) or OS access",
+    "Regulator approval of the Remote Access security arrangement"
+   ],
+   "condition": "Remote Access is permitted"
+  },
+  {
+   "id": "GLI-21:2.3.2",
+   "text_sha256": "fabe26f1d12912a241a9ada5e540f63c66fc9c8ad3a601eabb9832ddfe901a63",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Remote Access activity log (automatic or manual) with log-on name, connection date/time, duration and activity/changes made"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:2.4.1",
+   "text_sha256": "897f163e2d626b4cdda7f5de1fa3212198f1607f50291b8d71377cb9be704458",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Confirmation the jurisdiction does not prohibit linking multiple sites",
+    "WAN security design (e.g. VPN, encryption, authentication) against intrusion, interference and eavesdropping",
+    "Communications protocol documentation provided to the test lab, showing only documented functions are used over the WAN"
+   ],
+   "condition": "CSS communications run over a Wide Area Network"
+  },
+  {
+   "id": "GLI-21:3.1.1",
+   "text_sha256": "029b83793664cdc948439390a2da52304247bee284cf23edfbc3e8e3a89f986d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: monitoring, ticket validation or other system functions on a CSS server are evaluated against their own standard, not GLI-21"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.2.1",
+   "text_sha256": "00ef9cb9e7e4bca46412c91474d961e43bec872fd287ed71065782049a8af8ae",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of all servers (game, finance, monitoring, download, etc.) and how the system as a whole meets the requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.1",
+   "text_sha256": "8f44307f517987e23924cfb76f804d035d09abf978e81eb334c32e025b60d0d7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Architecture showing which control, configuration and game data (credits, random numbers, results, meter updates) the SBGS game server generates and transmits",
+    "For SSGS: evidence the server takes no part in game determination and only downloads software or sends configuration commands"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.2",
+   "text_sha256": "1f1f80b1c41c2ab97540a851a303da6f783392cd12c463f8f2afc06c6c7d3832",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Servers located in a secure computer room or locked cabinet outside the player terminals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.3",
+   "text_sha256": "da21d23009f00b7baef99d7cb21530f6b5df462ade5f8002102b949e49cc8879",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Physical and logical intrusion protection for all servers",
+    "Guidance (should): joint manufacturer/regulator access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.4",
+   "text_sha256": "8ec26115782f7d14339670aeff356a84d6921744b410f9fd6964f8d675acc83a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration that interface element setup/configuration menus require a secure authorized access method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.5",
+   "text_sha256": "34506c1bc1cd68e765391213043807c75e455ee0bcf249d595148794e2a3391b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "code_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence the operator cannot program the server (e.g. run SQL to modify the database)",
+    "Controls limiting network administrators to authorized maintenance using SQL already resident on the system"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.6",
+   "text_sha256": "e75cf39e1a6ab6215e29609e8ba854baeab4adcf0208dcbe67a34dc757b7ebe1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (recommended): adequate virus protection on servers and clients where applicable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.3.7",
+   "text_sha256": "4bbc1322ec7ce8b9f4de5e5f722f37b05cd84bad0147f31aed7521315d243855",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Full documentation of the copy protection method provided to the test lab for verification",
+    "Evidence any enforcing devices can be verified using the method of Section 3.7.2"
+   ],
+   "condition": "Copy protection is implemented on servers or clients"
+  },
+  {
+   "id": "GLI-21:3.4.1",
+   "text_sha256": "b5fc902bd99af4db1c6faa1157d6d7b7d767beaad8c1521f4b002d9352fbe692",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Compliance evidence against the applicable parts of GLI-26 as referenced"
+   ],
+   "condition": "A wireless Ethernet communication solution is used"
+  },
+  {
+   "id": "GLI-21:3.5.1",
+   "text_sha256": "3b078f25b8a4e9bb025a5b9dbf5fe3d7db6776a5441af903e9e799b27834f761",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Storage design protecting audit logs and databases on failure (e.g. RAID or mirroring across drives)",
+    "Backup and restore support, with backups run at least once every day (or as reviewed by the test lab)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.5.2",
+   "text_sha256": "3483663e16b796d7b71e0651b93f31d3869ef07b635762b215498eb35f991841",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Test of reloading the database from the last viable backup and fully recovering its contents",
+    "Guidance (recommended): backup includes significant events, auditing information and site information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.6.1",
+   "text_sha256": "9b0adac8827fbadd2059e5e142df4ae3275fea1c450cea0991a45a39d6cd0c27",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Self-monitoring of critical Interface Elements (hosts, network devices, firewalls, third-party links) at least once every 24-hour period",
+    "Test showing the system administrator is notified of non-catastrophic conditions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.7.1",
+   "text_sha256": "3e820594e345cf90f1dc04116e0df77271eda03b809f636e49a174c6bd10d19c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Third-party verification procedure for each component that does not rely on OS or manufacturer process/security software",
+    "Automatic verification at least once every 24 hours and on demand, with 128-bit resolution or bit-for-bit comparison",
+    "Test showing invalid components are blocked from execution with a visual notification; verifier component loads from non-alterable media",
+    "Report of each automated verification run identifying invalid components"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.7.2",
+   "text_sha256": "95807ab3b6d79f2589d0eb507b1a1aff1350aff5d69bcaff856206215d509b4c",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Challenge-response design where the device returns a checksum of its entire program space using the challenge value",
+    "Test lab verification and regulator approval of the challenge mechanism and software loading",
+    "Exemption only where source review shows no effect on game or monetary outcome"
+   ],
+   "condition": "Program devices that cannot be interrogated (e.g. smart cards) are used"
+  },
+  {
+   "id": "GLI-21:3.7.3",
+   "text_sha256": "653b090a1091d4da308fd223ea87a86c0be1121fd408aedc777444f6e36dceb0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Independent integrity check of all controlled components on the system, not relying on OS manufacturer software (except as a secondary method)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.7.4",
+   "text_sha256": "24427558e659c1446d3f10714dfe5fccc2c1737556a5c2f4ff5847e6bfe478d8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Authentication of all critical files with a copy on the system, on demand and once every 24 hours",
+    "Use of a third-party industry-standard secure hash (the record names MD-5 or SHA-1 as examples); be ready to demonstrate an embedded algorithm",
+    "Verification result report per controlled component",
+    "Test showing a failed component cannot be downloaded, installed or configured to clients, and the Commission is notified"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.8.1",
+   "text_sha256": "1392321347d657772ced7c50917b67c909a3e4160505469fa66a298290d3ba2d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game recall for the most recent game and nine prior games per client station, showing outcome, intermediate steps, credits, bets, wins and cash-outs, for all installed games",
+    "Cashless transaction history for the most recent and previous thirty-four transactions per client station",
+    "Recall initiated at the client (own history) and at the server for all clients"
+   ],
+   "condition": "The server supports a Server Based Game"
+  },
+  {
+   "id": "GLI-21:3.9.1",
+   "text_sha256": "eb17c3c788c268218575a64390df085dd68fc824f7ce2db1558673046a3fbac7",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition: Download Data Library is the formal store of approved downloadable files"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.9.2",
+   "text_sha256": "ebfad46f7cb5ea33ab354cde60dd69b34423fde4b95a9702b323d62b52e6a615",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Write access to the library controlled by the regulator (manufacturer/operator access cannot add files), or a write method accepted by the test lab and regulator"
+   ],
+   "condition": "The CSS has a Download Data Library"
+  },
+  {
+   "id": "GLI-21:3.9.3",
+   "text_sha256": "96d2b05193e74c331d724cddb6bdd85217dcd4fdd1b3c28ee896fc3e858188d6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Unalterable audit log of library additions, changes and deletions with date/time, log-in name and files affected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.9.4",
+   "text_sha256": "31b18c992f1fcb6f08d15878ba50b6c8d822c0618500534401d642ec04aeb35e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Unalterable audit log of downloads, activations (with program replaced) and client configuration changes per Client Terminal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.10.1",
+   "text_sha256": "17bdc81463c59504481638351c0f803064f901e4c9dd0f86c7f2fdb421bd4d9b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: applies where the server downloads control programs and other software to Client Terminals (SBGS or SSGS)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.10.2",
+   "text_sha256": "33c77f8688e6f828efa7db0167dc861255fc31f8a1a0fdbd5536ab45adbf9a1f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Door access monitoring and reporting to the slot monitoring system during foreground download/activation, or a lab report note so internal controls can cover it",
+    "Test showing updated software runs only after the client has been in Idle State for four minutes and the software is authenticated",
+    "Full meter set sent to the slot accounting system before any add/remove that would lose or change accounting meters",
+    "Method for forensic analysis of game data (view at server or reload on another client)"
+   ],
+   "condition": "Control programs are downloaded/activated from the SSGS server to Client Terminals"
+  },
+  {
+   "id": "GLI-21:3.11.1",
+   "text_sha256": "70fe9784e2a7c5cca0d697fcbe2b26b1f42081652b649e7efd60b705bd6b6056",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: Regulatory Control over alterable client configurations (GLI-11 Section 1.5) may be waived if this section's rules are met"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.11.2",
+   "text_sha256": "7c333ba293aa41ca3d95bcb90f8bec038f50b4bd3004403a1318133a1c9efc29",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "All selectable paytables meet local payback and odds rules",
+    "Amounts Bet/Won meters kept in critical memory per paytable; master accounting meters in currency units",
+    "Test showing changes apply only in Idle State and cannot cause inaccurate crediting or payment"
+   ],
+   "condition": "Paytables or denominations are changed via the CSS Server without Regulatory Control"
+  },
+  {
+   "id": "GLI-21:3.11.3",
+   "text_sha256": "09d1ed9ba542aee23abc6043f066b7dcc76bb04228bbd80dfead1c9b3d74071e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Client critical memory clear via the CSS uses a secure method requiring Regulatory Control, or a regulator-approved method",
+    "Guidance (should): same treatment for non-RAM critical memory"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-21:3.12.1",
+   "text_sha256": "71a7863fbef26e13b3fc718325c1304dcea12ba8f22a1032428fac99b5789e11",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Compliance evidence against GLI-14 as referenced, in addition to this standard",
+    "Scope note: server generation of Random Values excludes generating game outcomes"
+   ],
+   "condition": "The system uses finite pools of game outcomes (e.g. electronic pull-tab systems)"
+  },
+  {
+   "id": "GLI-21:3.12.2",
+   "text_sha256": "149e130827989cf3ae7293eb94d5c4d2742cfa11db4f59db28225d21000270f2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RNG evaluation at the 99% confidence level per the RNG requirements of GLI-11 Section 3.3 as referenced"
+   ],
+   "condition": "The CSS can download Random Values to Client Terminals"
+  },
+  {
+   "id": "GLI-21:4.1.1",
+   "text_sha256": "092af151e1099060b471ec7e10b86660b8e79fe03eb6413ff143593b16e31b91",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence client terminals meet the jurisdiction's Gaming Device requirements where applicable"
+   ],
+   "condition": null
+  }
+ ]
+}

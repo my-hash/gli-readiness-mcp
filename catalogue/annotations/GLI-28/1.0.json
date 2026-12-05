@@ -1,0 +1,241 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-28",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-28:1.1.1",
+   "text_sha256": "b30305d6217cff4d6d6b5d9b4cfe2c062dda6834aee55b9fcdb343f319077441",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.1",
+   "text_sha256": "c0f0b5b3c241b77f7b988b1f93fc58a56978a5ac77ee668e6e016bf2ceaf2cdd",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.3",
+   "text_sha256": "193a3e503722675cc75b8fa99085f75a05fe2a624b1856b4242d9163077e35fb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.4",
+   "text_sha256": "056d3011b79320ec2a74413c4215c6dd4ed47075f5da62cc2957157e565f3d72",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.5",
+   "text_sha256": "a16408de159ecf2b4c08aca8b8e034a359cc8f27380810a3f616b2edaf5f8adc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.6",
+   "text_sha256": "23cc436a41504e442395c234bdf5115b3a0a091d7826cb5f6d6f86a7090a8d00",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.7",
+   "text_sha256": "7f748051f3483c7afbdd50cf0b1f8529551686fdfacd244902e0a2fe8b40f4c5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:1.2.8",
+   "text_sha256": "bb25561406ba18123573fa33e8973ff68cf8bf51c46bb4c954aecab3a6934102",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:2.1.1",
+   "text_sha256": "df6915ba69b0617d51931d1fc6d6af2a75c1fa726b848c5dc572519fdd834c73",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Request letter listing requested jurisdictions",
+    "PUI System with operator manuals and technical specs (component manufacturers may submit separately), covering options, capabilities, protocols and display recall",
+    "Video mixing hardware/software (unless previously approved) and source code for any Game Window re-mapping",
+    "Software verification procedures/tools if non-standard; validation tools if required"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:3.1.1",
+   "text_sha256": "b59aef8ab5ef474ee82d2a083ed5310372ae36744bfd339d2059e1ec3611c8ab",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test player can open/close the System Window at any time (button, card insertion, on-screen icon, etc.)",
+    "Resized and overlay windows retractable by player or attendant (e.g. during tilt diagnosis)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:3.1.2",
+   "text_sha256": "89e16c2ba8d8b87430bc64042cd93009e8634c0178e7ec93bc84248e21538d2e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Resized mode: system may open/close the window at any time",
+    "Overlay launched by the system: discreet advance notice and an option for the player to decline",
+    "Overlay clearly identifiable, closes on player/attendant request, and times out back to the Game Window after inactivity"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:3.2.1",
+   "text_sha256": "56e207e87f3ee1d121e10375ba1ceca215f1d0fd7b48afb194bbf1ac5c480c5b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test display and touch screen mapping are accurate after resizing or overlay"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:3.2.2",
+   "text_sha256": "02164cb7cebcae3d4f9e2493a8e33156114cdd054f02408e21cb1d2f5b184dd3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the PUI does not alter Game Window content, play, colour or functionality unless approved per game program"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:3.2.3",
+   "text_sha256": "349c21cb0fd163515c9ce02208f8ce5a56170f6dc93e4d9b0d72825c5f4b858f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall showing whether a system window was open at a given time (full replay not required)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:4.1",
+   "text_sha256": "8eecd29f9b1db2197c5d510e6df9da593dfeb09ee8ad612a6a1d39879974400b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: section applies only where the PUI system is used with advanced content, e.g. secondary wagering games"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-28:4.1.1",
+   "text_sha256": "f811ba5c1d209830a0cfdba7578b047a4a0c7f3c227c09779cd8c6030090a461",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "GLI-11 hardware requirements applied to in-device PUI components as referenced",
+    "Components treated as critical and housed in a secure area",
+    "In-cabinet control program performs integrity checks (checksum, CRC or equivalent)"
+   ],
+   "condition": "Parts of the PUI System are on or inside the gaming device; PUI system used with advanced content (e.g. secondary wagering games), per the section 4.1 note"
+  },
+  {
+   "id": "GLI-28:4.1.2",
+   "text_sha256": "8b9f52a329d2bef8ae8dcb82ea72cb00a3b08822db9a719669ad9233b37f3618",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test detection of: PUI software failure, Game Window video/touch disruption, peripheral firmware version change, other critical malfunction",
+    "Unrecoverable error: either electrically removes itself and restores base game display/touch, or locks the device with tower light or alarm pending attendant"
+   ],
+   "condition": "PUI System has a hardware component inside the gaming device cabinet; PUI system used with advanced content (e.g. secondary wagering games), per the section 4.1 note"
+  }
+ ]
+}

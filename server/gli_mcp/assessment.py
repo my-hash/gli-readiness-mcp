@@ -72,11 +72,48 @@ SCOPE_RULES = [
      "standard": "GLI-18", "basis": ["GLI-18:1.1.1", "GLI-18:1.3.3"]},
     {"component": "card_shuffler", "label": "Card shuffler or dealer shoe",
      "standard": "GLI-29", "basis": ["GLI-29:1.3.1"]},
+    {"component": "progressive_jackpot", "label": "Progressive jackpot (external jackpot controller or multi-site system)",
+     "standard": "GLI-12", "basis": ["GLI-12:1.3.1"]},
+    {"component": "monitoring_system", "label": "Casino monitoring and control system or validation system",
+     "standard": "GLI-13", "basis": ["GLI-13:1.3.1"]},
+    {"component": "finite_ticket_system", "label": "Finite scratch ticket or pull-tab system",
+     "standard": "GLI-14", "basis": ["GLI-14:1.1.1", "GLI-14:1.3.3"]},
+    {"component": "bingo_keno", "label": "Electronic bingo or keno system",
+     "standard": "GLI-15", "basis": ["GLI-15:1.1.1", "GLI-15:1.3.3"]},
+    {"component": "bonusing_system", "label": "Casino bonusing system (bonus host system and devices)",
+     "standard": "GLI-17", "basis": ["GLI-17:1.1.1", "GLI-17:1.3.3"]},
+    {"component": "kiosk", "label": "Kiosk",
+     "standard": "GLI-20", "basis": ["GLI-20:1.4.1"]},
+    {"component": "client_server", "label": "Client-server game system (server based or server supported)",
+     "standard": "GLI-21", "basis": ["GLI-21:1.5.1"]},
+    {"component": "electronic_table_game", "label": "Electronic table game system with no live dealer",
+     "standard": "GLI-24", "basis": ["GLI-24:1.4.1"]},
+    {"component": "dealer_table_game", "label": "Dealer controlled electronic table game (live dealer)",
+     "standard": "GLI-25", "basis": ["GLI-25:1.4.1"]},
+    {"component": "wireless", "label": "Device or system operated over a wireless network (supplementary standard)",
+     "standard": "GLI-26", "basis": ["GLI-26:1.4.1"]},
+    {"component": "player_user_interface", "label": "Player user interface (system window) on gaming devices",
+     "standard": "GLI-28", "basis": ["GLI-28:1.1.1", "GLI-28:1.2.6"]},
+    {"component": "raffle_system", "label": "Electronic raffle system",
+     "standard": "GLI-31", "basis": ["GLI-31:1.3.1"]},
+    {"component": "live_gaming_studio", "label": "Live gaming studio (live dealer games offered remotely)",
+     "standard": "GLI-LGS", "basis": ["GLI-LGS:1.1"]},
+    {"component": "vendor_ancillary", "label": "Vendor integrating a business or ancillary application into a gaming production environment",
+     "standard": "GLI-GSF-3", "basis": ["GLI-GSF-3:1.1", "GLI-GSF-3:1.2"]},
+    {"component": "change_management_program", "label": "Change management program for continuous delivery (guide)",
+     "standard": "GLI-CMP", "basis": ["GLI-CMP:1.1"]},
+    {"component": "gli_submission", "label": "Preparing a submission of equipment to GLI for testing",
+     "standard": "GLI-CSR", "basis": ["GLI-CSR:1.1.1"]},
 ]
+# Clauses that point to the GLI Gaming Security Framework (GSF-1 is then suggested)
 GSF_ONLINE_BASIS = {
     "interactive_gaming": ["GLI-19:1.3.3", "GLI-19:B.2.1"],
     "event_wagering": ["GLI-33:1.3.3", "GLI-33:B.2.1"],
     "cashless": ["GLI-16:1.3.3"],
+    "progressive_jackpot": ["GLI-12:1.3.3"],
+    "monitoring_system": ["GLI-13:1.3.3"],
+    "live_gaming_studio": ["GLI-LGS:2.3"],
+    "vendor_ancillary": ["GLI-GSF-3:1.1"],
 }
 
 
@@ -95,8 +132,12 @@ def suggest_scope(cat: Catalogue, components: list[str], online: bool | None, ma
         suggestions.append({"standard": std, "title": cat.standards[std].title,
                             "version": cat.standards[std].version, "reason": reason, "basis": list(basis)})
 
+    not_loaded = []
     for rule in SCOPE_RULES:
         if rule["component"] in components:
+            if rule["standard"] not in cat.standards:
+                not_loaded.append(rule["standard"])
+                continue
             add(rule["standard"], rule["label"], rule["basis"])
     gsf_basis = [b for c in components for b in GSF_ONLINE_BASIS.get(c, [])]
     if gsf_basis or online is not None:
@@ -126,6 +167,7 @@ def suggest_scope(cat: Catalogue, components: list[str], online: bool | None, ma
         "standards": suggestions,
         "gsf_gig": gig_note,
         "unknown_components": unknown,
+        "standards_not_loaded": not_loaded,
         "known_components": {r["component"]: r["label"] for r in SCOPE_RULES},
         "not_covered": "Jurisdictional MICS are not part of the GLI scope: use list_mics and build_regulator_package.",
     }

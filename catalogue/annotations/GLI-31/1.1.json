@@ -1,0 +1,1187 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-31",
+ "version": "1.1",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-31:1.1.1",
+   "text_sha256": "2a7921d8d49b510cd9e6c6966168f762ea6baad46e2840878bc4d4f73629ca1c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:1.1.2",
+   "text_sha256": "00a0b9c7713203ef3545c2d47833bfdd56cd94f32c07e46dbeb935f980fa41f2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:1.2.1",
+   "text_sha256": "868348acac0373bc3f7db6d2b26b76c8c87e5526a6e37d1c8f720ec400bc98e2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:1.2.2",
+   "text_sha256": "a2a12ace6d4e284bfcccc6e8d5d2f9ed09741ed9a562695711e436556e15e463",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:1.3.1",
+   "text_sha256": "0eeee92728a17782b1cfea03069c76bed7817fe534b9ba7f139a0d5bd1dfe809",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definitions: electronic raffle system, draw number, bearer ticket, validation number, counterfoil (barrel ticket), Raffle Sales Unit (RSU)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:1.4.1",
+   "text_sha256": "ef106c0bd9528aee8366894a36809bae9878a8b3ab5d7615c7c55e18e949f855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Certification via lab testing with RSUs and, where the regulator requires, on-site testing after install (e.g. event simulations, load tests, venue controls review)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.1.1",
+   "text_sha256": "80b67521fee97c17eb0b159022a3f67235aaf6a9b6694ec275d9534c1bbbc354",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Sales facility and accounting tools tracking all bearer ticket sales",
+    "Evidence wired and wireless RSUs transmit all sales to the system",
+    "Support for manual or electronic winner selection"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.2.1",
+   "text_sha256": "1eef788d3ac0a0273ba25905d1a6ae46e6fc9083cfea7e2f96a6c8fc0afb676c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configurable prize limit/cap per raffle drawing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.2.2",
+   "text_sha256": "0f37e226e8c776263c7078cd6f7ab4d58cedf289da0147cbff55f6b22966a19d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configurable ticket purchase time window per raffle drawing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.2.3",
+   "text_sha256": "f02b920e344845e2042233be4e2b1f7cc4a60246b40bb5bacf48a14ce5de4642",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing integrity-affecting raffle parameters are locked once the raffle starts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.3.1",
+   "text_sha256": "d5ba5a99afe75680673dc5bf5a7189a48e05acdd588300f15b43edc0fc7b59b0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample bearer ticket with organization name, event ID/location, unique draw number(s), issue date/time in 24 hour format, RSU ID, value, unique validation number or barcode, and license number if applicable",
+    "Evidence tickets from different raffles in a series are distinguishable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.3.2",
+   "text_sha256": "631d46d2fad044217a9033ab8be6f2860176c84ed424a613013d459938360b3b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Validation number generation algorithm description showing unpredictability",
+    "Evidence of no duplicate validation numbers within the raffle in progress"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.3.3",
+   "text_sha256": "acc05967320920e96b4b1ba9d8c4fae5fd48a3b215e673968477071b7ad86a46",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Voided ticket and draw numbers flagged; draw numbers and validation number recorded",
+    "Test that voided draw numbers cannot be resold or reissued in that raffle"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.3.4",
+   "text_sha256": "7fdc61778f703d9e9a7673c0ba5a714e078df2dc18554d702404a6f962f0b4ac",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample tickets showing any extra content (ads, logos, coupons) does not obscure the required ticket fields of section 2.3.1"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.4.1",
+   "text_sha256": "608742f80d0a033ff14ade1cbd9b393e84eeb453ac25445ea873147507ab1076",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "A printed or electronic counterfoil per purchased draw number, one draw number each, with fields matching the bearer ticket (event, draw number, date/time, value, validation number)",
+    "For manual draws: counterfoils of uniform size, shape and weight",
+    "Printed counterfoils may be omitted when an electronic RNG draws the winner"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.4.2",
+   "text_sha256": "0b700ecb0a05d5716e8d3419198efb90ad28317cd5f83778984db3ef8a949063",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Supervised access control (e.g. password) on counterfoil reprint",
+    "Reprinted counterfoils flagged as reprints in the system"
+   ],
+   "condition": "Applies where the system supports reprinting counterfoils"
+  },
+  {
+   "id": "GLI-31:2.5.1",
+   "text_sha256": "604a3bd19960b6cb696262a029ab92d75168b4cf15a19703e6168b92e6a1a551",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Participant-facing prize display in local currency using a regulator-accepted calculation, showing current prize progression"
+   ],
+   "condition": "Applies to systems that support a raffle prize display viewed by participants"
+  },
+  {
+   "id": "GLI-31:2.5.2",
+   "text_sha256": "23852abe48b569837e34483e721469edc3b18ca8f1e853605c1c96e233f04ae7",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Permissive: multiple raffle awards may be shown in alternation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.6.1",
+   "text_sha256": "2da35d5119945833523290d93e83913a3708f6f468708bc13c7784ed2ceb0569",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Drawing schedule/manner set by operator and/or regulator",
+    "Evidence the draw occurs only after raffle close and reconciliation of all sales and voids"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.6.2",
+   "text_sha256": "125c899e29517a3e5b3c48ca99e1b31b847f77b1c6dba2c0f559c0b65c4004f7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Operator-controlled sales close; test that no sales occur afterwards",
+    "RSU display confirming all sales uploaded; RSU reset/closed after verification and not re-enabled for the current raffle"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.6.3",
+   "text_sha256": "b55c442a6128cacd88b411e70d0476cb624b1c3ce9e5c773910de77fe8870e74",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Voided tickets excluded from prizes",
+    "Void reconciliation function",
+    "Event manager acknowledgement recorded before a winning number can be entered for validation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.6.4",
+   "text_sha256": "1e6d5bdb181c1be50e5b3a2f125b4c7cea2ead2e0d9214f619fee7e5635d9eaa",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Approved draw procedure (manual, electronic or other) selecting a random winner from all sold tickets",
+    "Verification of each drawn counterfoil as sold and valid, repeated for each advertised prize"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.6.5",
+   "text_sha256": "26cbdb35b0bf31f1ef7b5fd9e4858b8827bfdb2a31d1e6fe4f10f6c7241497d3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Procedure making results official once verified and presented to participants",
+    "Winning draw shown on all participant-facing displays"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.7.1",
+   "text_sha256": "9e69282f7ec27454d57a4867151b5a4d0d0bd55ea66fc5533d8976beeefcd5c1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Payout only after validation of the presented bearer ticket by an authorized agent",
+    "System verification of winning draw numbers via manual entry or barcode scanner",
+    "Documentation procedure for wins exceeding any jurisdictional limit"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:2.8.1",
+   "text_sha256": "04e6a175af0bfae467a4727783529227494c72f5dd9a8bcb28ad054ca3107f3f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample reports per draw: raffle drawing report, exception report, bearer tickets report, sales by RSU, voided draw number report, RSU event log, RSU corruption log, with the listed fields"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.1.1",
+   "text_sha256": "815113b040f712e18416e5a418e5067e8fa0f4656f90706a060f95f5b84ca6c6",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of supported sales channels (attendant-operated RSU, player-operated RSU where the regulator allows)",
+    "Evidence each paid purchase results in issued bearer ticket(s)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.2.1",
+   "text_sha256": "5d4771419c60e718129175b713a5d3cc8f26be5ed2778ea23b7548a4f604a192",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RSU generates and prints bearer tickets with unique draw numbers",
+    "Test of no duplicate draw numbers within an event and exactly one counterfoil per draw number",
+    "Bearer ticket serves as transaction receipt"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.2.2",
+   "text_sha256": "fd5389e787cd84560bedf2ec680de7eaf6494a73184310a83383a83c4550ed32",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure logon required for raffle sales software",
+    "Test that RSU configuration cannot be changed without an authorized secure logon"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.2.3",
+   "text_sha256": "74be57db023e79e55c1fb661757c7574564b6e8877d556b14d9918568ca0dd05",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Touch screen calibration accuracy test and manufacturer's recommended maintenance period"
+   ],
+   "condition": "Applies where the RSU uses a touch screen"
+  },
+  {
+   "id": "GLI-31:3.2.4",
+   "text_sha256": "f31f8cc0df8ddf042ff8b20c9ff503cba43895184a55c586c49bd6aeaf0a3d16",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "All buttons/touch/click points labelled in place and/or in the help menu",
+    "Evidence of no undocumented functions on the RSU interface"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.2.5",
+   "text_sha256": "b843ca2abd2a0e73a4d27046320ac932b03c7285eb447280de7a60501a06a369",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RSU communicates only with authorized system components",
+    "System uniquely identifies and authorizes each RSU used for a raffle"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.2.6",
+   "text_sha256": "2fa7b1196b8f286df568e44cbfca3aed9d387fd7062d306700b3cba3cdc90952",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence wireless RSUs communicate with the system only via authorized access points"
+   ],
+   "condition": "Applies to wireless Raffle Sales Units"
+  },
+  {
+   "id": "GLI-31:3.3.1",
+   "text_sha256": "54afde30f93e2b5fc806a57720c86ee87473f992af4da8a7a112aea304ed8337",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Printed bearer tickets include the section 2.3.1 information",
+    "RSU sends ticket data only when printer memory has room",
+    "Barcode format supported and printed at a resolution a reader can validate, if barcodes are used"
+   ],
+   "condition": "Applies if the RSU connects to a printer used to produce bearer tickets"
+  },
+  {
+   "id": "GLI-31:3.3.2",
+   "text_sha256": "02727b4b557af5021bc42071e54cbf58c54abab14d56887000e1b8f65e611580",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Printer detects and indicates low battery, paper out/low and disconnection (disconnection may be detected on print attempt)",
+    "If reprints are supported: reprinted tickets clearly marked as reprints"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.4.1",
+   "text_sha256": "a0094319ecc943060e6790cb8d44a58f4498f7f57f29dd734902dbf2819c2eae",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Critical memory design storing tickets sold (draw and validation numbers) while offline and RSU configuration data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.4.2",
+   "text_sha256": "17f0abb38dc5b07ea3aa2eb3d2f6c72bfc61e5deea647f7794e56c21ea1019f8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Critical memory integrity method (signatures, checksums, multiple copies, time stamps or validity codes)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.4.3",
+   "text_sha256": "bda17cc26f9ec216297749d04af14e3c44f1698a0d6c7f3d8ea868ff43b92b5e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Comprehensive critical memory check at startup with highly accurate failure detection"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.4.4",
+   "text_sha256": "3745d0efbf37572ae2dd308cf2ef6265ddb1f066ac0c28c55107465597e7969a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that unrecoverable critical memory corruption raises an error and the RSU stops functioning"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.4.5",
+   "text_sha256": "94c505992d7b7dc16c6b496317bf37f7da8c37825826eba4d41cefd9cbcbc62f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "RSU backup/archive capability and a demonstrated recovery of critical data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.5.1",
+   "text_sha256": "7785b409df38aed2cb420afee4f49a04650e8f09daa71e5778f33ee86698280c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Software name and revision identification on the RSU (e.g. via display)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.5.2",
+   "text_sha256": "23c5278b95f3f85f2663f71f8e167abce257dff192a12e2d13cd9a37eee740e4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Program corruption detection that halts RSU operation until corrected; verification mechanism for lab review"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.5.3",
+   "text_sha256": "42595d28d9a4c4462d1efbba6f913884cc68185d4b2f63ebf7faf11c1aded235",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Authentication of updated software on the RSU before it executes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:3.6.1",
+   "text_sha256": "add3ed9a309f340968d06e1f966fad4e3a893bd6aff909163f4c75e08e059ec0",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Independent integrity check method for integrity-affecting RSU software (third-party device or removable media), evaluated by the test lab",
+    "If the authentication program is within the RSU software: written approval from the regulatory body before submission"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.1.1",
+   "text_sha256": "1c4b7f6fb2f4175ad7c5a279844311c4d9a9dc6aa94fef00fd691e4137c730ac",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence the winning number selection is random (e.g. approved RNG)",
+    "Scope: the RNG rules in this chapter apply only where an RNG is used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.1",
+   "text_sha256": "8d7db3b29b1b6e87188c14f7f21970e243ed89104994b220276272df02ec0816",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RNG on a Program Storage Device secured on the logic board",
+    "Drawing numbers stored and output as the winning number",
+    "Statistical test evidence of independence, intended distribution and unpredictability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.2",
+   "text_sha256": "170a7e9a8c8f3f2359be225fcd14e230d0eb6ea4a4fedcfae003f50388f72912",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab may apply recognized statistical tests (chi-square, poker, runs, Poisson, etc.) at a 99% confidence level, chosen case by case"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.3",
+   "text_sha256": "1828d8e90bae17ef126bcd1287bcbece90af3b8e0694f97ea6f72016b4aa1870",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Analysis showing RNG period with the implementation keeps all valid sold numbers selectable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.4",
+   "text_sha256": "8d4320b9dcd6c220730ea3e7b636e7b34a63bf442195545fe86d49e5f90152ed",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Analysis showing the RNG raw value range gives adequate precision for scaling and mapping"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.5",
+   "text_sha256": "f9653b95e9ce9f8a434d40749e0fd709d874f4eaf935a86d07299746046abdb4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence of background cycling between drawings at an untimeable, itself-random rate",
+    "Description of any interrupt periods where cycling is suspended, kept minimal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.2.6",
+   "text_sha256": "808d31f621ebd96326523a1278174e28c52f6b74ba2490f6c7ac98e3f2763b29",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Seeding design: secure seed values, first seed from an uncontrolled event, random change after every draw",
+    "If no random seed: evidence selection will not synchronize",
+    "Minimal re-seeding; after interrupted cycling, next seed derived from the last RNG value"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.3.1",
+   "text_sha256": "2b1526274282bac411377a33aa35fc5331148fe6e39ca7feadbddea179f474c7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Scaling method description showing linear, unbiased mapping with equally probable reduced-range values",
+    "Statistical test results on scaled outcomes; discard-and-redraw handling if used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.4.1",
+   "text_sha256": "01491309974edd88eb10215f307e393bea0a559e7467632ff4c5525c9f0c19f2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence winners are drawn only from sold tickets for the current drawing, all valid sold numbers available each drawing",
+    "Separate pools per award/drawing with separate buy-ins; drawn numbers used immediately per raffle rules"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:4.4.2",
+   "text_sha256": "851f929dd706093e20587d89dbf5e6deccb646da71c97be0b01a44ac0b41c309",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol design protecting the RNG and selection process from influence by connected equipment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.1.1",
+   "text_sha256": "4998fef2497526ead6c9dbfa241a92cba28fef6fc708ac88bfc3fa22ae3ca94d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: servers may be local or remote over a WAN where the regulator allows"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.1",
+   "text_sha256": "8891e27d19b779c00239cadf924e72e0608e62bed4f29a8a63e45eb861362c8f",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Server location with physical protection against tampering and unauthorized access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.2",
+   "text_sha256": "1e074d6ad6f314cebe3a9c166ebb8032d81b8b466fae20733f4cf3557cf13231",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logical access control (passwords, biometrics or agreed method)",
+    "Secure storage of credentials",
+    "Multiple security access levels/roles"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.3",
+   "text_sha256": "fe51cf99b8aeaad720794469ece257671fc4939e5c6a95b0c8cd047e4627f54b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logical protection of raffle data against alteration/tampering",
+    "Evidence errors do not auto-clear data and data persists without power and through part replacement"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.4",
+   "text_sha256": "c684b62673e0681acad14c85d37e97f33f9e9c23180a62dc2e6137f282fc3fbe",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Supervised access control for changes to accounting, reporting or event data",
+    "Change log: element, before/after values, date/time and user login"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.5",
+   "text_sha256": "454fbe6e7d4fbaa4c03a00791a6f7427d59d5fcac7e3478bd06406e7c9a60243",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence operators cannot program the server or run ad hoc database modification (e.g. SQL); administrator maintenance limited to resident authorized statements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.2.6",
+   "text_sha256": "4af875991bde875f4537679ca0865fee04b1e604c10bd09f8833dc5660e55553",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Full documentation of the copy protection method for lab verification, or individual verifiability of the enforcing component (text cites section 5.7.1)"
+   ],
+   "condition": "Applies if copy protection is implemented on servers or RSUs"
+  },
+  {
+   "id": "GLI-31:5.2.7",
+   "text_sha256": "1e4b8674e6c95e3f3f27c7533a9bbc1c986201ec39ac7d2a8f3ffa1fb31db06d",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "UPS sized for graceful shutdown with no data loss on power failure, or inclusion of the server in a network-wide UPS"
+   ],
+   "condition": "Applies where the server is a stand-alone application (or relies on network-wide UPS)"
+  },
+  {
+   "id": "GLI-31:5.3.1",
+   "text_sha256": "dfa8457224a2680b808793c9f75af2e6f19da22d6a33299993c0f96be0503ae4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "System clock with current date/time in 24 hour format used for event, sales and draw time stamps and reports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.3.2",
+   "text_sha256": "6c29817ab86f7f19f8b34ddb8b4d6161e361e2ca1f44804ab5bcec37d603eddf",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Clock synchronization facility across all system components"
+   ],
+   "condition": "Applies if multiple clocks are supported"
+  },
+  {
+   "id": "GLI-31:5.4.1",
+   "text_sha256": "7e981418399f516e3513363183a22add9edb1e86af97f627950098d15ead4517",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Master list of authorized RSUs with unique ID or hardware identifier (e.g. MAC), operator ID, and tickets issued for sale if applicable",
+    "Controls on accuracy if values are read from the RSU"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.4.2",
+   "text_sha256": "d84aaa27f85b482e96ee567186b8ffb690d2c651f07a49f812fcc5e05197c1b0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configurable RSU validation interval (periodic validation recommended)",
+    "Remote disable of an RSU after the threshold of failed validation attempts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.5.1",
+   "text_sha256": "867430096cfe754ed508cf57cfd55cf84810fc61cd5995322265ddc2f8153b62",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Counterfoil printer detects and indicates out of paper, paper low (attendant alert), memory error, failure and disconnection"
+   ],
+   "condition": "Applies where printed counterfoils are in use"
+  },
+  {
+   "id": "GLI-31:5.5.2",
+   "text_sha256": "86e4dd7f8060b95a7482231ae230e552aa2d556be52124ca8b8ecf0ab99bff48",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test of manually disabling/removing a printer during an active draw without affecting other printers or pending print jobs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.6.1",
+   "text_sha256": "25620cf5992da59d2d7b3201a1310be5138be1219b1c33000f592573c3b963e4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Significant event log covering RSU/component connection changes, critical memory corruption, counterfoil printer errors, communication failures, buffer full, program/authentication errors, firewall log full and remote access where supported, plus regulator-specified events"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.6.2",
+   "text_sha256": "2e82531ac9e526ac8525d5a1db521212e65372fd99c68d1b0e5e38e1a5b81f8e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Storage of all significant events",
+    "Interrogation program searching by date/time range, component ID and event identifier"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.7.1",
+   "text_sha256": "b62771bc9857b49b63063a63d17203c8da33cc3cde32425661c2d912fb4118e1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Redundancy design so a single component failure does not stop the raffle",
+    "Error-checking nonvolatile storage and redundant database media with no critical data loss",
+    "Backup and restore support"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.7.2",
+   "text_sha256": "91e5b8a104397b9729ce9c47c3df6fd927fd5443555644dcbd3330724945ec17",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Recovery test reloading from the last viable backup, restoring significant events, accounting, reporting and site data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:5.8.1",
+   "text_sha256": "baf538cb80a120f237a985bef451c7703c6a7cdc1061f956daaeb55542a40930",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "System-level display of Program ID and version for components/modules",
+    "Independent integrity check method (third-party device or removable media) approved by the test lab",
+    "If the authentication program is in the system software: written approval from the test lab before submission"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.1.1",
+   "text_sha256": "27ae25459d4691e3a6dfc328041d0e1de8aade217bc4602727784cf4ac50825b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: communication requirements cover 802.11(x) wireless, Bluetooth, IR and cellular, and also apply across public or third-party networks where allowed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.1.2",
+   "text_sha256": "2417f2f6fe765d67e5d66e655ef50bf46ada841c4310e5e3d39e54c85d433c40",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Mutual authentication between each component and the server",
+    "Protocols with error detection/recovery and protection against eavesdropping and tampering",
+    "Encryption with variable keys for raffle-critical data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.1.3",
+   "text_sha256": "fea7dc837a340f118fb3e7aa20b06cae59ac950db292e9bf05d9444a4ca7b33e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Authorized-user check for components",
+    "Enroll/un-enroll and enable/disable functions; only enrolled and enabled components participate",
+    "Default component state un-enrolled and disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.1.4",
+   "text_sha256": "1cc29ac53c1ef57f8812b5a3b4b059371fc684ea1ca5501f48b5e5fa57ebbfff",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RSU logs offline sales and deactivates on buffer limit",
+    "Re-authentication on reconnection and upload of all offline sales",
+    "Critical memory integrity preserved through communication loss"
+   ],
+   "condition": "Applies where RSUs are allowed by the regulator to sell during loss of communication"
+  },
+  {
+   "id": "GLI-31:6.2.1",
+   "text_sha256": "68ee18cca6572170a49a720b71d9dcda608a47ab597b01a13028a0611a09d8ad",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network diagram showing all communications (including remote access and redundant paths) pass through an approved application-level firewall with no bypass path"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.2.2",
+   "text_sha256": "558d0012518e5b71cd15f57cedb8ae135d0f5d1d3cd1c256b967d0ee383be5c4",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Firewall audit log of configuration changes, connection attempts, and source/destination IP, port and MAC",
+    "Test that a full audit log disables communications and raises a significant event"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.3.1",
+   "text_sha256": "15ee2df598874ff5ee68156e8589cf9ebbaf3e0f6231140ebca8da49f24772b1",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Regulator authorization and ability to disable remote access",
+    "Remote connections restricted by firewall/system settings; no unauthorized user administration, database or OS access",
+    "Immediate detection of remote access where an electronic RNG is used"
+   ],
+   "condition": "Applies where remote access is authorized by the regulatory body"
+  },
+  {
+   "id": "GLI-31:6.3.2",
+   "text_sha256": "9af657060d3c54b37894fa113ed6a8140d352e0022cfbae6d68f281ee531c1f7",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Automatic remote access log: logon name, connection time/date, duration and activity including areas accessed and changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-31:6.4.1",
+   "text_sha256": "2f135b42b6a182f4713124a01eba3da84142f9a5e2a91554de8f5fc3f84cd761",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "WAN secured from intrusion/interference/eavesdropping (e.g. VPN, encryption)",
+    "Communications protocol specification provided to the lab; only documented functions used"
+   ],
+   "condition": "Applies where WAN communications are used, as allowed by the regulatory body"
+  },
+  {
+   "id": "GLI-31:6.5.1",
+   "text_sha256": "2bef17eb23eed887cef0ab3d213b3bf2705238f3c91486182b9b9da91d280f6b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (recommended): segregated raffle network, hidden SSID, MAC address filtering and device registration for wireless solutions; independent IT security review suggested"
+   ],
+   "condition": null
+  }
+ ]
+}

@@ -33,13 +33,17 @@ def f(rid, status="appears_addressed", refs=None, note="checked", fix=None):
 
 
 # ---------------------------------------------------------------- catalogue
-ANNOTATED = {"GLI-11", "GLI-16", "GLI-18", "GLI-19", "GLI-29", "GLI-33", "GLI-GSF-1", "GLI-GSF-2", "GLI-GSF-4", "GLI-GSF-5"}
+ANNOTATED = {"GLI-11", "GLI-12", "GLI-13", "GLI-14", "GLI-15", "GLI-16", "GLI-17", "GLI-18", "GLI-19", "GLI-20", "GLI-21",
+             "GLI-24", "GLI-25", "GLI-26", "GLI-28", "GLI-29", "GLI-31", "GLI-33", "GLI-LGS", "GLI-CMP", "GLI-CSR",
+             "GLI-GSF-1", "GLI-GSF-2", "GLI-GSF-3", "GLI-GSF-4", "GLI-GSF-5"}
+REFERENCE_ONLY = ("GLI-PC-", "GLI-WI-", "GLI-FM-")  # GLI policies: reference only, no notes
 
 
 def test_catalogue_loads_everything_and_no_stale_notes():
     annotated = [r for r in CAT.records.values() if r["standard"] in ANNOTATED]
-    assert len(annotated) == 1608
-    assert len(CAT.annotations) == 1608
+    assert len(annotated) == 2641
+    assert len(CAT.annotations) == 2641
+    assert not [i for i in CAT.annotations if i.startswith(REFERENCE_ONLY)]
     assert all(r["id"] in CAT.annotations for r in annotated)
     assert not [a for a in CAT.annotations.values() if a["stale"]]
 
@@ -243,9 +247,11 @@ def test_clause_changed_is_flagged():
 
 # --------------------------------------------------------------------- scope
 def test_scope_suggestions_cite_real_clauses():
-    s = A.suggest_scope(CAT, ["interactive_gaming", "event_wagering", "gaming_device", "cashless",
-                              "promotional_system", "card_shuffler"], None, "GIG1")
-    assert s["suggestion_only"]
+    comps = [r["component"] for r in A.SCOPE_RULES]
+    s = A.suggest_scope(CAT, comps, None, "GIG1")
+    assert s["suggestion_only"] and not s["unknown_components"]
+    assert {r["standard"] for r in A.SCOPE_RULES if r["standard"] in CAT.standards} <= {x["standard"] for x in s["standards"]}
+    assert not any(x["standard"].startswith(("GLI-PC-", "GLI-WI-", "GLI-FM-")) for x in s["standards"])
     for std in s["standards"]:
         assert std["basis"], std["standard"]
         for b in std["basis"]:

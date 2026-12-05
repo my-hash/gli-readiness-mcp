@@ -1,0 +1,1582 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-14",
+ "version": "2.2",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-14:1.1.1",
+   "text_sha256": "f0806767db6cd88d78e0d0bd5e731d1edb9d7ea3c155b4f910c5c0e7a6623c81",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: describes finite (electronic pull-tab / scratch ticket) systems where the Central System selects tickets from a Game Set"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.1.2",
+   "text_sha256": "ac0f6a5cabc363f3688593aedea3c6e9a542d47c0ba262e0c524d5b0ba09fb77",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Plan for laboratory testing of the system with Player Terminals assembled",
+    "Plan for on-site certification of communications and set-up before implementation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.2.1",
+   "text_sha256": "370387d67283589323e023d882f3dd9ef2935cb3de4904e74311d5d093c4a13c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.3.1",
+   "text_sha256": "1fe8870c1bb3d933f3293e806bafb9e7dd0d9bb2d945169bc7c8867ed6bc397a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.3.2",
+   "text_sha256": "64dfd360a2254a81758eff3961cf3a148677dfcfe999a76fab8de77ec1bcb416",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.3.3",
+   "text_sha256": "d52173e37c83590fd6b1052f550dfe6378468c2ad133ec95601d89fc974238f1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Finite System requirements for certification when interfaced to Player Terminals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.4.1",
+   "text_sha256": "ae9551e9db353c37d5072cc374d565e531a44a6fbf5ea7a97fe37aa14d549c08",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "See also GLI-11, GLI-12, GLI-13, GLI-16, GLI-17, GLI-18, GLI-21 and jurisdictional internal control procedures as listed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:1.5.1",
+   "text_sha256": "7e2fec19a15a89724bd6234db2864e5e6c58b287961bb00da221ff98ad2af138",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definitions: Central System, Electronic Ticket, Game Set, Game Subset, Game Outcome, Player Terminal, Thin Client"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.1.1",
+   "text_sha256": "0ee309e0fc56533ae86aa618b27061250360de3d21163f93dfe9e77d4d8fc43e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Test that terminals only allow purchase and play of Electronic Tickets",
+    "Screenshots/artwork showing available games, rules, award units and any changing award values",
+    "Test of result display after play and supported prize payout methods",
+    "Paytable information reviewable by the 'reasonable player' standard"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.1.2",
+   "text_sha256": "3dd142ad5147916417733370c650cf3d8ce46d7da655e6bef99936fd6bd0093b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence that monetary transactions between terminal and host are secured (card plus PIN or other protected means)",
+    "Description of transfer options presented to the patron and confirmation by keypad/touchscreen",
+    "Confirmation that no bank/credit card account access is involved"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.1.3",
+   "text_sha256": "694b89c1688a49f01f434c24264228a369a187d4fe5b485820261b30be5ddcd4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that CASHOUT is honoured at any time except during the listed states (game play, audit/test mode, door open, meter incrementing, blocking error)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.1",
+   "text_sha256": "c133b484d88470dcb55da85609f646821e5845f5a62482ffb66dd491c7460e57",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Evidence the Player Terminal meets GLI-11 machine requirements and applicable GLI-21 client terminal requirements as referenced",
+    "Design evidence that no terminal hardware determines outcomes or affects ticket order from the Central System"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.2",
+   "text_sha256": "66d3b16431aaf4e81886bdfb6a90e8626552f1aedc11680c2259a3f841cd6a5d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of all Finite System component connections and the secure protocol used on each",
+    "Evidence of DES or equivalent encryption with secure seeds/algorithms"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.3",
+   "text_sha256": "b0e766e43efa6d031c53c3ead0249bf5528e39ff7f7424cce39be227a7595530",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Test that the terminal cannot run stand-alone for non-permitted games",
+    "Evidence of NV backup memory in a secure compartment holding meters, last 10 play recall and listed error conditions",
+    "Interior power switch location; documentation of all hardware switches/jumpers, housed in the logic compartment if they affect configuration or payout",
+    "If critical memory is held on a server: evidence it meets GLI-21 critical memory requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.4",
+   "text_sha256": "0fd5f79ca666249962424707905b50902a1f7675556038118255481fbdf6ea7d",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that forced entry leaves physical evidence or raises an error code displayed, sent to the Central System and inhibiting play until cleared"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.5",
+   "text_sha256": "d87e174908a1c9c80fa09b21b79b6415bf6fe7241d0bf3b503673cc1d54a873c",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Cabinet inspection showing power/data cables routable out of public reach",
+    "Security-related wiring into the logic area securely fastened"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.6",
+   "text_sha256": "5c3b8cee3083b0b37444fe63b1f53da0660c9ccd302c6e50b3acf97bb73c8131",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Tamper-evident exterior badge showing manufacturer, unique serial number, model number and date of manufacture"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.2.7",
+   "text_sha256": "b99abf1dcbe5958d6e483426ba1b154bba77dcbe1a8661cf37e89343c8478d46",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test report for supply voltage surges/dips of ±20% showing no adverse effect other than reset",
+    "Test showing return to previous state (or completed game state) with no data loss after reset"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.3.1",
+   "text_sha256": "e91448b0e8eef383b91420ff7b427fcb1b2ff44c63a1850aef39a90f2740ac2f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the diverter routes coins to hopper or drop box per hopper-full detector state",
+    "Test diverter change within ten (10) games of detector change without jams; hopper-less terminals always divert to drop"
+   ],
+   "condition": "Player Terminal accepts coins or tokens"
+  },
+  {
+   "id": "GLI-14:2.3.2",
+   "text_sha256": "2da30dc9ff4e0b144cc14a28fb4d616e2dc74135b939c959d530a60a5eb474c4",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Separate drop box in its own locked compartment",
+    "Method to monitor the drop box area (notification to the Central System preferred)"
+   ],
+   "condition": "Player Terminal is equipped to accept coins or tokens"
+  },
+  {
+   "id": "GLI-14:2.4.1",
+   "text_sha256": "9338dbcf5ffb963b701ceff550926577d1996a9e8161932da95d2cc3da34d738",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Locked, tamper-evident external doors with access sensors reporting openings by alarm and/or on-screen display",
+    "Test that play ceases on any external door open and sensor cannot be defeated without evidence",
+    "Door-open electronic log with date/time stamp"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.4.2",
+   "text_sha256": "b04ca277556532a1588fc81185bbebc41a19a6bc9b2b90e5cffb073bf2f09b55",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Separate locked, monitored logic compartment keyed differently from the front door",
+    "Inventory showing CPUs, integrity-relevant program storage, communication controller and NV backup housed in logic area(s)",
+    "Logic door open log with date/time stamp"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.5.1",
+   "text_sha256": "f5bd92c38f4a54d52e4414a2711459faeeaf7c1e0f2670b5cb97025b3d66b981",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Coin/token and currency compartments locked separately from the main cabinet (hopper payout coins excepted)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.5.2",
+   "text_sha256": "81e420e62c5ac5df3ed6d54a56256056332151b75d885035b1c3cd97e44becea",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Separate key locks and sensors for currency door open/close and stacker removal",
+    "Evidence that two (2) levels of locks protect currency removal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.6.1",
+   "text_sha256": "a504ecbcec827796e172e138ae6e23b0ca921d2a0db5f6efe6d34e920de1384b",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test of valid/invalid coin acceptance and credit meter update",
+    "Tests for anti-cheat (slugging, stringing, rapid/piggy-backed coins) and direction/speed detection with error shown at least thirty (30) seconds or until cleared",
+    "Test that the listed acceptor error conditions are detected and acted upon by software"
+   ],
+   "condition": "Player Terminal uses a coin/token acceptor"
+  },
+  {
+   "id": "GLI-14:2.6.2",
+   "text_sha256": "6047f16e4af23d790d8d290bc27c44af8f172c835c79453fbfa2badf6bced19f",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Test that only valid bills/vouchers/coupons are accepted and credits register only after 'irrevocably stacked'",
+    "Test that acceptance is disabled outside the play-enabled state (with the stated wagering-on-events exception)",
+    "Test of listed bill validator error conditions with lock-up requiring attendant",
+    "Counterfeit detection and anti-stringing evidence"
+   ],
+   "condition": "Player Terminal has a paper currency acceptance device"
+  },
+  {
+   "id": "GLI-14:2.6.3",
+   "text_sha256": "42f265fff0ad0094dd6e47a821f37f191cc588e29099dc205ad083253cedde9b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation showing bi-directional bill validator communication"
+   ],
+   "condition": "Player Terminal uses a bill validator"
+  },
+  {
+   "id": "GLI-14:2.6.5",
+   "text_sha256": "5feda31787712a37441715f175a515b4d435cf189795e0816e175c20dfca0f38",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence that field access is limited to the listed permitted adjustments (note selection, certified software change, approved maintenance, orientation)",
+    "Tolerance adjustment secured (lock/key, switch or approved method)"
+   ],
+   "condition": "Bill validators are designed to be factory set only"
+  },
+  {
+   "id": "GLI-14:2.6.6",
+   "text_sha256": "69e1de44d0db8d15498eb2b0dfc6a3b365ae3cafc71587659dc1e96c89d606e9",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that full inserted value posts to the credit meter and fractional credits are displayed",
+    "If fractional credits are stored: credit meter in currency or player informed of stored fractional credits",
+    "See also GLI-16 as referenced"
+   ],
+   "condition": "Player Terminal allows tokenization"
+  },
+  {
+   "id": "GLI-14:2.6.7",
+   "text_sha256": "4c18e11772fa26354fa8a956164ca657160ea96253459298821c02d5eaca84ea",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Meter screens showing total value and count of items accepted, per-denomination bill counts, and a separate count for non-bill notes"
+   ],
+   "condition": "Player Terminal contains a bill validator"
+  },
+  {
+   "id": "GLI-14:2.6.8",
+   "text_sha256": "8c07a934a0e73bea1b22d590cb2dba2e06163a88748f0815b2cb99eb297db237",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of the last five (5) accepted items with required information; item type and timestamp if a combined log is used"
+   ],
+   "condition": "Player Terminal uses a bill validator"
+  },
+  {
+   "id": "GLI-14:2.6.9",
+   "text_sha256": "d92debd006a936e3749027eb87bc50e5dfc4ee1081a58625929ec92d790eb88d",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure stacker resistant to forced removal; stacker full detection",
+    "Separate keyed lock for stacker area (separate from main door) and for bill removal"
+   ],
+   "condition": "Player Terminal has a bill validator"
+  },
+  {
+   "id": "GLI-14:2.6.10",
+   "text_sha256": "01eba7ced2695ee7b65c2272d1c54b43960394cd8bfa27271556a511be5bc7b7",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Bill validator in a locked area outside the logic area, with only the insertion area player-accessible"
+   ],
+   "condition": "Player Terminal is equipped with a bill validator"
+  },
+  {
+   "id": "GLI-14:2.7.1",
+   "text_sha256": "ef5487b9bddddde0d14fe6cfb9bcebdbae5b3444c91d45644ac95c356224ee14",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Test that the control program monitors the hopper in all game states",
+    "Tests for light source/foreign object manipulation, electro-static discharge and power loss during payout without abnormal payout"
+   ],
+   "condition": "Coin/token hoppers are used"
+  },
+  {
+   "id": "GLI-14:2.7.2",
+   "text_sha256": "353b5bce151eccf81419302f51e4584a5ba75502f1c985d80126d6b5cef712a3",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Hopper located in a locked area (outside logic area and drop box) requiring opening of a secure external door"
+   ],
+   "condition": "Player Terminal is equipped with a hopper"
+  },
+  {
+   "id": "GLI-14:2.7.3",
+   "text_sha256": "fb9bdc86156f72a954a20a3d03d38262fb999f1b4c996bffd7a8ba0d992bc539",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of hopper empty/time-out, jam, and runaway/extra coin detection and handling"
+   ],
+   "condition": "Player Terminal is equipped with a hopper"
+  },
+  {
+   "id": "GLI-14:2.8.1",
+   "text_sha256": "2044669ad85008d1fcb1ac2397bf9fadb7968bd05dc2fa82bc5c3de09f6b19ec",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Sample printed vouchers and system records showing value, time (24 hour), date, terminal number, validation number (also on leading edge) and barcode",
+    "Retention of a duplicate or the last twenty-five (25) voucher-out records for disputes",
+    "If offline issuance: authentication identifier (hash/secure method of at least 128 bits) on the next line, and masking to last 4 digits in the log",
+    "Otherwise: evidence at most one voucher is printed after communication loss"
+   ],
+   "condition": "Player Terminal has a printer used to make payments"
+  },
+  {
+   "id": "GLI-14:2.8.2",
+   "text_sha256": "48351227048054d43cd611a589b86750dfdcd20a1fb509e6b7ed019db061b2b5",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Printer housed in a locked area requiring a locked external door, outside the logic area and drop box"
+   ],
+   "condition": "Player Terminal is equipped with a printer"
+  },
+  {
+   "id": "GLI-14:2.8.3",
+   "text_sha256": "e9329c59d00d9e2fee2d80370a3bbaaf898acd3f285fecba70632f219af66492",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of out of paper/paper low (attendant alert), jam/failure, and disconnect detection"
+   ],
+   "condition": "Player Terminal has a printer"
+  },
+  {
+   "id": "GLI-14:2.9.1",
+   "text_sha256": "baedab6e3db5289ffa6c01673875b44841c19fc005a7fb1b5b5c43bf6e123ba8",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the card reader meets applicable GLI-16 requirements as referenced, plus this section"
+   ],
+   "condition": "Card readers are used"
+  },
+  {
+   "id": "GLI-14:2.9.2",
+   "text_sha256": "56e47f774366ba8140354971e8ae160c43ba5997cc569d0e966034bf731c875e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of last twenty-five (25) transactions received and transmitted (or a single 100-event log if promotional/bonusing also enabled)",
+    "Displayed fields: type, value, time/date, account or transaction number"
+   ],
+   "condition": "Player Terminal supports cashless transactions"
+  },
+  {
+   "id": "GLI-14:2.9.3",
+   "text_sha256": "b94114b15f52758e99e89bd064129bd8a4a199e739060900cb7b517cd1b3379a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test that GLI-11 mandatory meters are not directly impacted by cashless transactions",
+    "Clearly labelled meters for credits downloaded from and uploaded to the Central System"
+   ],
+   "condition": "Cashless devices and cashless host systems"
+  },
+  {
+   "id": "GLI-14:2.9.4",
+   "text_sha256": "bc8a81dd491113ce8542eb2d4cd56ccfe0e167c2ce78e8af60ceb4fca3628f75",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing confirmation/denial of each cashless transaction with type and value (time/date and account/transaction number if printed)",
+    "Descriptive reason message for denied transactions"
+   ],
+   "condition": "Cashless transactions are supported"
+  },
+  {
+   "id": "GLI-14:2.9.5",
+   "text_sha256": "9a705d094c108a05cecd80ef406ba8f59c231a7b913eba51b7c241d850780d72",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of host card reader messages for invalid PIN/player ID and unknown account",
+    "Test that a failed transfer to host with no other payout medium results in hand-pay lockup/tilt"
+   ],
+   "condition": "Cashless transactions are supported"
+  },
+  {
+   "id": "GLI-14:2.9.6",
+   "text_sha256": "2fcb0c54cb63867abc4eaaa4f88556da00192c2e5dce93189c399890772a643a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that a transfer exceeding terminal-configured limits is processed only with clear patron notification of the reduced amount"
+   ],
+   "condition": "A cashless transaction would exceed terminal-configured limits"
+  },
+  {
+   "id": "GLI-14:2.10.1",
+   "text_sha256": "97fb13e403342f6e40e4b72885e5435ef3e78fca164f63090ddd8dfe45ab28df",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Touchscreen calibration accuracy evidence over the manufacturer's maintenance period",
+    "Evidence of no hidden/undocumented touch points affecting play",
+    "Guidance (should): re-calibration possible with only the main door opened"
+   ],
+   "condition": "Player Terminal has a video monitor/touchscreen"
+  },
+  {
+   "id": "GLI-14:2.11.1",
+   "text_sha256": "ebcae3840401faf804c4334311022919af4e9c61fbe1d4d10566e0571f91a536",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the terminal software meets GLI-11 software requirements as referenced (excluding the mechanical RNG section)",
+    "Code evidence that the terminal does not determine Electronic Ticket outcomes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.2",
+   "text_sha256": "8bd3bc527f5dc8894f7bfed6f79582cf90d067ad15ec9bd09ad71e8e7ccdb78e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that a certified NV clear resets all intended critical memory to defaults; accuracy of any partial clear"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.3",
+   "text_sha256": "375e20019d08e8c0cef56b7dd811c882a87a52b0b0d4cdc255169ce6f242aac3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the default display after NV reset and on entering play is not the advertised top award (base game)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.4",
+   "text_sha256": "5aabe99f1145b827afb965903c3bd9aae1b38952d86182468a0d5ccc7f155acb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test that settings obstructing accounting meters cannot change without NV clear",
+    "Denomination change only via logic area access or regulator-controllable secure method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.5",
+   "text_sha256": "5eb031dfd173b729829e47c9dec418792f8b02d12ed127e331480809321a94c8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "List of data held in critical memory (meters, credits, configuration, last ten (10) games, software state, paytable)",
+    "Description of the error-detection methodology (signatures, checksums, copies, etc.)",
+    "Guidance: log of last 100 significant events recommended"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.6",
+   "text_sha256": "41384942983bd9bb4a93a75f361e2998bc85fe82ca898748d2d71df819a4dd23",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence comprehensive critical memory checks run after game initiation and before outcome display",
+    "Test that unrecoverable corruption causes an error needing a full NV clear by an authorized person"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.11.7",
+   "text_sha256": "70906c1cc8e2f3ec978f1743ad863ed9c5cec333268a0d28505d903a155376b4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Non-critical NV memory (e.g. video, sound) need not be validated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.12.1",
+   "text_sha256": "d21e0e0b6586b08160d63fdf3ea8b003a4db0da8e7dea579ca7f7382ae592fd3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Program storage devices in a locked logic compartment and labelled with software ID/revision (or shown via attendant menu)",
+    "Test of self-validation on each processor reset and first use",
+    "Optical media non-rewriteable with session closed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.13.1",
+   "text_sha256": "3437a71eb64d33c99384da2938b7f8bb769f016aa3d4f05d360b9eec0139912e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "EPROM: checksum at minimum (CRC of at least 16-bit recommended)",
+    "Non-EPROM: hash with at least 128 bits digest on any access, blocking unauthorized/corrupt elements; failed authentication error requiring operator intervention",
+    "Alterable media: unused-area/structure check and log of the last ten (10) program modifications with required fields"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.13.2",
+   "text_sha256": "37d129339d127ac2746f03893e490739d8750cf9b9b189de82ca783310eef8af",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Labels on non-modifiable program storage identifying software and revision"
+   ],
+   "condition": "Program storage devices cannot be modified while installed during normal operation"
+  },
+  {
+   "id": "GLI-14:2.13.3",
+   "text_sha256": "2298c36c2c0f9bcff488a9d8332acf0d8742eeda9a009c77c63b1d1062947364",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description of the independent integrity check method (third-party device, interface port or removable media)",
+    "Written test-lab approval if the authentication program is embedded in game software"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.1",
+   "text_sha256": "99f5f79a2563061f68c939dafa823fee746bfd25a27697730dc07a99aa16136e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that the credit meter shows all available credits/cash except on informational screens"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.2",
+   "text_sha256": "6d380772b127c6cf5e640448cab458fc6f584249784bbc5a7bafcf25cef2e6f8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that truncated fractional credits (Residual Credit) are made available when the truncated balance is zero"
+   ],
+   "condition": "Currency amount is not an even multiple of the tokenization factor or credits are fractional"
+  },
+  {
+   "id": "GLI-14:2.14.3",
+   "text_sha256": "d64f166bed009617e1e8cd1d92125eff7eee05b024abb8801be260c5b96a3d79",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that all prizes are added to the credit meter, except handpays or merchandise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.4",
+   "text_sha256": "789ae53e2be51229f11272c04fada29716486580cf8088a7cd33fcb2a69acd3b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that progressive awards added to the credit meter use currency format, whole-credit increments, or correct non-misleading conversion",
+    "See also GLI-12 as referenced"
+   ],
+   "condition": "Progressive awards are added to the credit meter"
+  },
+  {
+   "id": "GLI-14:2.14.5",
+   "text_sha256": "4b7cc21a82cb657452a47d1faab38d01bcb3300dc610759d0dc0036f324514a0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that cashout amounts move from the credit meter to a collect meter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.6",
+   "text_sha256": "7530d111c3ec066d1e44b5c6bec1dfe778dc77e93bcc0fa99cdbe3255fd831d4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence that software meter access is restricted to authorized persons via a secure means, on demand"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.7",
+   "text_sha256": "5bb2e6f9d5d94cddc2e79615a540406e3d365f0e9054db00b807616529092d8e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Meter screens listing every required accounting and occurrence meter with clear labels",
+    "Test of meter digit lengths (accounting 10, occurrence 8) and rollover; retention through power loss",
+    "Per-paytable coin in for weighted average theoretical payback; per wager category where payback differs by more than 4 percent"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.8",
+   "text_sha256": "81611e1a1e803091c1696c1c58d707d0dacbe7b55c5c723bc926d799e5afdab8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Per-game Credits Bet and Credits Won meters; test that a lost gamble records the initial win amount"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:2.14.9",
+   "text_sha256": "8916ce70c3fc6e8952b53cbcf92366452ef86b66af61b60559db49d5fec8e0bb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Meters for amount wagered and won per gamble feature type, incrementing on each conclusion",
+    "If no gamble accounting: ability to disable the feature"
+   ],
+   "condition": "Double-up or gamble feature is offered"
+  },
+  {
+   "id": "GLI-14:2.15.1",
+   "text_sha256": "bbcc61a7e6afb153099791581c7624db847b3206b09bd4d67e2fe732bce7e958",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Tests of residual credit removal play metering (coin in/out, cancelled credit) and win/loss handling",
+    "Return of at least seventy-five percent (75%) or jurisdictional value; exit option; not confusable with gamble",
+    "Last game recall shows or allows derivation of the removal play result"
+   ],
+   "condition": "Manufacturer provides a residual credit removal feature"
+  },
+  {
+   "id": "GLI-14:3.1.1",
+   "text_sha256": "1ee35c81e5fdd2d5f632ebba0a9b5ee8c8e6438877142a28fdcd713c45c5c1f3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Architecture description showing the Central System dedicated primarily to Electronic Ticket functions and operationally independent of terminals",
+    "Evidence of report generation capability; GLI-21 requirements if applicable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.2",
+   "text_sha256": "547d3aeca0efdf4ccc4177a458f576e69a2f4b7ed048bc978d2f58cd29a307c9",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that other functions (progressives, cashless, bonusing, promotions) do not affect Finite Game outcomes",
+    "Compliance evidence for each enabled feature's standard"
+   ],
+   "condition": "Finite System allows other functions"
+  },
+  {
+   "id": "GLI-14:3.1.3",
+   "text_sha256": "7aa737942adf2290a94eaf5c12cd3400928cd1ef35b18734786d9e6c2bf0824c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the Game Set randomization meets the GLI-11 RNG section as referenced (excluding mechanical-based RNG games)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.4",
+   "text_sha256": "0d734630f265f43904d21460f5fffc0c4ce94849a981f7bdd8fff3cdaea38220",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game Set samples showing finite size, single purchase price, unique serial number and per-ticket outcome/prize level",
+    "Equal-size Game Subsets with unique serial numbers, if used"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.5",
+   "text_sha256": "b76cd757a13ed2dcfba4ae68fa1886cd6813fcb09c8ead08c6f29d52365b63ca",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Electronic view and printed report of pre-commencement Game Set data (serial, description, ticket counts, subsets, payout percentage, prize distribution, price)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.6",
+   "text_sha256": "4dbe2528c69ea63900a381683f6c9f6c2ab5b9ae790e7442cf9f1f010166ebae",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that tickets/outcomes are dispensed on request without replacement and not reused until replenishment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.7",
+   "text_sha256": "354e5dde089a5522c531a407ecff0c028f79edf2fd6ba81736dd05d8744ed7db",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Electronic view and printed report of completed Game Set data (serials, name, sold/unsold, completion time, final payout percentage, price)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.8",
+   "text_sha256": "e9a36aff4c74c425f47c8104d03058a7be9dfc4d6e534b3e08959c1daddeb05b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Test that any audit of an in-play Game Set/Subset causes its termination",
+    "Procedure showing Game Set details revealed only after termination"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.1.9",
+   "text_sha256": "c016bd745c4b1bff7f6e3e826b8969b6b6d0ed1a8ea02ad9f1ff27db2e4a6dfd",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Sample Game Set definition file containing all listed fields (ID, type, version, manufacturer, game name, paytable ID, price, subset definitions, prize index/frequency)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.1",
+   "text_sha256": "b2afc95b5a5f41686804a025f796081c050dbc7b861b334daf94d07eaf6a0fc4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Locked secure enclosure for Central System computers with regulator-controlled keys"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.2",
+   "text_sha256": "791a5c4c1334d0b207e8dd91f6fc6683215d9ff7bf6bc3574534995924543184",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Physical and electronic controls protecting Game Sets from alteration or unauthorized access",
+    "Test of Game Set termination when unopened ticket information is accessed or at regulator discretion"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.3",
+   "text_sha256": "cdf6d45b63cc55c10d4d51ce440d3427a986571ee1a2b02720c2fbfb70c90595",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Supervised access controls for altering accounting/event data",
+    "Automated audit log of financial data changes (element, before/after values, time/date, user login)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.4",
+   "text_sha256": "4cf82e6c90749c8b3687e38293b20299a890c21190a505c503f5f6b4b9959b0a",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Real-time mirrored storage of Game Sets and duplicates of transmitted Game Sets",
+    "Duplicates stored in a secure enclosure on site",
+    "Redundant, error-checking non-volatile storage so no single failure loses data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.5",
+   "text_sha256": "c578262381eb863caa7e5b1331ce30bfd79b2fe6e8d7b2a1df6115ea9deab4f1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented and tested procedure to reload from last viable backup after catastrophic failure",
+    "Guidance: backup content (significant events, accounting, auditing, site information) recommended"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.6",
+   "text_sha256": "3435d2878ed8150d31aed6b990bd403f10937ced9471138cb224ed04550046c6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence of DES or equivalent encryption with changeable seeds/algorithms between Central System components and interface",
+    "Error detection and correction on all data communications",
+    "Error log of power reset/failure and communication loss, archived for at least 90 days",
+    "Access controls preventing undocumented alteration of accounting/event data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.7",
+   "text_sha256": "0d1f35b78abf29d864589c4ce3dcf29cc5b6dd42f16cebbc418536127de1f808",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Password protection of programs and important data files; user permission enforcement",
+    "Passwords/PINs stored encrypted and non-reversible",
+    "User listing with privilege levels; PIN length of at least six (6) ASCII characters"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.8",
+   "text_sha256": "e4cf201ae4180976ad8973f9f3cc92be0784e81424e3cf7445a2d3f953341e84",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Two (2) level sign-on (PIN plus personal password), each at least six (6) characters; non-alphabetic character recommended in password"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.9",
+   "text_sha256": "f180efd9d12f0e06ad849399a3a62930a17b2a7452d1841450d4836eec339dd1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Role/access level configuration",
+    "Evidence of unique user accounts and no shared accounts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.10",
+   "text_sha256": "00e9eba2a6ff9f99888208f6b87c8d6782eafc15d681debe26be3b95c073f48d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documentation of which access levels allow concurrent sign-ons and restrictions",
+    "Controls against data corruption from multiple system-management log-ons, or a procedural control document if inadequate"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.2.11",
+   "text_sha256": "3fb16a2999295288bafb43532b3fb1d95810e614076d35f136827056620ac04b",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Protocol evidence that erroneous data/signals cannot affect linked components",
+    "Dedicated protected connections between Central Systems with no transmission of restricted Game Set details"
+   ],
+   "condition": "Central System components are networked or Central Systems share information"
+  },
+  {
+   "id": "GLI-14:3.3.1",
+   "text_sha256": "bf3459f91b3e9714bbad34291109fa9e9a325a76ba254f7e05a513a2852c876f",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Evidence an Electronic Accounting System provides reporting and does not interfere with gaming outcomes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.3.2",
+   "text_sha256": "51c7b79ec742267f787877ef1fdd59e026a354a6964ab431906660f53aa7344b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Daily and monthly per-terminal revenue reports",
+    "In-play Game Set reports that do not reveal remaining tickets/prizes; completed Game Set reports",
+    "Reports for prizes above the tax reporting threshold; liability reports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.4.1",
+   "text_sha256": "829c65aad43dee9ac492501148790c2544a9d70d6ad4c945c67fe24b38bea49d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Central System may record verification data and run security checks if it does not affect game integrity"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.4.2",
+   "text_sha256": "59c73c76aa983dd618ebbbee2b83eff5b481c4992b7febf1b4d1e495c826c9cb",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of Program ID and Version for Central System modules by secure means",
+    "Independent integrity check method approved by the test laboratory; written approval if embedded"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.5.1",
+   "text_sha256": "50d70f8782451e4689dca159cd6cb7a110e11064476cf4a4e43d75e17b1057dd",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "RNG statistical test results: chi-square, runs, correlation and serial correlation at the 99 percent confidence level"
+   ],
+   "condition": "Random number generation is used in connection with the Central System"
+  },
+  {
+   "id": "GLI-14:3.6.1",
+   "text_sha256": "4e5c79325bcf0b2d527f6035e04f62c0273392e8496fc8d24b17be58d6b9f951",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Regulator-approved encryption on communications initiating terminal pay commands",
+    "Approved error detection/correction scheme",
+    "Error log of power reset/failure and communication loss, archived for at least 90 days"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.6.2",
+   "text_sha256": "461bb443a4fcdb400b5dec3aa744ddddce6a43477aab37cc7ef08b505fcaf409",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Key size inventory: symmetric keys at least 112 bits, public keys at least 1024 bits"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.6.3",
+   "text_sha256": "8ba911a8330146c6da27c422561d497c4071c542d76fd4d935c4871ee1eab653",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented secure key change method that does not rely solely on the current key set (e.g. public key techniques)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.6.4",
+   "text_sha256": "2136f9cf1889cce8df68ae21589d9f1352c6fe848c96857030e27be956309b7b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence that encryption keys are stored encrypted"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.6.5",
+   "text_sha256": "2eb8f781778cf628811afd1f021d7f949cdf8c8e56de81659ca2df0af6d016be",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing listed significant events (power, hand pay with amount, door openings, bill validator and printer errors) reach and are stored by the Central System"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.6.6",
+   "text_sha256": "d8d3b2f170a6592c932f5ab460ee7a1be1ce4c8c72535fffed3562d3b3b561fc",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of timely notification of communication loss (interface/terminal) and memory corruption events (generic code allowed)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.7.1",
+   "text_sha256": "98ff3c74109ef9d8e8dc4177795cc13b5203146adbfee3aa9730b9dd304d01fc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Background: ticket/voucher validation systems may be integrated or separate (TITO or ticket-out only)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.7.2",
+   "text_sha256": "db5d2ba0b598e76eff2d57ef5c2eccea68bf8828495c5907a335bcabd3dd9b30",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence voucher printing is only enabled when linked to an approved validation/Central System",
+    "Validation information delivered via a secure protocol"
+   ],
+   "condition": "Ticket/voucher printer is used to redeem credits or winnings"
+  },
+  {
+   "id": "GLI-14:3.7.3",
+   "text_sha256": "43eca600e7ede86e1c4c37d2274b626ea409483b2b5173ffb62c85b7c861c752",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Sample vouchers showing all listed fields (site, terminal, date/time, amount in words and numbers, sequence and validation numbers, barcode, type, expiry)",
+    "If offline issuance: authentication identifier of at least 128 bits on the next line; otherwise at most one voucher after communication loss"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.7.4",
+   "text_sha256": "3b3d02305fed332c8a1ccc7a98f199c08722d78d81f538fa7238d4c97dfdeb3a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Database record samples showing validation number, print time, type, value, status, expiry and issuing terminal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.7.5",
+   "text_sha256": "f0ae1e28701f76e3ae166dd3aadc12097977d52d5a86dc213ae196ffb7daba68",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that loss of SMIB-database link stops voucher printing/issuance or storage",
+    "If seeded: at most 1 offline voucher, sent immediately on reconnection"
+   ],
+   "condition": "Validation system communicates via an SMIB"
+  },
+  {
+   "id": "GLI-14:3.7.6",
+   "text_sha256": "369b665a5545fdaff297a12a63720053565ccbc1666c68f9ac5a1f4d3ec045ec",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence stored validation data is unalterable and the database is encrypted or password-protected",
+    "Test that devices cannot clear ticket data before transfer to the database",
+    "Guidance: non-alterable user audit trail"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.8.1",
+   "text_sha256": "e386a1f6d40325430efdcdf09cecede9fd582c3545d13fe3f59930917bb85cea",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Background: vouchers may be issued by terminal printer, automatically for partial credits, or at cashier if supported"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.8.2",
+   "text_sha256": "a96a6719709a13d71e2a741958e988c48103f63dfe98327eb36ffb2a05df24d7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that offline vouchers do not exceed the ticket-out log capacity",
+    "Test re-seeding only after outstanding offline data is sent, and after power cycle/main door exit",
+    "Seed/key never displayed; validation numbers masked to last 4 digits"
+   ],
+   "condition": "Player Terminal supports offline voucher issuance"
+  },
+  {
+   "id": "GLI-14:3.8.3",
+   "text_sha256": "c9156614415e0bf19dce6b2a07042d4c81c73123741d2f0d2674433e98605705",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that no credits are issued before ticket/voucher validity is confirmed"
+   ],
+   "condition": "Ticket/vouchers are redeemed at participating Player Terminals online"
+  },
+  {
+   "id": "GLI-14:3.8.4",
+   "text_sha256": "3300d5d8e8f2a2203218f55895bc5a448f0f89b3ea97b11219466f17fe7589a9",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Permissive: offline redemption may be an internal control at the issuing terminal with manual handpay"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-14:3.9.1",
+   "text_sha256": "c79fa09e70b00f4db398514eb58dc4c57b07f3e21f3cde5c7392c8f8163e429d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample issuance, redemption, liability, transaction detail and cashier reports reconciled with validated/redeemed vouchers"
+   ],
+   "condition": null
+  }
+ ]
+}
