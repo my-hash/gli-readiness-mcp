@@ -106,9 +106,25 @@ for pg, l in lines:
     m = SECT.match(l)
     if m and new_section_ok(m.group(1)):
         seen_sect.add(m.group(1))
-        section = {"id": m.group(1), "title": sections[m.group(1)]}; cur = None; continue
+        # the body heading wins where it names a different section from the table of contents (GLI's TOC is
+        # occasionally out of order, e.g. Composite Submission Requirements 2.8 to 2.10)
+        t = sections[m.group(1)] if norm(m.group(2)) == norm(sections[m.group(1)]) or norm(sections[m.group(1)]).startswith(norm(m.group(2))) else m.group(2)
+        section = {"id": m.group(1), "title": t}; cur = None; continue
     if cur is not None:
         cur["_lines"].append(l)
+    elif l.strip() and section and norm(section["title"]).endswith(norm(l)) and not any(
+            r.get("kind") == "section" and r["clause"] == section["id"] for r in records):
+        continue  # second line of a wrapped section heading
+    elif l.strip() and section and not any(r["clause"].startswith(section["id"] + ".") for r in records if r.get("kind") != "section"):
+        # text under a section heading before its first clause (e.g. an introduction or a General Note):
+        # kept verbatim as a section-text record keyed by the section number
+        cur = next((r for r in records if r.get("kind") == "section" and r["clause"] == section["id"]), None)
+        if cur is not None:
+            cur["_lines"].append(l)
+        else:
+            cur = {"clause": section["id"], "kind": "section", "chapter": chapter, "section": section,
+                   "title": section["title"], "page": pg, "_lines": [l]}
+            records.append(cur)
     elif l.strip():
         preamble.append({"section": section["id"] if section else None, "page": pg, "line": l.strip()})
 
@@ -149,6 +165,8 @@ json.dump({"records": records, "glossary": gl, "unassigned_lines": preamble,
            "toc": {"chapters": chapters, "sections": sections}},
           open(out, "w"), indent=1, ensure_ascii=False)
 secs_found = {r["section"]["id"] for r in records}
+if any(r.get("kind") == "section" for r in records):
+    print(f"  section-text records: {[r['clause'] for r in records if r.get('kind') == 'section']}")
 print(f"{std_id}: {len(records)} clauses, {len(gl)} glossary terms, "
       f"sections {len(secs_found)}/{len(sections)} (missing: {sorted(set(sections)-secs_found)}), "
       f"unassigned lines: {len(preamble)}")

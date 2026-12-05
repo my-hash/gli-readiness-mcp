@@ -4,9 +4,10 @@
 
 This repository does **not** contain the text of any GLI standard or of the CIS Critical Security Controls.
 
-- **GLI standards** (GLI-11, GLI-16, GLI-18, GLI-19, GLI-29, GLI-33 and the GLI Gaming Security Framework
-  modules GSF-1, GSF-2, GSF-4 and GSF-5) are copyright Gaming Laboratories International, LLC, all rights
-  reserved. GLI makes them available free of charge from its website. Download them yourself and build the
+- **GLI standards, GSF modules, guides and policies** (every document listed in
+  [docs/STANDARDS.md](docs/STANDARDS.md)) are copyright Gaming Laboratories International, LLC, all rights
+  reserved. Some of the GLI policies are marked as proprietary GLI documents. GLI publishes its standards free of
+  charge on its website. Obtain every document yourself, under GLI's terms, and build the
   catalogue locally with `scripts/build_catalogue.sh` (see `docs/BUILDING_THE_CATALOGUE.md`).
 - **CIS Critical Security Controls** are copyright the Center for Internet Security, Inc., licensed
   CC BY-NC-ND 4.0. Commercial use needs CIS's permission. Download the guide from CIS yourself.

@@ -33,9 +33,14 @@ def f(rid, status="appears_addressed", refs=None, note="checked", fix=None):
 
 
 # ---------------------------------------------------------------- catalogue
+ANNOTATED = {"GLI-11", "GLI-16", "GLI-18", "GLI-19", "GLI-29", "GLI-33", "GLI-GSF-1", "GLI-GSF-2", "GLI-GSF-4", "GLI-GSF-5"}
+
+
 def test_catalogue_loads_everything_and_no_stale_notes():
-    assert len(CAT.records) == 1608
+    annotated = [r for r in CAT.records.values() if r["standard"] in ANNOTATED]
+    assert len(annotated) == 1608
     assert len(CAT.annotations) == 1608
+    assert all(r["id"] in CAT.annotations for r in annotated)
     assert not [a for a in CAT.annotations.values() if a["stale"]]
 
 

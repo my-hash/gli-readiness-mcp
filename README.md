@@ -25,18 +25,19 @@ gaming operators get ready for a GLI audit. Your AI assistant (for example Claud
 
 ## Standards covered
 
-| Standard | Title | Version |
-| --- | --- | --- |
-| GLI-11 | Gaming Devices | 3.0 |
-| GLI-16 | Cashless Systems and Technologies | 3.0 |
-| GLI-18 | Promotional Systems in Casinos | 2.1 |
-| GLI-19 | Interactive Gaming Systems | 4.0 |
-| GLI-29 | Card Shufflers and Dealer Shoes | 1.0 |
-| GLI-33 | Event Wagering Systems | 2.0 |
-| GLI-GSF-1 | GIS Controls Audit: Common Controls (with CIS Controls v8.1.2) | 1.1 |
-| GLI-GSF-2 | Gaming Technical Security (GTS) Assessment | 1.0 |
-| GLI-GSF-4 | GIS Audit: Landbased Gaming Controls | 1.0 |
-| GLI-GSF-5 | GIS Controls Audit: Online Gaming Controls | 1.0 |
+The build script imports every document below into the catalogue (word for word, checked against the PDF).
+Full list with titles, languages and how each document is read: **[docs/STANDARDS.md](docs/STANDARDS.md)**.
+
+| Group | Documents |
+| --- | --- |
+| GLI technical standards | GLI-11 v3.0, GLI-12 v3.0, GLI-13 v3.0, GLI-14 v2.2, GLI-15 v1.3, GLI-16 v3.0, GLI-17 v1.3, GLI-18 v2.1, GLI-19 v4.0, GLI-20 v2.0, GLI-21 v2.2, GLI-24 v1.3, GLI-25 v1.2, GLI-26 v2.0, GLI-28 v1.0, GLI-29 v1.0, GLI-31 v1.1, GLI-33 v2.0, GLI-LGS v1.0 (Live Gaming Studio Guide) |
+| GLI Gaming Security Framework | GSF-1 v1.1 (with CIS Controls v8.1.2), GSF-2 v1.0, GSF-3 v1.0, GSF-4 v1.0, GSF-5 v1.0 |
+| GLI guides and policies | Change Management Program Guide v1.0, Composite Submission Requirements v2.0, ISO/IEC 27001 Audit Process Policy, Impartiality Policy, Complaints and Appeals Procedure, Certification Mark rules, Candidate Privacy Notice (reference only) |
+| Other | CIS Controls v8.1.2 |
+
+**Interpretation notes** (evidence likely needed, code or process) exist so far for GLI-11, GLI-16, GLI-18, GLI-19,
+GLI-29, GLI-33, GSF-1, GSF-2, GSF-4 and GSF-5. The other documents can be looked up and reviewed against, but their
+checklists have no pre-written notes yet, and `suggest_scope` only suggests from those ten.
 
 **The GLI and CIS text is not in this repository**, because it is copyrighted (see [NOTICE.md](NOTICE.md)). GLI
 publishes its standards free of charge. You download the PDFs, and one script builds the catalogue on your machine.
@@ -45,7 +46,7 @@ publishes its standards free of charge. You download the PDFs, and one script bu
 
 ```bash
 git clone <this repo> gli-readiness-mcp && cd gli-readiness-mcp
-python3 -m pip install -r server/requirements.txt pdfplumber jsonschema   # plus poppler-utils (pdftotext); tesseract for GLI-33
+python3 -m pip install -r server/requirements.txt pdfplumber jsonschema   # plus poppler-utils (pdftotext); tesseract for GLI-20, GLI-33 and Composite Submission Requirements
 
 # 1. Build the catalogue from your own copies of the PDFs
 scripts/build_catalogue.sh ~/Downloads/gli-pdfs  ~/Downloads/CIS_Controls_Guide_v8.1.2.pdf
@@ -90,6 +91,7 @@ regulator PDF (`00-regulator-report.pdf`) and `mics-report.json` (keep it for re
 
 | Document | What it covers |
 | --- | --- |
+| [docs/STANDARDS.md](docs/STANDARDS.md) | Every GLI document the project works with: catalogued now, or held and planned |
 | [docs/USAGE.md](docs/USAGE.md) | Install, connect to Claude Code or Claude Desktop, run a review, re-check, every tool with examples |
 | [docs/BUILDING_THE_CATALOGUE.md](docs/BUILDING_THE_CATALOGUE.md) | Which PDFs to download, building and verifying the catalogue, importing a new GLI revision |
 | [docs/MICS.md](docs/MICS.md) | Loading a jurisdiction's MICS step by step, running a MICS review, third-party documents, outputs and re-checks |

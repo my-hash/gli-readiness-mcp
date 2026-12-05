@@ -118,8 +118,9 @@ def build_server(catalogue: Catalogue | None = None, signer: A.Signer | None = N
     def list_standards() -> dict:
         """List the GLI standards loaded, their versions and dates, and what is not covered."""
         return {
-            "standards": [{"id": s.id, "title": s.title, "version": s.version, "date": s.date,
-                           "date_label": s.date_label, "records": len(s.records), "glossary_terms": len(s.glossary)}
+            "standards": [{"id": s.id, "title": s.title, "family": s.family, "version": s.version, "date": s.date,
+                           "date_label": s.date_label, "records": len(s.records), "glossary_terms": len(s.glossary),
+                           "interpretation_notes": any(rid.split(":", 1)[0] == s.id for rid in cat.annotations)}
                           for s in cat.standards.values()],
             "cis_controls": cat.cis_meta or None,
             "mics_loaded": [d["id"] for d in mics().describe()],

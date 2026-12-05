@@ -21,12 +21,35 @@ ap.add_argument("--title", required=True); ap.add_argument("--version", required
 ap.add_argument("--date", required=True); ap.add_argument("--date-label", required=True)
 ap.add_argument("--revision-history"); ap.add_argument("--force", action="store_true")
 ap.add_argument("--ocr-clause-numbers", action="store_true", help="PDF draws clause numbers as images: OCR them back in (tools/ocr_clause_numbers.py)")
+ap.add_argument("--infer-clause-numbers", action="store_true",
+                help="with --ocr-clause-numbers: where an OCR reading is not the next number in its section, use the "
+                     "next number in the section (each one is listed in extraction.verification.note)")
+ap.add_argument("--parser", choices=["series", "gsf", "reference"],
+                help="series: GLI Standard Series layout (chapters, x.y.z clauses); gsf: GSF-style numbered headings and "
+                     "control tables (also GLI-LGS, GLI-CMP); reference: policies and notices without clause numbers. "
+                     "Default: gsf for GLI-GSF-*, otherwise series.")
+ap.add_argument("--family", choices=["series", "gsf", "guide", "policy"],
+                help="Document family stored in the record set (default from --parser)")
+ap.add_argument("--misprint", action="append", default=[], metavar="PRINTED=CLAUSE",
+                help="series only: a clause number GLI misprinted, e.g. 13.1=1.3.1. The first line that starts with "
+                     "PRINTED is read as CLAUSE. Each correction is recorded in extraction.verification.")
 a = ap.parse_args()
-is_gsf = a.std.startswith("GLI-GSF-")
+parser = a.parser or ("gsf" if a.std.startswith("GLI-GSF-") else "series")
+is_gsf = parser == "gsf"
+FAMILIES = {"series": "GLI Standard Series", "gsf": "GLI Gaming Security Framework", "guide": "GLI Guide",
+            "policy": "GLI Policy"}
+FAMILY = FAMILIES[a.family or {"reference": "policy"}.get(parser, parser)]
 tmp = tempfile.mkdtemp()
 parsed_path = os.path.join(tmp, "parsed.json")
 
-if is_gsf:
+misprints_applied = []
+if parser == "reference":
+    subprocess.run([sys.executable, "-I", os.path.join(HERE, "parse_reference.py"), a.pdf, a.std, parsed_path], check=True)
+    from parse_reference import verify
+    vsrc = a.pdf
+    note = ("Policy or notice without clause numbers: one record per heading, keyed p<page>.<n> by the page and order "
+            "where the heading appears. Words not in records are page header and footer lines.")
+elif is_gsf:
     subprocess.run([sys.executable, "-I", os.path.join(HERE, "parse_gsf.py"), a.pdf, a.std, parsed_path], check=True)
     from verify_gsf import verify
     vsrc = a.pdf
@@ -36,17 +59,37 @@ else:
     ocr_report = None
     if a.ocr_clause_numbers:
         ocr_report = os.path.join(tmp, "ocr.json")
-        subprocess.run([sys.executable, "-I", os.path.join(HERE, "ocr_clause_numbers.py"), a.pdf, layout, ocr_report], check=True)
-        probs = json.load(open(ocr_report))["problems"]
+        subprocess.run([sys.executable, "-I", os.path.join(HERE, "ocr_clause_numbers.py"), a.pdf, layout, ocr_report]
+                       + (["--infer-from-sequence"] if a.infer_clause_numbers else []), check=True)
+        ocr = json.load(open(ocr_report)); probs = ocr["problems"]; inferred = ocr.get("inferred", [])
         if probs and not a.force: sys.exit(f"REFUSED: OCR'd clause numbers need checking: {probs[:5]}")
     else:
         subprocess.run(["pdftotext", "-layout", a.pdf, layout], check=True)
+    if a.misprint:
+        txt = open(layout, encoding="utf-8").read()
+        for mp in a.misprint:
+            printed, fixed = mp.split("=", 1)
+            pat = re.compile(r"^(\s{0,3})%s(?=\s)" % re.escape(printed), re.M)
+            m = pat.search(txt)
+            if not m: sys.exit(f"REFUSED: misprint '{printed}' not found at the start of any line")
+            page = txt.count("\f", 0, m.start()) + 1
+            txt = txt[:m.start()] + m.group(1) + fixed + txt[m.end():]
+            misprints_applied.append({"printed": printed, "read_as": fixed, "pdf_page": page})
+        open(layout, "w", encoding="utf-8").write(txt)
     subprocess.run([sys.executable, "-I", os.path.join(HERE, "parse_gli_v2.py"), layout, a.std, parsed_path], check=True)
     from verify_coverage import verify
     vsrc = layout
     note = "Words not in records are chapter/section heading lines, which are stored in chapter/section titles."
+    if misprints_applied:
+        note += " Clause numbers GLI misprinted were read as the clause they belong to: " + "; ".join(
+            f"'{m['printed']}' on PDF page {m['pdf_page']} read as {m['read_as']}" for m in misprints_applied) + \
+            " (clause text unchanged; the printed number is not counted)."
     if a.ocr_clause_numbers:
         note += " Clause numbers in this PDF are images; they were read by OCR, checked to be sequential within each section, and inserted. They are counted as source words."
+        if inferred:
+            note += (f" {len(inferred)} of them could not be read reliably by OCR and were taken from their position in the "
+                     "section sequence (GLI numbers clauses 1, 2, 3 ... within each section): " + "; ".join(
+                         f"{x['used']} '{x['heading']}' (PDF page {x['pdf_page']}, OCR read '{x['ocr_read']}')" for x in inferred) + ".")
 parsed = json.load(open(parsed_path))
 missing, added, sw, rw = verify(vsrc, parsed)
 if added and not a.force:
@@ -59,12 +102,13 @@ for r in parsed["records"]:
            "kind": r.get("kind", "clause"), "chapter": r.get("chapter"), "section": r.get("section"),
            "group": r.get("group"), "title": r["title"], "text": r["text"], "page": r["page"], "seq": r["seq"],
            "normative": r["normative"], "references": r["references"]}
-    if is_gsf: rec["applies_to_gig"] = r.get("applies_to_gig")
+    if is_gsf and r.get("applies_to_gig") is not None: rec["applies_to_gig"] = r.get("applies_to_gig")
+    elif is_gsf: rec["applies_to_gig"] = None
     records.append(rec)
 doc = {
     "schema_version": "1.0",
     "standard": {"id": a.std, "title": a.title, "version": a.version, "date": a.date, "date_label": a.date_label,
-                 "family": "GLI Gaming Security Framework" if is_gsf else "GLI Standard Series"},
+                 "family": FAMILY},
     "source": {"file": os.path.basename(a.pdf), "sha256": hashlib.sha256(open(a.pdf, "rb").read()).hexdigest(),
                "pages": pages, "revision_history_file": os.path.basename(a.revision_history) if a.revision_history else None},
     "extraction": {"tool": "gli-mcp/tools/import_standard.py", "tool_version": TOOL_VERSION,
@@ -83,8 +127,8 @@ if len(ids) != len(set(ids)):
 
 # ---- diff against the latest catalogued version
 std_dir = os.path.join(CAT, a.std); os.makedirs(std_dir, exist_ok=True)
-vkey = lambda v: tuple(int(x) for x in v.split("."))
-prev = sorted([f[:-5] for f in os.listdir(std_dir) if re.match(r"^\d+\.\d+\.json$", f) and f[:-5] != a.version], key=vkey)
+vkey = lambda v: tuple(int(x) for x in re.split(r"[.-]", v))
+prev = sorted([f[:-5] for f in os.listdir(std_dir) if re.match(r"^(\d+\.\d+|\d{4}-\d{2}-\d{2})\.json$", f) and f[:-5] != a.version], key=vkey)
 diff = None
 if prev:
     old = json.load(open(os.path.join(std_dir, prev[-1] + ".json")))

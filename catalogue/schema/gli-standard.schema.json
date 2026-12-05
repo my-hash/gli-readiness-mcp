@@ -13,12 +13,14 @@
       "required": ["id", "title", "version", "date", "date_label", "family"],
       "additionalProperties": false,
       "properties": {
-        "id": {"type": "string", "pattern": "^GLI-(GSF-)?[0-9]+$"},
+        "id": {"type": "string", "pattern": "^GLI-((GSF-)?[0-9]+|[A-Z]{2,5}|[A-Z]{2}-[A-Z]{2}-[0-9]{3})$",
+               "description": "GLI's designation (GLI-19, GLI-GSF-3, GLI-LGS, GLI-CMP) or, for a GLI policy, GLI- plus its document ID (GLI-PC-PS-003). GLI-CSR (Composite Submission Requirements) is this tool's key: GLI gives that document no short designation."},
         "title": {"type": "string"},
-        "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+$"},
+        "version": {"type": "string", "pattern": "^([0-9]+\\.[0-9]+|[0-9]{4}-[0-9]{2}-[0-9]{2})$",
+                    "description": "GLI's version number; for a GLI policy with no version number, its revision date"},
         "date": {"type": "string", "format": "date"},
-        "date_label": {"enum": ["Release Date", "Revision Date", "Published"]},
-        "family": {"enum": ["GLI Standard Series", "GLI Gaming Security Framework"]}
+        "date_label": {"enum": ["Release Date", "Revision Date", "Published", "Date"]},
+        "family": {"enum": ["GLI Standard Series", "GLI Gaming Security Framework", "GLI Guide", "GLI Policy"]}
       }
     },
     "source": {
@@ -64,7 +66,7 @@
           "standard": {"type": "string"},
           "version": {"type": "string"},
           "ref": {"type": "string", "description": "GLI's own number for this item, e.g. 2.7.2, A.1.3, GIS-1.2.3, CIS-6.3."},
-          "kind": {"enum": ["clause", "section", "control", "control_heading", "definition_table_row"]},
+          "kind": {"enum": ["clause", "section", "control", "control_heading", "definition_table_row", "paragraph"]},
           "chapter": {"type": ["object", "null"], "properties": {"number": {"type": "string"}, "title": {"type": ["string", "null"]}}},
           "section": {"type": ["object", "null"], "properties": {"id": {"type": "string"}, "title": {"type": "string"}}},
           "group": {"type": ["object", "null"], "properties": {"id": {"type": "string"}, "title": {"type": "string"}}},
