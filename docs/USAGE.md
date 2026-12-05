@@ -28,7 +28,7 @@ and every tool in detail.
 
 - Python 3.11 or later (tested on 3.13)
 - `poppler-utils` (`pdftotext`, `pdfinfo`) and the Python packages `pdfplumber` and `jsonschema`, to build the catalogue
-- `tesseract`, only for GLI-33 (its PDF draws clause numbers as images)
+- `tesseract`, for GLI-20, GLI-33 and Composite Submission Requirements (their PDFs draw clause numbers as images)
 - An MCP client: Claude Code or Claude Desktop are described below; any client that can launch a stdio MCP server
   should work
 
@@ -183,6 +183,8 @@ errors with a plain explanation.
 ### Look up
 
 **`list_standards`** (no arguments). Lists the loaded standards, versions, dates, record counts, and what is not covered.
+Each entry also gives the document family (standard, GSF module, guide or policy) and whether interpretation notes
+exist for it. Every document in [STANDARDS.md](STANDARDS.md) is listed once the catalogue is built.
 
 **`search_requirements`**: search by words and filters. Use `get_requirement` for the full text.
 

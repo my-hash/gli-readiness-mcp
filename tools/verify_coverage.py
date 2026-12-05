@@ -6,7 +6,7 @@ def verify(src, d):
   raw = open(src, encoding="utf-8").read()
   lines = raw.replace("\f", "\n").split("\n")
   # body = from first line of the first clause to the glossary heading
-  first = d["records"][0]["clause"]
+  first = next(r["clause"] for r in d["records"] if r.get("kind") != "section")
   start = next(i for i, l in enumerate(lines) if re.match(r"^\s{0,3}%s\s" % re.escape(first), l) and "...." not in l)
   end = next((i for i, l in enumerate(lines) if i > start and re.match(r"^\s*GLOSSARY OF KEY TERMS\s*$", l, re.I)), len(lines))
   std = d["records"][0]["id"].split(":")[0]
@@ -24,7 +24,9 @@ def verify(src, d):
       body.append(l)
   W = lambda s: re.findall(r"[A-Za-z0-9’']+", s)
   srcw = collections.Counter(w for l in body for w in W(l))
-  recw = collections.Counter(w for r in d["records"] for w in W(r["clause"] + " " + r["title"] + " " + r["text"]))
+  # section-text records: their number and title are the (excluded) heading line, so count only the text
+  recw = collections.Counter(w for r in d["records"] for w in W(
+      r["text"] if r.get("kind") == "section" else r["clause"] + " " + r["title"] + " " + r["text"]))
   missing = {w: n - recw[w] for w, n in srcw.items() if n > recw[w]}
   extra = {w: n - srcw[w] for w, n in recw.items() if n > srcw[w]}
 

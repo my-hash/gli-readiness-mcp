@@ -8,7 +8,7 @@ PDFs you download yourself.
 
 - Python 3.10 or later, with `pdfplumber` and `jsonschema` (`pip install pdfplumber jsonschema`)
 - poppler (`pdftotext`, `pdfinfo`): `sudo apt install poppler-utils` or `brew install poppler`
-- tesseract OCR, only for GLI-33 (see below): `sudo apt install tesseract-ocr` or `brew install tesseract`
+- tesseract OCR, for GLI-20, GLI-33 and Composite Submission Requirements (see below): `sudo apt install tesseract-ocr` or `brew install tesseract`
 
 ## 2. Download the PDFs
 
@@ -16,18 +16,42 @@ GLI publishes its standards free of charge on its website (gaminglabs.com, under
 one folder. The build script expects these exact file names, which are the names GLI used at the time of writing.
 If GLI has renamed a file, rename your copy to match, or edit `scripts/build_catalogue.sh`.
 
-| Standard | File | Revision history (optional) |
+| Document | File | Revision history (optional) |
 | --- | --- | --- |
 | GLI-11 v3.0 | `GLI-11-Gaming-Devices-V3-0.pdf` | `GLI-11-V3-0-Revision-History.pdf` |
+| GLI-12 v3.0 | `GLI-12-v3-0-FINAL.pdf` | `GLI-12-v3-0-Revision-History.pdf` |
+| GLI-13 v3.0 | `GLI-13-Monitoring-and-Control-Systems-and-Validation-Systems-v3-0.pdf` | `GLI-13-v3-0-Revision-History.pdf` |
+| GLI-14 v2.2 | `GLI-14-v2-2-Standard.pdf` | `GLI-14-v-2-Revision-History.pdf` |
+| GLI-15 v1.3 | `GLI-15-v1-3.pdf` | `GLI-15-v1-3-Revision-History.pdf` |
 | GLI-16 v3.0 | `GLI-16-Cashless-Systems-and-Technologies-v3-0.pdf` | `GLI-16-v3-0-Revision-History.pdf` |
+| GLI-17 v1.3 | `GLI-17-v1-3-Standard.pdf` | `GLI-17-v1-3-Revision-History.pdf` |
 | GLI-18 v2.1 | `GLI-18-v2-1-Standard.pdf` | `GLI-18-v2-1-Revision-History.pdf` |
 | GLI-19 v4.0 | `GLI-19-v4.0-Standards-for-Interactive-Gaming-Systems.pdf` | `GLI-19_v4-0-Revision-History.pdf` |
+| GLI-20 v2.0 | `GLI-20-Kiosks-v2.0.pdf` | |
+| GLI-21 v2.2 | `GLI-21-v2-2-Standard-Final.pdf` | `GLI-21-v2-2-Revision-History.pdf` |
+| GLI-24 v1.3 | `GLI-24-v1-3-Standard.pdf` | `GLI-24-v1-3-Revision-History.pdf` |
+| GLI-25 v1.2 | `GLI-25-v1-2-Standard.pdf` | `GLI-25-v1-2-Revision-History.pdf` |
+| GLI-26 v2.0 | `GLI-26-Wireless-Systems-Standard-2-0.pdf` | |
+| GLI-28 v1.0 | `GLI-28-Player-User-Interface-Systems-v1-0.pdf` | |
 | GLI-29 v1.0 | `GLI-29-Card-Shufflers-and-Dealer-Shoes-v1-0-Final-2012-07-16.pdf` | |
+| GLI-31 v1.1 | `GLI-31-Electronic-Raffle-Systems-v1-1.pdf` | `GLI-31-Revision-History-v1-1.pdf` |
 | GLI-33 v2.0 | `GLI-33-v2.0-Standards-for-Event-Wagering-Systems.pdf` | `GLI-33-v2-0-Revision-History.pdf` |
 | GLI-GSF-1 v1.1 | `GLI-GSF-1-v1.1-Gaming-Information-Security-GIS-Common-Controls-Audit-FINAL.pdf` | |
 | GLI-GSF-2 v1.0 | `GLI-GSF-2-v1.0-Gaming-Technical-Security-GTS-Assessment-Final.pdf` | |
+| GLI-GSF-3 v1.0 | `GLI-GSF-3-v1.0-Gaming-Information-Security-GIS-Vendors-Audit-FINAL.pdf` | |
 | GLI-GSF-4 v1.0 | `GLI-GSF-4-v1.0-Gaming-Information-Security-GIS-Landbased-Audit-FINAL.pdf` | |
 | GLI-GSF-5 v1.0 | `GLI-GSF-5-v1.0-Gaming-Information-Security-GIS-Online-Audit-FINAL.pdf` | |
+| GLI-LGS v1.0 | `GLI-LGS-v1.0-Live-Gaming-Studio-Guide.pdf` | `GLI-LGS-v1-0-Revision-History.pdf` |
+| Change Management Program Guide v1.0 (GLI-CMP) | `GLI-Change-Management-Program-Guide-v1.0.pdf` | |
+| Composite Submission Requirements v2.0 (GLI-CSR) | `GLI-Composite-Submission-Requirements-V2.0.pdf` | |
+| ISO/IEC 27001 Audit Process Policy (GLI-PC-PS-003) | `ISO_IEC-27001-Audit-Process-Policy-PC-PS-003.pdf` | |
+| Impartiality Policy (GLI-PC-PS-001) | `Impartiality-Policy-PC-PS-001.pdf` | |
+| Complaint and Appeals Procedure (GLI-WI-PS-008) | `Complaint-and-Appeals-Procedure-WI-PS-008.pdf` | |
+| Rules for use of Certification Mark and Logo (GLI-WI-PS-010) | `Rules-for-use-of-Certification-Mark-and-Logo-Notification-Approval-WI-PS-010.pdf` | |
+| Candidate Privacy Notice (GLI-FM-HR-163) | `GLI-Candidate-Privacy-Notice.pdf` | |
+
+The script stops at the first missing file and names it. To build without a document, comment out its line in
+`scripts/build_catalogue.sh`.
 
 Optional, for GSF-1: the **CIS Controls v8.1.2 guide** from the Center for Internet Security (cisecurity.org).
 GSF-1 lists CIS safeguards by number and title only; with the guide, the catalogue also holds the full safeguard
@@ -61,9 +85,23 @@ catalogue/
 `import_cis.py` reports missing or mismatched safeguards, export the guide to text yourself and pass the `.txt`
 file instead.
 
-**About GLI-33.** This PDF draws its clause numbers as small images, not text. The script imports it with
-`--ocr-clause-numbers`, which uses `tools/ocr_clause_numbers.py` (tesseract) to read the numbers back in. The
-import refuses to save if any number is malformed or out of sequence within its section.
+**About clause numbers drawn as images (GLI-20, GLI-33, Composite Submission Requirements).** These PDFs draw
+their clause numbers as small images, not text. The script imports them with `--ocr-clause-numbers`, which uses
+`tools/ocr_clause_numbers.py` (tesseract) to read the numbers back in. For GLI-33 the import refuses to save if any
+number is malformed or out of sequence within its section. GLI-20 and Composite Submission Requirements also use
+`--infer-clause-numbers`: where OCR cannot read a number, it is taken from the clause's position in its section
+(GLI numbers clauses 1, 2, 3 ... within each section), and every such number is listed in the file's
+`extraction.verification.note`. Composite Submission Requirements uses tiny low-resolution images, so most of its
+numbers come from the sequence: check them against the PDF before you cite one.
+
+**About misprinted clause numbers.** GLI-15 v1.3 prints clause 1.3.1 as "13.1", and GLI-17 v1.3 prints the first
+clause of section 2.4 as "3.4.1". The script passes `--misprint 13.1=1.3.1` and `--misprint 3.4.1=2.4.1`, which
+read them as 1.3.1 and 2.4.1 and record the correction. The clause text is unchanged.
+
+**About the guides and policies.** GLI-LGS and the Change Management Program Guide use the GSF layout and are
+imported with `--parser gsf`. The five policies and notices have no clause or version numbers: `--parser reference`
+(`tools/parse_reference.py`) makes one record per headed paragraph, keyed `p<page>.<n>`, and the file is versioned
+by the document's revision date (for example `catalogue/GLI-PC-PS-003/2026-03-12.json`).
 
 ## 4. Verify
 

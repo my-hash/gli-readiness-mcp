@@ -2,11 +2,18 @@
 pdftotext loses them. This script OCRs only those number images (tesseract) and writes a
 pdftotext -layout file with each number put back in front of its clause heading.
 Every inserted number is reported so it can be checked. Usage:
-  ocr_clause_numbers.py <pdf> <out_layout.txt> <report.json>"""
+  ocr_clause_numbers.py <pdf> <out_layout.txt> <report.json> [--infer-from-sequence]
+--infer-from-sequence: where an OCR reading is not the next number in its section (an unreadable image, or the
+dots lost), use the next number in the section and list it under "inferred" in the report."""
 import json, re, subprocess, sys, tempfile, os
 import pdfplumber
 
-pdf_path, out_path, report_path = sys.argv[1:4]
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+INFER = "--infer-from-sequence" in sys.argv
+pdf_path, out_path, report_path = args[:3]
+SECT_LINE = re.compile(r"^\s*((?:[0-9]+|[A-C])\.[0-9]+)\s+[A-Z]")
+cur_sec, seq = None, {}
+inferred = []
 tmp = tempfile.mkdtemp()
 pdf = pdfplumber.open(pdf_path)
 report, pages_out = [], []
@@ -32,11 +39,28 @@ for i, page in enumerate(pdf.pages):
     for ocr, text in heads:
         target = re.sub(r"\s+", "", text)
         for j in range(pos, len(lines)):
+            sm = SECT_LINE.match(lines[j])
+            if sm and "...." not in lines[j]: cur_sec = sm.group(1)
             if target and re.sub(r"\s+", "", lines[j]).startswith(target[:40]):
+                wm = re.match(r"^((?:[0-9]+|[A-C])\.[0-9]+)\.([0-9]+)$", ocr)
+                if INFER and wm and seq.get(wm.group(1), 0) + 1 == int(wm.group(2)):
+                    cur_sec = wm.group(1); seq[cur_sec] = int(wm.group(2))   # well-formed and in sequence: keep
+                elif INFER and cur_sec:
+                    # GLI numbers clauses 1, 2, 3 ... within each section. Where the OCR reading is not that
+                    # number (unreadable image, or dots lost), use the number the sequence gives and report it.
+                    expected = f"{cur_sec}.{seq.get(cur_sec, 0) + 1}"
+                    if ocr != expected:
+                        inferred.append({"pdf_page": i + 1, "ocr_read": ocr, "used": expected, "heading": text,
+                                         "ocr_digits_match": re.sub(r"\D", "", ocr) == re.sub(r"\D", "", expected)})
+                        ocr = expected
+                    seq[cur_sec] = seq.get(cur_sec, 0) + 1
                 lines[j] = f"{ocr}   {lines[j].strip()}"; pos = j + 1
                 report.append({"pdf_page": i + 1, "number": ocr, "heading": text, "placed": True}); break
         else:
             report.append({"pdf_page": i + 1, "number": ocr, "heading": text, "placed": False})
+    for l in lines[pos:]:  # section headings after the last clause number on the page
+        sm = SECT_LINE.match(l)
+        if sm and "...." not in l: cur_sec = sm.group(1)
     pages_out.append("\n".join(lines))
 open(out_path, "w").write("\f".join(pages_out))
 # sanity: numbers should be well formed and sequential within each section
@@ -48,5 +72,6 @@ for r in report:
     sec, k = n.rsplit(".", 1)
     if prev.get(sec, 0) + 1 != int(k): bad.append({**r, "problem": f"expected {sec}.{prev.get(sec, 0) + 1}"})
     prev[sec] = int(k)
-json.dump({"inserted": report, "problems": bad}, open(report_path, "w"), indent=1, ensure_ascii=False)
-print(f"{len(report)} clause numbers OCR'd; {len(bad)} need checking")
+json.dump({"inserted": report, "problems": bad, "inferred": inferred}, open(report_path, "w"), indent=1, ensure_ascii=False)
+print(f"{len(report)} clause numbers OCR'd; {len(bad)} need checking"
+      + (f"; {len(inferred)} taken from the section sequence instead of the OCR reading" if INFER else ""))
