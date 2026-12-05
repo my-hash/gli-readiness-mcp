@@ -1,0 +1,439 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-CMP",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-CMP:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:1.1",
+   "text_sha256": "0ff2581951c1f6d60c1e254b02cb31007e268bfb172335838890c803979a9b7b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: best-practice guidance for a Change Management Program supporting continuous delivery/agile release under regulatory oversight; states program aims (keep oversight and gaming integrity) rather than an auditable control",
+    "Covers: organization-level CMP policy, operating under the CMP, and minimum procedures/format/archival of CMP information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:1.2",
+   "text_sha256": "0ecb99274178e6dfee8618336ba3c7be4a8dbb41b657593150a15a2da94cdc80",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Background: lists regulator documents (DK, SE, PT, UK, Indiana, Iowa) the guide drew on; check which the local regulator actually applies"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:1.3",
+   "text_sha256": "891869d2de7ce4d7205e52d43204ee26e4515b63f7f7bbce14c09b759cdfe423",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Background: rationale for small, frequent releases in regulated gaming"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2.1",
+   "text_sha256": "e4c770a808ca8268f16a84253a23ca491b56508d6e63af16cad35d0cc1009f2c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Formal certification documentation for every product deployed in each gaming jurisdiction, per that jurisdiction's rules",
+    "Agreed split of this responsibility between licensed operator and technology supplier where they are separate"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2.2",
+   "text_sha256": "928e4d09b5fa91ae885a9f41e7d22c951bbcbe8ee31c41e8f35627261085d6ab",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Annual full certification of each product under the CMP to the rules of all jurisdictions it operates in, with formal documentation from an independent test laboratory with knowledge of the product (unless regulator specifies otherwise)",
+    "Any regulator-granted hardship waiver for extension"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2.3",
+   "text_sha256": "74f6795537d3dd44395a78ce366bfbecefedf48b2666077e0fef8986a66109ca",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Regulator approval of the Change Management policies and procedures before the CMP is deployed",
+    "Annual audit report of the CMP by the independent test laboratory (unless regulator specifies otherwise)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2.4",
+   "text_sha256": "6e799f8b23c214b03c32dd8b7f9a500d819e2d2e3719b7a0056e78967330039c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Quarterly change reports issued to the independent test laboratory for review of risk assessment and change documentation completeness",
+    "Formal lab report noting each quarterly review as complete"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:2.5",
+   "text_sha256": "4d239182848b2a8db3623acf9185fd35c7c888a3dde1224de68a03349d419938",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Annual security audit report covering operating system, network component and hardware changes not covered by the annual software re-baseline (unless regulator specifies otherwise)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:3.1",
+   "text_sha256": "55f5aca9e3b734acf483aae14a2749e452d82deabf8d1a134bd7ffd70302ab63",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Submitted change control documentation covering development through build, source/binary version control, internal testing and sign-off to deployment; coding and testing standards (no raw production data in testing, no test software in production)",
+    "Logical and physical separation of production from development/test (no direct connection when cloud platforms are used); separation of duties in release; operator/supplier delegation where applicable",
+    "Migration procedures allowing only authorized components into production; strategy for failed installs/field issues (release management via outside parties such as app stores, otherwise a tested rollback plan with full backups of prior versions)",
+    "Emergency change policy, documentation update procedures, and named licensed individuals for sign-off before release"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4.1.1",
+   "text_sha256": "ea1656bea7c17c64cd4b799713da78d1eed1ffb9469e93f2eea86fdee6e41e11",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Classification of every platform/product component under the CMP against the four criteria: confidentiality, integrity, availability, accountability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4.1.2",
+   "text_sha256": "008e8ae0accae8667929a689266b980e6a76f1ce75315009ee8c353454b25ec7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Relevance code (1 no, 2 some, 3 substantial relevance) assigned per component for each classification criterion"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4.2",
+   "text_sha256": "eef34c22ec0868bf5cd69814d2666bbd0af040340038bc2e02a0c626bdf3ebbd",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Critical Asset Register of hardware and software components incl. inter-relationships and dependencies",
+    "Per component: name, unique ID, version, type (platform component, DB, VM, hardware), owner, hardware location, and relevance codes for confidentiality, integrity, availability and accountability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:4.3",
+   "text_sha256": "c25d9f566982aa6d87625ef41c1ef3dc0f2a451272a1546ff3e3924efb433fbf",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Maintained report of all critical control program software files with their digital signatures",
+    "Evidence the signature algorithm produces a message digest of at least 128 bits"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5.1.1",
+   "text_sha256": "7facc81b6447ef42095a218ab87da2a4269248ade16f3f884760947ca64767e4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Classification aid: Level 1 (no impact on regulated components); examples include backup components, user add/remove, non-critical DB maintenance, scheduled provider/electrical outages, OS security patches, cosmetic front-end changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5.1.2",
+   "text_sha256": "84e45af192db275917759f442665bcce2ecbca094670fce8dbb4e2c9876ad0c8",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Classification aid: Level 2 (low impact on platform integrity); examples include firewall rule changes, DB maintenance, moving regulated primary backup data, hardware changes, non-benign non-game-logic changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5.1.3",
+   "text_sha256": "5d62d97411581dade94922732ed71c27626d04731f4af4051cdc726ae0426e66",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Classification aid: Level 3 (high impact on regulated components or reporting); examples include wagering/game logic changes, regulatory report or financial reconciliation data, geolocation, PII handling, regulatory requirement updates"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:5.2",
+   "text_sha256": "d20d6502df0b0ff31360194a51ac207e053e39081a3409f59d9ceef614b1f2af",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Change Management Log created and maintained by the platform provider recording every installation/modification",
+    "Per entry: internal approval date/time, component(s) with CAR unique ID and version, reason/nature of change (and hardware location), authorizer, implementer, anticipated release date, change level (1, 2 or 3)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:6.1",
+   "text_sha256": "8da9d22a8ebbdfdf35ad94095c02ed466e0809acfbf2f0dda883f42edff56856",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Advance notice to regulators and the certifying independent test laboratory at least 3 business days before deployment, per jurisdiction",
+    "Records of any regulator/lab request for testing before implementation, or of passive approval where none was received"
+   ],
+   "condition": "For changes classified as Level 2 or Level 3"
+  },
+  {
+   "id": "GLI-CMP:6.1.1",
+   "text_sha256": "cae0d8b5fb4255626e796ef1c73f81bc5483f2091154bee20545f515c489776f",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Good-faith attestation in each deployment notification that the change complies with all laws, rules and regulations in each jurisdiction, based on internal development and testing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:6.1.2",
+   "text_sha256": "18c56f7cf5fad37cc8e6e340dfb90e91299134460d0b2321f155bc1ef67c7059",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Control Program Verification Listing attached to the notification, listing all control components and their latest digital signatures"
+   ],
+   "condition": "When the deployed change affects a critical control program component"
+  },
+  {
+   "id": "GLI-CMP:6.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:6.2.1",
+   "text_sha256": "4ae6429a14abe8e511ac487252d7e9777fe516a9ea681d82baf3db6ed50c8e59",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Formal certification documentation from an independent test laboratory with knowledge of the product, to the rules of all jurisdictions, before deployment"
+   ],
+   "condition": "Where Level 2 or Level 3 changes need certification before deployment"
+  },
+  {
+   "id": "GLI-CMP:6.2.2",
+   "text_sha256": "d44cc6f96def2df52bbec64fcf2b9726597c23cc50449180cc368cf8cdfbd3ca",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "report_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Lab testing of the change completed within 90 days of production introduction",
+    "Agreed reporting channel with each regulator for findings from each testing cycle"
+   ],
+   "condition": "Where Level 2 or Level 3 changes do not need certification before deployment"
+  },
+  {
+   "id": "GLI-CMP:6.2.3",
+   "text_sha256": "931843a62d9f571ce558279bdba22e1c2c705a3de11f9d650a69bd3c616a2be1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Permission, not an obligation: supplier may seek an extension beyond 90 days if hardship is demonstrated; granting is at the regulator's sole discretion"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-CMP:6.3",
+   "text_sha256": "1752eb8d729dd34f369f64c0dc2d2ae9e445762738932ec6f76ffa513ff9ee14",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Emergency change notice to regulators as soon as possible, per any emergency rule regulations",
+    "Notice states why the emergency rule was needed and all known details of the update",
+    "Records supporting the necessity for any regulator analysis"
+   ],
+   "condition": "When Level 2 or Level 3 changes are executed immediately without prior consent to deal with open threats or liabilities"
+  }
+ ]
+}

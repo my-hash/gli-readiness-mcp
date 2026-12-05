@@ -1,0 +1,1296 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-GSF-3",
+ "version": "1.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-GSF-3:1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.1",
+   "text_sha256": "1fbb0bfd83866fb39c898e45806e35ee79ddf15c31ccb389d7e0fc9a2f738220",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: additional GIS Controls for auditing Vendors that integrate business applications or ancillary solutions into a GPE without directly affecting regulated gaming; evaluated as a companion to GLI-GSF-1 (not covered by this tool), optionally with GLI-GSF-2"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.2",
+   "text_sha256": "32b9696d4941d3cb9b5cfa50d872e136acb0927489c40133b03ee53456f19996",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "NOTE: when applying GLI-GSF-1 controls, the Vendor takes the 'Gaming Enterprise' role and the Gaming Enterprise takes the 'Regulatory Body' role"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.3",
+   "text_sha256": "dfa2786c7b7ff1f9a649dc48fc5a8091221dd2bb1b3ae102dd5cd2cfe113c084",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.4",
+   "text_sha256": "93c29c686e4e71cd7cf1dd7a6df5dc5c25877a0f4aca8551461ebd3053397eff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.5",
+   "text_sha256": "58dfcb5dc6c33d99ceca4f7a94847ba3c25df276981b10edd728984322971311",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Clearly defined and documented GIS framework established and upheld by the Vendor"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.6",
+   "text_sha256": "21c95ad7dc9cf88e685a16225fb833aec4d4c0879c24780f41856f5dd95d577d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:1.7",
+   "text_sha256": "5d4ad017167801fb3d41ba32aab9c6e1f223779d8f6fea56a78a98ca57aaf169",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "VGIS Controls Audits performed by an ISF at the GLI-GSF-1 'Audit Frequency' (plus any extra audits for critical GPE changes requested by the Regulatory Body or Gaming Enterprise)",
+    "Audit report meeting GLI-GSF-1 'Audit Reports' requirements",
+    "Remediation plan and risk mitigation plans with actions and schedule, given to the Gaming Enterprise (and ISF if required)",
+    "Evidence ISF individuals meet the GLI-GSF-1 ISF qualifications (unless otherwise specified)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:Appendix",
+   "text_sha256": "8f33c288aef63d55aaa979e592685c81c3253fdac019c95a70300b8bc37186f5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Applies in addition to GLI-GSF-1 Common GIS Controls for GIG1; some gaming-specific GLI-GSF-1 controls may not apply to a Vendor solution"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.1.1",
+   "text_sha256": "2adfff72bd398a8f2313649f808e4cb252e4a9402cbf5101708fa3f7c0855109",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence privacy by design and by default is applied in architecture, development and operation of products/services"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.1.2",
+   "text_sha256": "e4953cbee50825782c5c1ecb1d14368c24ca6d72f0c30a46b33a449edf3098e1",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented privacy impact assessments",
+    "Design documentation showing privacy by design compliance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.1.3",
+   "text_sha256": "a6e6b192d0b51fec4f48bc8532b18bdbefc08470663d11f0c3d4c32a0d35768e",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Product features and documentation supporting the Gaming Enterprise's privacy-law compliance, incl. consent management and data subject rights"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.2.1",
+   "text_sha256": "526b030529db443ace54e5ad468cb85f120351cceef2eeba1d85c49ee6188ec0",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Process and records for disclosing product/service security vulnerabilities to all purchasing Gaming Enterprises"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.2.2",
+   "text_sha256": "9e8ae523ec9c76e53e0a8ff7e6beea8581be7fc01739cda9ce052cda1d78efd4",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Responsible disclosure policy and process stating where to report and how quickly reports are assessed and acted on"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3.1",
+   "text_sha256": "7b001d94ef1a8d6c8c059b7ecca0df29e55f0bd558849c1e6d3e39ea5d571389",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented process for collaborating with all impacted Gaming Enterprises during security incidents"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3.2",
+   "text_sha256": "937400d0eba008f46945c5c6f7a7c6f039eaf8f73d1424d59012bc68b5c443a7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Incident notification procedure to affected Gaming Enterprises without undue delay after confirmation",
+    "Records of past notifications"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3.3",
+   "text_sha256": "d31cc830f9ef95095914ec7d1d1808c3eca91547e5d0e0328cb47556503d3305",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Incident collaboration process covering timely notification, information sharing and coordinated response/recovery"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3.4",
+   "text_sha256": "551aa57876052e6a3b78619c359f7d41d3245747401d6dc579c5e7278d603934",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Incident update template covering nature/scope, impacted systems/data, cause, mitigation underway and recommended patron actions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-1.3.5",
+   "text_sha256": "e2e87d5433c3ba2758fbcacdfafa01dc22e91f81c6aaf71320159d5e0625c48d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Incident coordination procedure covering containment, service restoration, forensic support and corrective actions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.1.1",
+   "text_sha256": "449eb9ae327cc503f85901388d70cafc68cde6f794ba1989e3ebcfba9e21c507",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Logging and monitoring of all account and privilege creation, modification and deletion activity"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.1.2",
+   "text_sha256": "6566e9cdd559927e4fb6dbbc3c59e49e4b92f17b4e1e414939c8b01949475402",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Real-time alerts to the Gaming Enterprise's security contact(s) and real-time event logs",
+    "Log records with time stamp, initiator, nature of change and affected accounts",
+    "Tamper-evident logs retained per the Gaming Enterprise's retention policy"
+   ],
+   "condition": "Account or privilege activities are initiated by the Vendor"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.2.1",
+   "text_sha256": "99d3048a6d0dbe57a07b6794495be5a6b0654dea476de0a8938b933f738ce5ff",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration that the Gaming Enterprise can enable, disable and delete user accounts and grant/revoke privileges"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.2.2",
+   "text_sha256": "5513301a1ae484a2a4ec2a672fdab1a5deeb749966444788ec31e5697ec1afd3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence account/privilege management is available to the Gaming Enterprise at all times without Vendor intervention"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.2.3",
+   "text_sha256": "deee47c984a79f47cd6730ec6bc62f5aeb57e6b0babc57f39e032e95efd0cc2e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Support for real-time provisioning/deprovisioning integration via industry standard protocols"
+   ],
+   "condition": "Requested by the Gaming Enterprise"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3.1",
+   "text_sha256": "b48fe6e7b9adfe6e9cc0844f3ff5f846b9bae9bede929401710c4e7903050cec",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Real-time approval process for Vendor elevated access requests, with records"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3.2",
+   "text_sha256": "4e149700ddf1d37657619407ae11fab226d9510a2fd76e5b6155fb3603c17ccc",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence Vendor access to the GPE occurs only with prior authorization"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3.3",
+   "text_sha256": "95fd4ead560cad862a6716f4e4e0e390a49eec344f26843e9e4daf521ceb8bc8",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Vendor access follows Gaming Enterprise approval procedures or pre-approved methods with Gaming Enterprise revocation ability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3.4",
+   "text_sha256": "0564a95eab572e36b51ff6f972a9608a3a5d870324c65260eb969fed151756e5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Detailed logs of all Vendor access attempts and activities in the GPE, available on request and transferred to the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.3.5",
+   "text_sha256": "85263f3a4e4c7b2a3e73bb4217bb5b98daef4d8dc957bf9f4049720a49f9e6ae",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Contract clauses providing for third-party audits of the SaaS solution"
+   ],
+   "condition": "Cloud-based Software-as-a-Service (SaaS) solutions are used"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.4.1",
+   "text_sha256": "527ff7437cfb840aab4ed28fb9fc2331c016cf61734059b450ab543d8a4ac439",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Granular RBAC supporting segmented administrative functions (e.g. provisioning without full admin)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.4.2",
+   "text_sha256": "53f8371eb58241cd8ce4c59542df2977ab62a31fe131a04d19fe9a327a49680b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Gaming Enterprise can configure permissions per role and apply roles to groups or users"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.4.3",
+   "text_sha256": "bfed154c586a102ab97021112b55ed9058894f4fea3cc816f41a46e775b5f40a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Default role permissions visible to the Gaming Enterprise for audit (top-level admin may show 'All')"
+   ],
+   "condition": "Default roles are provided"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.5.1",
+   "text_sha256": "312ca313ede2d17565a0ceff0a697c79dc9a3032897193add7c860797548cd41",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Logs showing every account event (each failed login and the lockout as separate entries)",
+    "Logs showing every privilege grant and removal by role"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.6.1",
+   "text_sha256": "b7856eeba2a9452bcf8cdd7eba8486d57a7995dcb2098ca6f2aec27201d9d175",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "SSO integration via industry standard protocols",
+    "MFA via robust methods (push, TOTP, hardware token; not SMS)"
+   ],
+   "condition": "Requested by the Gaming Enterprise"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-2.6.2",
+   "text_sha256": "aadf87f7a08bae47f7be766fb787ed1b6b8661e1a2fd4aea495ce5d8e9b2112d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Log entries for successful and failed credential changes with date/time, client host/IP, target system identifier, outcome, target account and initiating account"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.1.1",
+   "text_sha256": "d2072b496054f791a6c309b3d5b83affa976f243d4f34df45d85b458c75be983",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Secure log retention and on-request access for the Gaming Enterprise for forensic or audit needs"
+   ],
+   "condition": "Logs are generated by the Vendor's business applications or ancillary solutions"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.2.1",
+   "text_sha256": "82ab0ff541b929c5a2c5aa9f8426c50874382ee2ffec5d6bd0969f44705cb3b7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Timely log export to the Gaming Enterprise's centralized logging system in an industry standard format"
+   ],
+   "condition": "Requested by the Gaming Enterprise"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.2.2",
+   "text_sha256": "7c9ad376b4098803423121c10be44d3ae74068a9fb4200f3ff9dd6bf44658b40",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Log transfers over secure channels with industry-standard encryption"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.2.3",
+   "text_sha256": "0720ac991ad6e2a851182597386cc72ca1deafe0b6a2eec7c57145750ded4ed2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Transferred logs complete, unaltered and structured, preserving time stamps, source identifiers and event details"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-3.2.4",
+   "text_sha256": "54c86b2b368d0254a5fd9b0a73a95c2fc68a21b8a2dc7b8feb69acbca57e66d2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Native system report against which transferred logs can be reconciled for sampling or reperformance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.1.1",
+   "text_sha256": "d9b5f02fb1d94ad1e3b9963b689354c25538709eff67db89adc0aa883d6d3193",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Current, comprehensive, documented SCRM Plan for systems, components and services provided"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.1.2",
+   "text_sha256": "609abb9980ec33b1983269c2d8f0cd9157227b900404d45f2902051960bd31e7",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "SCRM Plan sections on policies, procedures, roles, responsibilities and risk identify/assess/mitigate/monitor processes across the lifecycle"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.1.3",
+   "text_sha256": "c38a972d25802e2a62b0d79f8a59c07a528c059a6175ab72a20f932b7a75eabb",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Formal SCRM policies and procedures with periodic review records",
+    "Ability to provide them to the Gaming Enterprise on request"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.2.1",
+   "text_sha256": "154f169c5d80f6eceac7db83ea338d7bc43d4e5acf87ff9bc2e9132215250e28",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Regular risk assessments/reviews of all supply chain entities incl. subcontractors and service providers"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.2.2",
+   "text_sha256": "44badc0944584a1da949e4f3003dd586c307831faa552ebaf6969cdd4f9c2b32",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Assessments covering each supplier and the specific system, component or service it provides"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.2.3",
+   "text_sha256": "627b30a15bf582feaa8718e0a7ad69feeead02314e6d05ff1dbacb667bfda84f",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Records of mitigation actions for identified supply chain risks"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.3.1",
+   "text_sha256": "ff0284bbed3aeee09e762c6636f24fb372c8cc46db8fb69d9db595d2c0623f3a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented and implemented anti-counterfeit policies and procedures (detect, prevent, respond)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.3.2",
+   "text_sha256": "520c533dfd5d1488af5815d9fdb7706fc05d973e5606bf3dcd3872c882c137e6",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Anti-counterfeit procedures covering component verification, supplier validation, incident response and reporting"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.4.1",
+   "text_sha256": "12143070a85811af37761aac2ebe264034b567286be66f8ac2879218758aa10d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Software supply chain map listing proprietary, open-source and third-party components with sources, dependencies and relationships"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-4.4.2",
+   "text_sha256": "480b61038b85deeea6a05511086807bbd0f69df87ec11e897a40c1b2991066d6",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence the supply chain mapping is maintained and traceable through the lifecycle"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.1.2",
+   "text_sha256": "7208e204afe92f709e363c09640694678674a478b4c56e4749f0ef6b5c0c2493",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Evidence automated deployments to the GPE are scheduled, explicitly approved and logged by the Gaming Enterprise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.1.3",
+   "text_sha256": "6af8e74124ca7ec554dcdaf862641e3d9ea53654fbe175fed1f660f40a01f0c9",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Traceable deployment records under the Gaming Enterprise's change management program"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.2.1",
+   "text_sha256": "0581fbe8c932ac6615272e2c35aedd444ca0de02f292b4971101a8f338977ce6",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Adopted secure coding standard and evidence of consistent application"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.2.2",
+   "text_sha256": "cadd16b9a2274a28abd592d6f4dee8112c8322fc2212eb72dda1592b06de17d6",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Code review records",
+    "Static and dynamic analysis tools integrated in the CI/CD pipeline with remediation tracking"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.2.3",
+   "text_sha256": "4aae5d1dfa016607813e1ec6c1ff33ac54fefd245b81caffc7c50c507863adf1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Repository access control and audit logging; secure build environments and artifact management",
+    "Deployment gating, change management, and protection of pipeline logic from unauthorized changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.3.1",
+   "text_sha256": "bfc084563f34e79351461945fa9cb0f0f39d960df97b0211529b869a7cae0e3d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Digitally signed software releases and a way to verify origin"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.3.2",
+   "text_sha256": "35df9df4fec10b81a49053a8bf1d145d84598e930dfca2d52f3d1bdf950b27d4",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Checksum/cryptographic hash validation during packaging, distribution and deployment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.3.3",
+   "text_sha256": "e48afc9cdb355b032f991da476ec15f6c86843f797b46362e10e37d22c895a4b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Integrity verification tooling detecting unauthorized modifications, wired to alerts and incident response"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.3.4",
+   "text_sha256": "8b6efa2124888ab4f976e9bcf41c9bb21f8f2bad2a447c6077a9fd9dcf802ed3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Support for, or implementation of, application whitelisting in the GPE"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.4",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.4.1",
+   "text_sha256": "729cc9fe524c4a34972b0517abaec73e21617eb1e740c44469ca58352f3dcdc8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Architecture showing logical and physical isolation of security functions (authentication, cryptography, auditing)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.4.2",
+   "text_sha256": "41167d2284f8a62a2afca3b4d436f989a57dd67c400af4a3cccf5557cbd3bf4e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Separation of user-facing functionality from system management/admin functionality"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.5.1",
+   "text_sha256": "ed4e926cb2c4f8e24a212762cc69f0a076712ca7d606e8c07f85b3ca9db66c4c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Security requirements defined at project start alongside functional requirements, incl. regulatory, best-practice and internal policy items"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.5.2",
+   "text_sha256": "e15ac455e806caa7cf0f649078e79956c4e66c5260bf55bbea866499a00523fb",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Threat models from early development maintained through the lifecycle, with identified attack vectors and design mitigations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.6.1",
+   "text_sha256": "6f3739c2c2e7e9120fb4f5d638482bfead1b3e7bf683728a4406b8f81ee8c68e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Design evidence applying least privilege, defense in depth, fail securely and simplicity"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.6.2",
+   "text_sha256": "46bec26142622b2be560aecfc180946d99ad2fb7824159d368e0c9a156acce99",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Version-controlled secure configurations for development, testing, staging and production, with regular compliance reviews"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.7",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.7.1",
+   "text_sha256": "afd9ce491c554fc69b48b41bd98b2a08b95086d71a687920544150b1380d6bc7",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence the product operates behind a host-based or network-based firewall"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.7.2",
+   "text_sha256": "c5a99c776c891823cde5de3a3c806f7e41fa180002887fea2f1ecd43b049417c",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Firewall requirements listing destination port, protocol and application for inbound services, with source guidance"
+   ],
+   "condition": "Services listen for inbound connections"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-5.7.3",
+   "text_sha256": "dc3a218cb848f2638cfdbaedb68ed62a254bbce5a8398cf87444b42c9a0ec1f9",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Firewall requirements listing destination port, protocol and application for outbound connections, with narrowly scoped destination guidance (no overly broad shared cloud ranges)"
+   ],
+   "condition": "Software initiates outbound connections"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.1.1",
+   "text_sha256": "2313e6640e93702a519797ce08f014f3e854ec1ce41b6e2b7bd6bec31c4b025d",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Vendor GTS Testing performed per GLI-GSF-2 methodologies and requirements (not covered by this module)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.1.2",
+   "text_sha256": "6b7aae73969bb612539ac79bcef96ed097bd1d39adb66e7622fad5f0f97356da",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GTS Testing results covering vulnerabilities, misconfigurations and unauthorized access paths of the business applications/ancillary services"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.2",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.2.1",
+   "text_sha256": "bdf5da68d731b37cb87de4cc3465015dc6526219d1d8fdc18ae34355228accda",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Permissive (may): Vendor GTS Testing scope may be adjusted by size, context and nature of the solution; see VGIS-6.2.2 to 6.2.4"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.2.2",
+   "text_sha256": "40705b1bcc353b5873c85c97aa1d628cf3cdad5fbe81e47205775674b30589ad",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Scope adjustment rationale considering impact, security implications and risk to the GPE"
+   ],
+   "condition": "Scope of Vendor GTS Testing is adjusted"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.2.3",
+   "text_sha256": "b3b9eccca29f5b88a61084e0ee4ecd90adb38f624f02d3958a99c1762a545bc3",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Prior Gaming Enterprise review and approval of scope modifications"
+   ],
+   "condition": "Scope of Vendor GTS Testing is modified"
+  },
+  {
+   "id": "GLI-GSF-3:VGIS-6.2.4",
+   "text_sha256": "a15c53c2c6a65e25488956b8fd712019de72ac37707aba6ba23783f5619f4b33",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Documented justification for each scope adjustment",
+    "Verifiable record of Gaming Enterprise approvals"
+   ],
+   "condition": "Scope of Vendor GTS Testing is adjusted"
+  }
+ ]
+}

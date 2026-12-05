@@ -1,0 +1,1203 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-15",
+ "version": "1.3",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-15:1.1.1",
+   "text_sha256": "105a596afa7b0749d0ca4cc92f67eada41cc71c92127ae70a0c24aafe612ae4f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: covers manual and electronic draw Bingo/Keno systems using paper cards, electronic card marking devices, combinations, or player terminals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.1.2",
+   "text_sha256": "57da02b528891ec96c3998a94d908043dc0edaaabe2adac4defb633a91a4d790",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Certification may involve lab testing of the assembled system and on-site testing of the floor configuration before go-live"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.2.1",
+   "text_sha256": "34825a84375f6549c40acab97301d25285ba5c6965ae957ce28504319084d228",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.3.1",
+   "text_sha256": "e58bd9778278df573a09a3565254867c3e4b94cad17657b34a437d5525cc35c5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.3.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.3.3",
+   "text_sha256": "52a10d17cd1d0d1904b55534cf6bd04546d9292eed91090bf994bc2d21e13b8e",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: ball/number display, win verification and awarding, and financial/game-history accounting for audit"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:1.4.1",
+   "text_sha256": "0b4acab3352e14eec9ad0ddee81881692a0d735af661df571a48a8baccba0731",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "See also GLI-11, GLI-12 and the jurisdiction's minimum internal control procedures, as the text states"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.1.1",
+   "text_sha256": "d16440bbda72900de6baf06d15921ffb0b5e864ec38e90e01ff7bc2f9eac727b",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definitions (deal, designator, EBM, electronic verification, perm number, player terminal, random selection, session, etc.) used throughout the Bingo chapter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.2.2",
+   "text_sha256": "108f5439702d02edbb8aa977f050a33de5c50f8c261c6546792da9cf32f281b8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Lighted game board or other public display showing drawn balls and the winning pattern for each game"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.2.3",
+   "text_sha256": "a70a87e914968f4d40ac65d6c855ad0066ef72dcbf93d079aebcc324286c1eea",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Ball draw via a mixing machine or a certified electronic RNG, one ball at a time",
+    "Evidence the operator cannot choose which ball is drawn"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.2.4",
+   "text_sha256": "a4dfd799cf8aeeae48ff01ff9dd42c3bf6d5653a79e1442cb1de5a531af3f499",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Report or screen showing the count of packs sold"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.1",
+   "text_sha256": "6878fab51abd5c6edb927c66b4a336a0e8851bdf904e4bb9c9aa341897e5dcb7",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Point-of-sale device/facility for card sales",
+    "Accounting tools that account for all sales made through the system"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.2",
+   "text_sha256": "41eec47dcf2599e74bf304cf91dfab324cec46441bf4aab890563f4dd1f249ea",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample printed sales and accounting reports (e.g. face/package prices, quantities sold, paper and electronic sales totals, total paid)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.3",
+   "text_sha256": "54b02bec8c7c4ed91ba28ba2e307f83972a3a18b6ef764861de6722adee0858c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Backup and archive utility for critical data (automatic end-of-session or manual)",
+    "Restore demonstration after simulated failure"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.4",
+   "text_sha256": "6dc4eef8db3426cd0c084be00ed7dba2a6bd1ca2e5d70e50c6cd3fc82ad4265b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sales and accounting reports covering all financial transactions",
+    "Accounting/sales significant event log, printable on demand"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.5",
+   "text_sha256": "ea1652be58d72b6fd9014163b0011e8b36732296f97a041f75ba6d7e3c28f636",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence setup/configuration menus are only reachable via an authorized access method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.3.6",
+   "text_sha256": "3204e0af140d84bb62bfdfb3c451a36b0d71f0d04c282b0d38079e16ed36a817",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Password-controlled audit menu for meter adjustments and sales corrections",
+    "Audit log of accounting changes: employee name/ID, date, time and items adjusted",
+    "Printout of the audit log on demand"
+   ],
+   "condition": "Applies where the system supports meter adjustments / sales data corrections"
+  },
+  {
+   "id": "GLI-15:2.3.7",
+   "text_sha256": "23e142fd9afe39cb2fd02c47c8506dc226ad20471a715569c66ce012b6909413",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence each remote/portable sales unit communicates all sales to the main sales station (radio or wired)",
+    "Audit functions restricted to the main station"
+   ],
+   "condition": "Applies if the system supports remote or portable sales stations"
+  },
+  {
+   "id": "GLI-15:2.4.1",
+   "text_sha256": "2a1a3f04e2392af8c3daaf586ddd932ad4bf95ca23b597d97320fcdff2fcce54",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the Caller's Desk (or other ball-entry means) cannot sell or modify sales information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.4.2",
+   "text_sha256": "be92bde607cb92f113334fc630e2017de04b641b47ab2b3ededeb8063021e332",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Caller's Desk uses a manual ball blower or approved electronic RNG (see section 2.7)",
+    "Procedure: each ball announced before marking the light board; with EBMs, entered into the system as announced",
+    "Guidance (should): a way to correct drawn-ball input errors until the game is closed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.4.3",
+   "text_sha256": "83fe2bc9b8c35acb02df18f87f62eca2b7b15f494eb450300171be677de5d6bf",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Database of all card perm numbers / electronic serial numbers for win verification",
+    "Test: entered winning card number(s), including simultaneous winners, are validated by the system",
+    "Printed record of drawn balls and winning card faces per game, where local ordinance requires"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.5.1",
+   "text_sha256": "0d339df322adc2679d3f4faee525e947245d82e635ef61bd20d0ef9b020b2736",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Database of all cards in the perm with no ability to change card faces",
+    "Password or other secure access control on the card database"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.5.2",
+   "text_sha256": "2cb0fee36bae54c45d38aeb95ea6ec206f06bf963837a56671740dc775994263",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Internal clock showing current date and time in a 24hr format consistent with local format",
+    "Clock used for significant-event, sales and draw time stamps and report reference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.5.3",
+   "text_sha256": "b89803d2534637b996532e42b31d330ceef15b8443947133a85f8cfcc05015c3",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Facility to update/synchronize all component clocks"
+   ],
+   "condition": "Applies if multiple clocks are supported"
+  },
+  {
+   "id": "GLI-15:2.5.4",
+   "text_sha256": "6461ca0462755ee960702adc488ccd03f2e151e8a1c8741ae9b893ce74b3146d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample general accounting report with the listed contents (organization, game date, cards/packets sold, special game data, winner-take-all/bonus computations, cash reconciliation, expenses, tax/deposits, preparer signature/date)",
+    "Any additional reports required by local ordinance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.5.5",
+   "text_sha256": "95d68c1026cb7f4dc84efaa5c1ca7872bfd9760c3fe732e5ee5e4e13b0b74b82",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Printable game schedule report showing game types for the session",
+    "Test showing game parameters cannot be changed once a game has begun"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.1",
+   "text_sha256": "b67eca23063b146c0f2fa9322f4b7e4898d8518983f6ccceb4c3f3dfcbe88eb5",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence the EBM has no coin, currency or token acceptance to activate play"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.2",
+   "text_sha256": "fd02e85651a03de727c6794a43830c3d24d1b4c71b7b9dd1b34cc6ccf8d06149",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Configurable limit on bingo cards per game on the EBM"
+   ],
+   "condition": "Applies if required by local ordinance"
+  },
+  {
+   "id": "GLI-15:2.6.3",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.4",
+   "text_sha256": "4141ac0ccc3c3ffab9251f108b753abdd50b7e06e3586f696f3bf47d42bd871e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing stored electronic cards / face numbers are automatically erased at power-off after the last game of the occasion, or by a secondary timing/clearing method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.5",
+   "text_sha256": "a4a847b22f81014025d257ca3b7f23bad4edc107a667c2eab2180911a4273a49",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence players cannot design their own cards (choose, rearrange or place numbers) on the EBM"
+   ],
+   "condition": "Applies unless local ordinance permits player-designed cards"
+  },
+  {
+   "id": "GLI-15:2.6.6",
+   "text_sha256": "62b368faabae85ed1f82449cb28a4c0274aca5f0ac6b60d655e201456a8481cd",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Method to limit cards loaded into a standalone EBM, configurable where local ordinance requires",
+    "Test that no sale, void or reload transaction occurs unless the EBM is connected and communicating with the site system"
+   ],
+   "condition": "Applies to EBMs not used with a site system (card face numbers entered from disposable paper cards)"
+  },
+  {
+   "id": "GLI-15:2.6.7",
+   "text_sha256": "dfc2af04ba0f84417f8ad0629faca761c91e9fd1fba6dbad3e2e9436a04557cd",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Site-system receipt printed for the player showing device ID, date, number of electronic cards purchased/loaded and total charged"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.8",
+   "text_sha256": "f54db188168e6056dc543d3b2a940bc22de1301f72761599bec1794d9bfd3e6f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "On-demand hard-copy printout of winning numbers and game patterns for the whole occasion"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.9",
+   "text_sha256": "605edf9976b1f433dc5964ff53ba73417aee2cfbd3273c4b5c6b9acd3094f134",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Malfunction test showing the system logs integrity-affecting EBM/site system faults and notifies operations staff promptly"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.10",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.11",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.12",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.13",
+   "text_sha256": "7957e71af629d07575d0aee20c9a61bbb1c07f42741bd6bd180e714d2da5262c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (recommended): the licensed organization keeps a spare EBM in reserve in case a device in play malfunctions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.14",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.15",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.6.16",
+   "text_sha256": "aa59e46f07d2e08271afa53127f544af34016b51b5bb9673355cb59eca3eda77",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Procedure for verifying EBM-identified winning cards in front of the majority of players, or via an electronic card verifier"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.1",
+   "text_sha256": "00c2eafe010d989f61eec67ee91b311a3d4259f066884cfd8b517dc49a005f0b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RNG design and statistical test results showing independence, intended distribution, and unpredictability"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.2",
+   "text_sha256": "58b45ffd6e6f08ccad1872875d856a10f337d774a66af590d1c1bd9ec25a3989",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab may apply recognized statistical tests (chi-square, gap, runs, serial correlation, etc.) at a 99% confidence level"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.3",
+   "text_sha256": "959c4aabbbcb478130022bf3225204bd115184ffcabcaa5e8cca504de88b4dc8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG cycles continuously in the background between games and during play at an untimeable speed",
+    "Description of any periods where cycling is suspended (interrupts), kept minimal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.4",
+   "text_sha256": "531e70a58e9b9db1200799b066c92fe6cd8e4cbac6b8e38fc74b32180429a3da",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Seeding design: first seed from an uncontrolled event and a random change in the RNG process after every ball draw",
+    "If no random seed is used: evidence games will not synchronize"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.5",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.6",
+   "text_sha256": "74ed7de3fbb477c96a50e4c10c40a307f87bf33d41d9bee54ab87302be26dcb9",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence only balls applicable to the game are depicted at start; bonus balls chosen without duplicating drawn balls",
+    "No re-mixing except per game rules; drawn balls used immediately per rules (no adaptive discarding)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.7.7",
+   "text_sha256": "9331e22aaa5e9f4ed6e227c01fc6256e0ce916b499c2fffd9fbdf5273cdfbcbb",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Scaling algorithm description showing all values in the reduced range are equally probable",
+    "Handling of out-of-range values (discard and take next) if used"
+   ],
+   "condition": "Applies where a random number with a smaller range than the RNG output is needed"
+  },
+  {
+   "id": "GLI-15:2.8.1",
+   "text_sha256": "7021bfcf755f920f8171ba5cdd8233de4911e732381ef1fca8ca513480c3f96e",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Data from multiple iterations via PC communications (and optional live data) for randomness evaluation",
+    "Materials that do not decompose; physical properties of selection items cannot be altered",
+    "Evidence players cannot physically interact with the mechanical portion",
+    "Plan for lab-required part replacement and periodic inspections"
+   ],
+   "condition": "Applies to mechanical based RNG games (outcome determined by physical means)"
+  },
+  {
+   "id": "GLI-15:2.8.2",
+   "text_sha256": "20cb7c73710dc092b6fb89c06d73aa725038454c96276c88e01446f665c7ee68",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Air-flow ball mixing/withdrawal device giving participants full view of the mixing",
+    "Evidence operation cannot be interrupted to change ball placement at the exit except by switching off"
+   ],
+   "condition": "Applies at locations that do not use an electronic RNG to draw balls"
+  },
+  {
+   "id": "GLI-15:2.8.3",
+   "text_sha256": "3e88fe7e23472637ad725581e99934d647f0d5c32bde1e33ebaaf0a66fa10727",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Ball set with unique numbers (and B-I-N-G-O letters except speed/hidden face games), same weight and defect-free",
+    "Procedure for player inspection of the full set before the session",
+    "Means to distinguish each set of balls in play"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:2.8.4",
+   "text_sha256": "7ddf29966b0ed90f808bdbf44e42f3ddf8155b0afb69ee842736cf658bcac565",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of called numbers visible to all players, clearly showing every number called"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.1.1",
+   "text_sha256": "b1aa608c9ac366460b1a4f10466c564f54f1c571589bcdf52a812112f331e2bb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Keno definitions (exception log, inside/outside ticket, Keno equipment, quick pick, RNG, ROM/PROM/EPROM, selection device, transaction log)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.1",
+   "text_sha256": "125d178a40d78f6725c01a29cf4fce2c7a29afc3e8c2987a1eff7111a5a05225",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.2",
+   "text_sha256": "b92cd8e0ab8666cf04da279dbc51c8b6fb768228925f196651b75fafd34fa053",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence players cannot access or activate Keno equipment; staff enter selections, wager and numbers played",
+    "Outside ticket issued to the player",
+    "Inside ticket retention procedure for the period the text specifies"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.3",
+   "text_sha256": "058f604d752eb288c3c05aad41e6fe30494e9d66bbb1529c8638a9992d2299d0",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Players mark inside tickets or use quick pick"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.4",
+   "text_sha256": "b295b9673b2904950a9ed8d31362cd0c6b7e1fb1f486201fa3cc91f5027d1082",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that outside ticket data is written to the transaction log at the time the ticket is generated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.5",
+   "text_sha256": "8866fa673fcd00045e73402dba1330f6df7bc05a892c9f137b9f2caaf44c981f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample outside ticket with game date, numbers chosen, sequence number, conditioning, station number, game number and organization name"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.6",
+   "text_sha256": "e3935295dacbec57b4f195df38e75d2e85f0f2b1a7361ed890fbfa84e7f8c453",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Void entry in the computer recording the voided wager details",
+    "Void slip issued and retained with outside tickets"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.7",
+   "text_sha256": "516f8eeb6af98a56630a959ea94818db83ab29964dacb1826c4798b8224a6b2b",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Refund procedure for wagers when equipment fails during number selection and is not promptly fixed, on presentation of the outside ticket"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.8",
+   "text_sha256": "237f066fd11a03abf42e342bf2b1d88f46b390d5e021147533adfa7a258a87dd",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Game-close procedure with player notification",
+    "System control preventing ticket writing/voiding after close and once selection has begun"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.9",
+   "text_sha256": "fd4b170f5ecb6d0150ceeaac0211f64912a8412f0e6da94cb7d3de24fbf3e2f3",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Posted payouts or printed payout schedule available to players before they select numbers"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.10",
+   "text_sha256": "05e374ed38bbfdf21564dc0b96eab801b8698b3c4e52c46b7e9ebcd5bc576169",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Statement of any redemption time limits, posted at each Keno location or printed on the outside ticket or payout schedule"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.11",
+   "text_sha256": "d3b2d4f9289e146907a89e8f0dbac169cb14808243bed4b147a04ff6b1f701f1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Draw ticket generated by the computer"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.12",
+   "text_sha256": "269569dfb024c0e19a935e0b00e4a91c38b3f9b8d900123ff09781c239f72ed5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Procedure: winnings collected only after the last wagered game is called",
+    "Keno manager approval and transaction-log documentation of voided wagers when a player plays fewer consecutive games"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.13",
+   "text_sha256": "bf04ffcf65843449fa35f59f20f72964a48b0fa23c7e3cc5f55c5963c8ec4286",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Procedures/controls preventing payment of previously paid, expired unclaimed, voided or unissued tickets",
+    "Payment amount generated by the computer from the entered ticket sequence number",
+    "Payout only on a winning outside ticket, with payout slip where amount not shown",
+    "Exception log of payments not authorized by the computer"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.2.14",
+   "text_sha256": "56ee611ffe51eee57c7a0c99c6f13987712aabdd6f319e52d454123d242a0064",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Logic/procedure splitting the top prize equally among simultaneous winners, subject to any per-game limit",
+    "Prize payout limits posted at each Keno location and printed on the payout schedule"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.3.1",
+   "text_sha256": "d3009d7eb0e564a9bba356ac126aeced6031b69f606ea17f8eedadde7bb530f4",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Design follows acceptable industrial codes/standards for electrical and mechanical parts",
+    "Logic boards and program EPROMs in a locked/sealed area accessible only to authorized service personnel",
+    "Surge protector on equipment power; EMI/ESD/RFI immunity evidence",
+    "Secured housing; no accessible input/output points or added switches altering operation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.1",
+   "text_sha256": "e56a84279c70250d070f50b7c4f49b22283f63cd8335e23a6ce52445d5d0e7ec",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: applies to all software associated with a Keno system"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.2",
+   "text_sha256": "30f6792cc487a195bfa9ae4d35f71adb7018d51ae76aad332c26f78aad467295",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence program storage media cannot be altered by the machine's own circuitry or programming"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.3",
+   "text_sha256": "0a90443e35bcc1e0caaf8cfa52d95c2f46adaa1333f48c184c8f392d01d11e37",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Corruption test showing program-media failure is detected, an error message shown, and play halted until corrected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.4",
+   "text_sha256": "2df2335bc0d832402ffc41bd0a37e7880bc1cba948bb8bc54deb22d5d74df5f1",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "RNG resident on PROM/EPROM secured on the logic board",
+    "Selected numbers stored and output to a draw ticket with no manual entry",
+    "Evidence all combinations are available each game and selection is independent of prior outcomes, wager and play style; no hardware/software interference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.5",
+   "text_sha256": "74c982e1d829b416d34244a15dc61ae0070b2c74bbdbeefde9893be3d0be7981",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence errors do not auto-clear game data and data persists without power",
+    "Data survives part/module replacement during normal maintenance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.6",
+   "text_sha256": "294262f3ade161003d0cd278ce197c094c7df3d4b59e34712d8ee001848639c5",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Player selections printed on the outside ticket",
+    "Paper-low handling: current ticket completes then further writing blocked; printer power loss halts play until a valid ticket can print",
+    "Printer accounting reports: transaction log, payouts, draw numbers and times, exceptions (voids, late pays), exception log"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:3.4.7",
+   "text_sha256": "7eb175be0b4f2a4e1eff12c74565a81742a0f9e2e7a068b1f03ac84ec8fc0099",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Daily report generation",
+    "Records of win/write by writer and win/write/hold per game by shift, day, month-to-date and year-to-date",
+    "Payout, game, daily recap (write, payouts, win) and system exception (voids, late pays, parameter changes) information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:4.1.1",
+   "text_sha256": "663730fefe5b5523bf01e2e0cff3ca27e990aa2457ad941fc9099e7be873a5d1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Player terminal definitions (cash-out ticket, game server, gaming machine, hold, PIN, player tracking system, RNG, theoretical hold, tokens)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:4.2.1",
+   "text_sha256": "318c59d74972bbbe7524204a28549fb2729ca4d9c79f61c217547933a3a33afd",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player terminals certified to GLI-11 and GLI-12 as referenced (RNG and cash-handling exemptions only if the system has an approved RNG / supports cashier transactions)",
+    "If a bar code or microchip reader is used: periodic read-accuracy tests by an entity independent of Bingo personnel"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:4.2.2",
+   "text_sha256": "7901c536ead1d4a8899fcd793ca5e259e6a856b46e5ba4d97f5753f4e3d0457d",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Math/probability analysis showing the simulated game matches live-game probabilities"
+   ],
+   "condition": "Applies where the device simulates a recognizable live game (e.g. Poker, Blackjack, Roulette), unless otherwise denoted on the payglass"
+  },
+  {
+   "id": "GLI-15:4.3.1",
+   "text_sha256": "b2d439730d5888b40ec576e2c3485311cd1fabe21f692a5c5a173ffd37b45bd2",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Cash-out ticket printed at the machine for all remaining credits",
+    "Cashier redemption via bar code scan or validation number with host authenticity check; ticket marked paid",
+    "Invalid-ticket messages (not on file, already paid, amount mismatch) with refusal and supervisor notification",
+    "Offline redemption recording (serial, date, amount, machine) and prompt validation once the system is restored"
+   ],
+   "condition": "Applies if the electronic equipment returns a voucher or payment slip to the player"
+  },
+  {
+   "id": "GLI-15:4.4.1",
+   "text_sha256": "bdb4ece5ee563138225f3221912b41b592e377580dc115619384fc6a6d38f18c",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Architecture showing connection to a central computer with player/account database, and/or networked terminals with an electronic selection device, and/or RNG-based selection device(s) serving the terminal network"
+   ],
+   "condition": "Applies if the gaming machine neither accepts nor returns currency or coin"
+  },
+  {
+   "id": "GLI-15:4.5.1",
+   "text_sha256": "287d11810e0bb0511679528c68e978f25834ba2ebed59c7fba0ae91a507f3d59",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence the game server generates and transmits random numbers/symbols to terminals at regular intervals and results go to the account server",
+    "Game server housed in a server room or secure locked cabinet outside the terminal"
+   ],
+   "condition": "Applies if player terminals are connected to a game server"
+  },
+  {
+   "id": "GLI-15:4.6.1",
+   "text_sha256": "517896603e606ee82c84efcf02b3e4fe4b72acdbd6ab284de8a2ca3dee339483",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Secure patron account access at the terminal (PIN or other secure method)",
+    "Encryption of communications between remote peripherals and the system",
+    "Patron registration and PIN issuance procedure; clerk unique passwords controlled by MIS",
+    "Lockout after a set number of incorrect PIN entries, with PIN reset at the information center"
+   ],
+   "condition": "Applies if player terminals are connected to an account server"
+  },
+  {
+   "id": "GLI-15:4.6.2",
+   "text_sha256": "58ef2bcd4e0b054a34106fc779c193a333e4d440aae012d0eab5fbb559540edd",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Cashier unique password sign-on, issued/changed only by MIS",
+    "Deposit procedure: patron presents funds with PIN card, card scanned, amount entered at the cashier terminal"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-15:4.7.1",
+   "text_sha256": "18f013d75bba20ed5c26d8763b47168a34cdbf5dbcacd0c89688210d0ee85ded",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Per-game data: start/end time, sales, distribution, refunds, cards in play by location, winning card IDs, ordered draw, prize amounts",
+    "Sales reports by location (daily totals, commissions, game-by-game, network summary)",
+    "Player account records: time-stamped receipts, chronological transactions, account history/game summary on request, end-of-game player account summary"
+   ],
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,1338 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-26",
+ "version": "2.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-26:1.1.1",
+   "text_sha256": "758a1dda3a42aef539770c4b3d8c66461c290bb274e3da99640564f7a6bd7950",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.1.2",
+   "text_sha256": "7173aac62900dea1a22ec940a4869f8fb9f0235322464c9d7ba1511bb8194ead",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.2.1",
+   "text_sha256": "4cc178dd314e897c688b37135b6896126b809ee659756a3e05ead0cc0af6ab3c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.3.1",
+   "text_sha256": "e646ee68f4e5d3fc4960537672dd50f36763ffaaaa875ee3b827a11c11a1e185",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Internal control policies and procedures for the WLAN, with a record of periodic review and update",
+    "Evidence that WLAN technology is reviewed so the strongest available security features are in use",
+    "Description of the centralized WLAN model (central management server controlling security, authentication and communication)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.3.2",
+   "text_sha256": "7967cf399cd9c28093e5b22a507fc5a0d7bc5153383cd2cdacb3d5e2e5bf7f06",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (should): technology not mentioned is not thereby disallowed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.4.1",
+   "text_sha256": "075bbf03078dc15ab159af30d850556f32441968407683275b6dcf83b7d09708",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: supplementary standard applied on top of the base GLI or jurisdictional standard for the product in test"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.4.2",
+   "text_sha256": "6654961c193c788961a6e76e13ebdcb1b1f8cb44835fce51459965de749cafe5",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: operator/stakeholder expected to establish MICS for the wireless network and client software/hardware and accounts; many GLI-26 clauses defer to these MICS"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:1.5.1",
+   "text_sha256": "41f403ada655e00097e00bf458e92dee28c9d0544c54f9995d76e2174c890c28",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Plan for both phases: laboratory testing and on-site testing after initial installation to confirm security configuration",
+    "Arrangement with the test laboratory for regulator training, field audit procedures and internal-control assistance, if requested"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.1.1",
+   "text_sha256": "8bbcfe54aab6a53dc5643bec5cf704a8adedc9401aaa5c340c5a5dcf4dfb2b3f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definitions: WAP, WCD and Wireless Client Device",
+    "Guidance (recommended): UL or equivalent safety approval; the lab makes no safety/EMC finding"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.1.2",
+   "text_sha256": "fc4d1348003bef75c7e494fa5411a497f7a4297806645f0de029e92350ffc5af",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Network management functions authenticate all users and encrypt management traffic",
+    "Strong user access control per MICS, with an extra control level for administrative access",
+    "Any hard-coded credentials are stored encrypted",
+    "Only registered and authenticated components can communicate; test that unauthorized devices are refused"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.2.1",
+   "text_sha256": "7accc923a75843dafd2a2964cf8be532151b419d90abdf5eaa4ddd21078069fd",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Location of each WAP in a secure, controlled or inaccessible area",
+    "Physical robustness of WAP hardware and firmware against normal use",
+    "Physical ports secured; unused ports physically blocked or disabled in software",
+    "Coverage limited to the approved area (e.g. directional antennae, geofencing), with a coverage survey"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.2.2",
+   "text_sha256": "06e5c62de9b625ff9e9b8847c7c34d902fe9c2f9aeb6216fd1fe587a7b982186",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Default admin and network passwords changed to secure values controlled under the MICS",
+    "SSID changed from default and not revealing site name, manufacturer or other easily discerned reference",
+    "WAP administration reachable only from the wired side over a secure protocol with a privileged MICS account"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.3.1",
+   "text_sha256": "9431cc6e64fc7dfe0792c19196b3f0ee48476e9f48d2cf3a7f0c6ac8986b4582",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence each WCD can be configured to meet the 2.1.2 configuration requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.4.1",
+   "text_sha256": "7a1c27c8254183e769df10706fc41ef50f2bfbff2d9a09412fcdce04019d9590",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Evidence that client hardware incorporates or is compatible with a WCD"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.4.2",
+   "text_sha256": "a014440fc570f72362b64c0e7c6460a0abcdc6f10e6aa83a52a3c67215b4d01d",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Proprietary wireless gaming hardware meets the applicable jurisdictional standard for its use plus GLI-26",
+    "Where no jurisdictional standard exists, GLI-11 should be used as referenced"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.5.1",
+   "text_sha256": "5af5e66dcd19ede0c178a1c870afbe2f624690283a62e37b7eab4d46d14a394a",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Wireless system components incorporate or are compatible with a WCD",
+    "Components located in a secure, controlled location with access limited to authorized personnel"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:2.6.1",
+   "text_sha256": "de71f05e2d8850970b75f2fa7e993b0500b9288d2adf751c2d39b1ec60aedf0e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Inventory/policy for wireless peripherals and non-gaming mobile devices",
+    "Evidence these devices do not carry Sensitive Data (see 4.2.2) unless they meet all GLI-26 wireless security and encryption requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.1.1",
+   "text_sha256": "dbf09298c6987adf956a4a3825f792da705d55eecc5a300d7fe672b0d4278416",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Method showing software identification and revision level on the wireless device (e.g. on screen)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.1.2",
+   "text_sha256": "16c9460c64208209a4707494dcb665c3197af86c0096a691a853896909e590f0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of the independent integrity check method (third-party device authentication or removable media verified externally)",
+    "Field verification procedure for the lab to evaluate before approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.1.3",
+   "text_sha256": "c54e35509a8708a24629aeb1e3f8448f25a14ad66a3de31bbab81a0a44b0b265",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Software self-authentication at install, each load, session start and on request by an authorized MICS account",
+    "Test that authentication failure stops gaming and shows an error until corrected"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.1",
+   "text_sha256": "c73bfc36198b45e90de64aa11e3317db235f3a5c38e9db211a29e616ba5f3d9f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Architecture showing credits, meters, critical data and program logic are on the associated system, with operator clients for display/interface only",
+    "Client software also meets Section 3.1"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.2",
+   "text_sha256": "9e322970053478a0a8ad9d8d493c67fd054a51410923768b77dcccbb13720899",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence client does not alter firewall rules or open/access unnecessary ports",
+    "Additional non-game functionality does not affect software integrity",
+    "Client cannot override device volume settings",
+    "Guidance (recommended): password autofill/caching disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.3",
+   "text_sha256": "ecb074b0d9cbb4e6e741b41f360b72d0a61bc1ca76c7088e9e08b711b1a02f21",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Defined permitted area per MICS",
+    "Test that gaming/admin operations are disabled immediately when the device leaves the area"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.4",
+   "text_sha256": "87a239949b3c0b65d9238ff1a027ae69e180206f58fa07c2f32dce2bf6aa7fb9",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test detection of incompatibilities or resource limits at install/initialization and before session start",
+    "User notified and gaming/admin activity blocked while the issue exists"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.5",
+   "text_sha256": "1ace1ccbdc4f400cd67026867ad2b7ae3975dfbac9f39041e5516d660c36b796",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Review showing no malicious functionality (unauthorized file transfers, device modification, access to personal data, malware)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.6",
+   "text_sha256": "bd16b3e6f3bd55ea138a6179a9eb28fc1b404bf538233e066261630ddbefbe47",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Inventory of application-level cookies with review showing no malicious code"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.7",
+   "text_sha256": "ec0eeffe70f88dc5a00e8575960fcd54031ec87bb2f35075fde9aec9cef523d2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Evidence client-system traffic uses a secure connection meeting all of Chapter 4"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.8",
+   "text_sha256": "0b517486bdb280436bc96f7704d21a723a39ac648aad74b0be7abfa08b33ecfe",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests that resized/overlaid UIs map touch/click points correctly",
+    "All button functions labelled or in help; no hidden or undocumented functions",
+    "Abridged game information on small screens with full version reachable"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.2.9",
+   "text_sha256": "ca91724d3d95cc4395cc7540a2963b260a63217cc1b92677b5e0fc6c640b93ce",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests of simultaneous and sequential input activation with no malfunction or invalid results"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.3.1",
+   "text_sha256": "78187e03a3187fa24933c87b3de5513c657966b6108f0fe9b92bdf9aab617d73",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Operator client software also meets the Section 3.2 requirements (the text gives Section 3.2 the heading of Section 3.1, so confirm which is meant)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.3.2",
+   "text_sha256": "858b2044d7649c3596a9e9535c82635cb1736adbe1e83d57f2590d96d092a0dd",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Tests that options shown are limited to the logged-in operator's access rights",
+    "Evidence operator devices store no sensitive data or system information",
+    "Where no jurisdictional rules exist, GLI-13 should be applied as referenced"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.3.3",
+   "text_sha256": "d662f0a4f9aa1bb0a55e63369b10c82a6b0ff81f60158ee4848b2cb93114c14b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Operator session start via controlled account login (own or property device)",
+    "Issuance of an electronic identifier (e.g. digital certificate or account) and password per operator",
+    "Operator account security per the jurisdictional system standards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.3.4",
+   "text_sha256": "b617e7f9788ad51565d38c12a754d2bda160f397436340cd278d083d0ef840c1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test inactivity timeout (5 minutes or regulator-defined period) and reactivation requiring manual password entry or other accepted method",
+    "No operator functions available until a new session is established"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.4.1",
+   "text_sha256": "52e24828aa185e7fe4fca29fa23f951fdc2d07d64cc8c521ca007e44107d3ad3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Player client software also meets Section 3.2"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.4.2",
+   "text_sha256": "9d40154c604437a15471d9666addae504986dc1c878c0b99ff67ec35625ab590",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence game outcome logic and return to player reside on the Gaming System, not the client",
+    "Test that no gaming occurs while disconnected from the server",
+    "Client stores no sensitive data; data transfer limited to chat and approved files",
+    "Game outcome not affected by channel characteristics (bandwidth, link use, error rate); GLI-21 as referenced where no jurisdictional rules"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.4.3",
+   "text_sha256": "1e8c5d82aaf5ad6426a3c0edbe948f409b585e2ca4831e3131240af318b12424",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Installation validation by the system linking the connection to a specific account for the session",
+    "Cookie usage notice at installation; game play blocked if required cookies are refused",
+    "For venue-provided devices: issuing process defined in the MICS"
+   ],
+   "condition": "Applies to the session methods the stakeholder allows; the installation and cookie items apply to player-owned devices (cookie items only where cookies are used)"
+  },
+  {
+   "id": "GLI-26:3.4.4",
+   "text_sha256": "dbade695b25c2c197f00545be9b007674b9b5d32746da42874aba9d4bc75672b",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Player account login conforming to MICS and jurisdictional player-account rules (GLI-16 if none)",
+    "Deposit/withdrawal and guest-play credit add/redeem methods defined in the MICS",
+    "Secure method used by venue staff to start guest play sessions"
+   ],
+   "condition": "Applies according to which session-management methods (established account or guest play) the stakeholder allows"
+  },
+  {
+   "id": "GLI-26:3.4.5",
+   "text_sha256": "2fab2b0bcee78d2ca561ead8c2e722980629b606f55e4273274d0789bb742547",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test inactivity timeout (30 minutes or regulator-defined period) with on-screen message and reactivation steps",
+    "Account sessions resume only after manual password entry; other sessions reactivated at the origination point or by property staff",
+    "Timeout during a game cycle handled as an incomplete game per 3.5.3 to 3.5.5"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.4.6",
+   "text_sha256": "6bc5ccee3b6c8010236ab217c0c3c4798c1cdfaa6cac888c89b55db9c51407b8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test of the replay last game facility, clearly marked as a replay",
+    "Replay shows the listed fields: start/end time, final outcome, credits, bet, win, player choices, intermediate phases, promotional awards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.1",
+   "text_sha256": "8479e95651fe411cce46049f477ce836a065d819954acb5c79075878bc1ab293",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Wireless Gaming System meets jurisdictional server-based system rules, or GLI-21 as referenced",
+    "Location tracking of all logged-on clients with detection of devices leaving the allowed area",
+    "Test that out-of-area devices have their gaming/operator sessions disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.2",
+   "text_sha256": "fb0e7f01d7ad88903ad435f543effdc089cde58cf822b4ddcf1b0cefe9a0a92e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests disabling/enabling all gambling, individual games and individual sessions on command",
+    "Audit log entries for each disable/enable including the reason"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.3",
+   "text_sha256": "2e6e800a3d997d9afb6ac50924b56fe5b09ec16d72687a7f3f46cb7871831c59",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that a disabled game becomes inaccessible once the current game concludes, with in-progress features allowed to finish",
+    "For pending real-life event wagers: screens explain wager handling and system can return, settle or keep bets active"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.4",
+   "text_sha256": "229359f6c24a57abd384393c8f09195d6c0ba6b0046ed50c887e74b8fb46b556",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition of incomplete game and its typical causes; used by 3.5.5 and 3.5.6"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.5",
+   "text_sha256": "d33a4947256b139df72f4bcb90496532dc6e129c8a860a6f3a503ccf5f0be388",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that an incomplete game must be resolved before another instance of the same game",
+    "Incomplete game presented on reconnection/new session; handling for no-input, single-player multi-stage and multi-player games",
+    "Held wagers reflected in player account balances"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.6",
+   "text_sha256": "d3668cf394450cd3070db4f3637ba446b5eaad689a13be7d316335e85323aa23",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Game rules/T&Cs describe handling of wagers left undecided beyond the regulator-specified period, and system can return or forfeit them",
+    "Test that wagers are returned when a system action prevents game continuation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.7",
+   "text_sha256": "13d4e91797bb5a3226fe481bae1d4412259ee4d43e3ce26e6edd2a5a4ca57c55",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test graceful shutdown without data loss and restart only after self tests, authentication of critical components and authenticated communication",
+    "Handling of master resets on other components affecting outcome, win or reporting",
+    "Restore from last backup and recovery of critical data up to the failure point"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.8",
+   "text_sha256": "adeeb2b984e468ae60b16db6dc15c8342245713a59f7bbd9a525f3b4e9b52716",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test that client device malfunctions only trigger incomplete game procedures",
+    "Mechanism to void bets and pays on system malfunction when full recovery is not possible"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.5.9",
+   "text_sha256": "d63d6ffd2fc01abdce5bde4175fd63d4c77013fd510689578c8af77277a64edb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Per-game records per session: player ID, progressive contributions, game status, table number, paytable, game ID and version (plus 3.4.6 elements)",
+    "Retention period defined in the MICS"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.6.1",
+   "text_sha256": "e891b9fa603221b807372c78edb8e9f8b6a094807ebc9a8d9f17798ff8440b4c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Game software meets jurisdictional game requirements, or GLI-11 as referenced where none exist"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.6.2",
+   "text_sha256": "18adfc250788175ac68ef6c98e21006ca3ae979bb032321b018761b8452c6b4b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Collusion/bot/unfair advantage detection and prevention mechanism",
+    "Bot warnings and reporting steps; one seat per player per table; random-table option; seated-time display",
+    "Shills/proposition players indicated; no artificial players except in free play or training modes"
+   ],
+   "condition": "System offers peer-to-peer (P2P) games"
+  },
+  {
+   "id": "GLI-26:3.6.3",
+   "text_sha256": "f40b0e8115e2173e5be7fdd69a3dd3955d541a60724b3cbdaedce4cd2a4987f5",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Help menus explain AI use",
+    "Computerized players clearly marked at the tables"
+   ],
+   "condition": "Computerized/AI players are used in free play, demo or training modes"
+  },
+  {
+   "id": "GLI-26:3.6.4",
+   "text_sha256": "4c3ab6926dbc7c8f38d0845905ad7b5d5d7d0f527a853ecbc3de8ca09744b55a",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Tournament mode uses non-cash credits/points and accepts or pays no real money",
+    "Tournament rules with the required content available in the client",
+    "Results posted in the client with event name, dates, entries, fees, prize pool and per-category payouts (reduced set for free events)"
+   ],
+   "condition": "Contests/tournaments are offered"
+  },
+  {
+   "id": "GLI-26:3.7.1",
+   "text_sha256": "e7752b6c02992c840c5551e9c1f95484c89001a143297d9432324dc74f7b0100",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "RNG cryptographic strength analysis and randomness test results per jurisdiction, or GLI-11 RNG requirements as referenced"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:3.8.1",
+   "text_sha256": "36f5d096fcc5084a9ec70d65026f0fe240fa38477b9d6d5ba0d28f5e73121bf1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Mechanism identifying taxable wins and producing the information each jurisdiction requires"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.1.1",
+   "text_sha256": "00c65c8a5bc019bd8bc27d2b901276461a71168015c2b528701c4c0f85759ebd",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Multi-factor authentication at network and device level",
+    "Where WPA2 is supported: Enterprise Mode or strong pre-shared key, and IEEE 802.11 compliant access points",
+    "Per-client password or MICS-defined secure method; fallback method at least as strong, documented in the MICS",
+    "AES-256 or equivalent; PMK lifetime 24 hours or less (or changed in scheduled maintenance per internal control) and GMK lifetime 8 hours or less"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.1.2",
+   "text_sha256": "7b1b03eddd11e09b1f53ea3fd101c06974e373bb9b4ac6e20eac31d9bc805912",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Configuration evidence that WEP is disabled on all devices (any exception is a case-by-case lab decision where WPA2 cannot be implemented)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.1",
+   "text_sha256": "71d51604604f09feafd30b3e44fb1c9cd48107798b6f91b101672b24fd0dd128",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Lab examines proposed field configuration; may give recommendations and on-site training on request"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.2",
+   "text_sha256": "b51fc2d0b000872473b322419824c5b75a67df95d1750c8e5e89702be0c7a7f0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Data classification listing sensitive data (RNG seeds/outcomes, keys, PINs/passwords, funds transfers, player tracking, download packages, outcome-affecting data)",
+    "Evidence such data is protected from eavesdropping, tampering and unauthorized alteration in transit"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.3",
+   "text_sha256": "2f0bfb7aa6c7461240a439a2875d805ae3ffac3557d022bb6965b15d20b5974d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol specification for each component showing encryption and authentication for gaming data",
+    "Evidence components behave per their protocol",
+    "Unsecured transports (e.g. Bluetooth) not used for game play, account management or other critical functions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.4",
+   "text_sha256": "b24c9dbc008bfcbc62a81db05cd1f825f312892c2ff8edf191ad369e0b736dce",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Network diagram showing an approved application-level firewall between wireless and wired systems, and alternate path arrangements with independent keys",
+    "Wireless-to-wired traffic uses the authentication and security methods of this standard"
+   ],
+   "condition": "Wireless components are used together with traditional wired systems (e.g. monitoring, ticket validation, progressive systems)"
+  },
+  {
+   "id": "GLI-26:4.2.5",
+   "text_sha256": "e9d2b6bc102f4a6cde3aa706adfd6e7c4bb59205dde088ed97a894d03fd3a08d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Client/device-to-server binding so only authorized clients can use the software",
+    "Keys/seeds not hard coded and changing automatically over time with the link",
+    "Mutual authentication; periodic re-validation at a configurable interval; session closure after a configurable number of failed attempts",
+    "Printable failed-access report with time/date, device name and hardware identifier"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.6",
+   "text_sha256": "a5a31785d141dd42955126a6043ff57f387cb07c5b3ee1914873e86467c758da",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Configuration showing one of the listed encrypted tunneling protocols secures all gaming data",
+    "Authentication back end (e.g. LDAP, RADIUS, Kerberos, directory service, local gateway database)",
+    "PKI schemes validate certificates, ideally in both directions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.7",
+   "text_sha256": "0a0ed9313dde327066922150a71d611fef13657f08ca02b4b9bca99eafb57aaf",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Redundancy/failover design so a component failure does not interrupt wireless operations",
+    "Redundant copies of audit logs and system databases with backup/restore support",
+    "Backup scheme aligned with the Disaster Recovery Policy"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.8",
+   "text_sha256": "5dc2f80a35eaa703a202dc101c08ee65c8d4c59bbb8bc1dfa1bc5f29fc791b86",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Test reload from the last viable backup with full recovery",
+    "Backup contents include significant events, audit information and site-specific configuration/security accounts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.9",
+   "text_sha256": "2e570deefc955dee1261ac75f0bb4de984982b52ea713d1008d3c03dcc2de88d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Mechanism verifying an authorized person is operating the device, run on demand and regularly",
+    "Authorization data obtained from the system at request time and not stored on the client (stationary-device exemptions case by case)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:4.2.10",
+   "text_sha256": "6aa4ef0af06684229bdd468165e68a1d74d6156b108a653885eeb41490aceca0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Functions to enroll/un-enroll and enable/disable components",
+    "Test that only enrolled and enabled components participate and that the default state is un-enrolled and disabled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.1.1",
+   "text_sha256": "5dc747f4080812fb6c3537b426e72ff0d47c78ec552e5c63e43d75fee433c361",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: the security requirements of this chapter apply to critical components (sensitive player data, RNG, wager state, their entry/exit points, networks carrying sensitive player data)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.2.1",
+   "text_sha256": "8f2eb4d60aba21ffd92ddf60718a7671b383c8e27742f7bd46c2669cfc7f5c8a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Management-approved information security policy, communicated to employees and relevant external parties",
+    "Review at planned intervals and when changes alter the risk profile",
+    "Delineation of operator and third-party responsibilities"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.1",
+   "text_sha256": "23c1f76062cb61faebce1f2c2eb81bdea352a93a06753df03136abf26780ed58",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Security awareness training records",
+    "Documented access control policy; least-access authorization",
+    "Periodic formal access rights reviews; removal/adjustment on termination or role change"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.2",
+   "text_sha256": "49bec01b2b4224e47ae6957d1aa6fb8c58d474becc44e4d942f4bc18ef031c87",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Third-party agreements covering relevant security requirements",
+    "Management review of third-party services, reports and records at least once a year",
+    "Managed change of services with risk re-assessment; access removal on contract end"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.3",
+   "text_sha256": "c09039e6dcbaec72ff95b564eff6e8c7efdeeac6a74690f71b9100e121d2747e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Asset inventory with classification and named owners",
+    "Acceptable use policy; procedures for adding and removing assets",
+    "Secure disposal of storage media from decommissioned equipment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.4",
+   "text_sha256": "dc85544cd73e8ea8901cdb15b6cb071d65ab63e845ce4d12799276e0c1ecffb9",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented key generation, expiry, revocation, change and storage processes",
+    "Method to recover data encrypted with revoked/expired keys for a defined period"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.5",
+   "text_sha256": "cdeb546c7cb0473033d60ac96cd49fe7d8fc04712293e4a5235a6309b26f3424",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Separated production, development and test environments",
+    "Developers cannot promote code to production",
+    "Documented checks preventing test software in production and raw production data in testing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.6",
+   "text_sha256": "4eedf36c8821e795958ae71b57861fc24b3c2df02fe47eda7f47b9a4a675657a",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Formal change control records: version control, reason, person, backups of prior versions",
+    "Emergency change policy, test/migration procedures, segregation of duties, documentation updates",
+    "Guidance (should): patch testing on an identical system or risk-managed alternative"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.7",
+   "text_sha256": "e8618edd2d4676044119ff3ee05a3bf6c5b9e8b3faa4f1d99553ba295716995f",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Documented incident management process with incident definition and reporting channels",
+    "Procedures for handling, root-cause analysis, communication, authority reporting, forensic evidence and controlled recovery"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.3.8",
+   "text_sha256": "4a52e99cc6d3467e52cc427ffb4caa9a3ddee5ac05555c8e22ef6136571776ac",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Disaster recovery plan covering data storage method, invocation criteria, physically separate recovery site and technical recovery guides",
+    "Business continuity plan for resuming administrative operations across relevant scenarios"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.1",
+   "text_sha256": "f7ada1c260a04cee313b870a388a119e11beba8f4a7fe1e5d31ee037d63a5233",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Self-monitoring of critical components (hosts, network devices, firewalls, third-party links)",
+    "Procedure to take failing components out of service until the fault is shown rectified"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.2",
+   "text_sha256": "dfdb82ae8108713a1a01dc1fa1c56f0e1d8d4e04b649e7756664223d300cd240",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Primary DNS server in a secure data center with restricted logical/physical access",
+    "DNS configuration disallowing zone transfers to arbitrary hosts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.3",
+   "text_sha256": "ee3471bd8c778b760597cffa12ed1a1cfc4873597f2bf93ebf437b42693232c8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Clock synchronization to an agreed time source with periodic skew checks",
+    "Audit logs of user, admin/operator activity, exceptions and security events, protected from tampering",
+    "Detection of any access/change to records and logs, showing who and when",
+    "Documented periodic log review with records; fault logging; log-full handling on limited-storage appliances"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.4",
+   "text_sha256": "bcec3720112961156c61d1e6667b5320f4a3d0ec0f44b555824f63451d621d95",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Cryptographic controls policy",
+    "Message authentication for data needing integrity; certificates from an approved organization",
+    "Periodic management review of algorithms and process to fix or replace weak ones",
+    "Encryption keys stored only in encrypted form under a different method or key"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.5",
+   "text_sha256": "42e0913ed6fce0cef8d5a8b169ec412a75bb746b406b6b3ff92999f5d52966fc",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "process_audit",
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Formal user registration/de-registration; unique user IDs; documented generic accounts",
+    "Password management process and policy (length, complexity, lifespan); secure log-on",
+    "Additional authentication for remote users; logging of physical and logical access",
+    "Policies on equipment identification, connection-time limits, utility programs, mobile computing and telecommuting"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.6",
+   "text_sha256": "54ddfc359ed4dad687258dc1a9a471b4f0d54089dc2ef1c9099bedcfe50d08ce",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test",
+    "report_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "IDS/IPS covering internal/external traffic, DDoS, shellcode, ARP spoofing and MITM indicators",
+    "Rogue device and rogue access point scans (quarter or MICS-defined frequency) with automatic disabling of rogue devices",
+    "Wireless access history log kept for 90 days or the MICS-defined period",
+    "Network change logs; redundant VM instances on separate hypervisors; periodic network security test reports"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.7",
+   "text_sha256": "cb26077db7f2f0b08e73305cfce8be30df8bf1d43c41014cef9015bffe1b8731",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "configuration_review",
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Dedicated hardware application-level firewall with only firewall applications and limited admin accounts",
+    "Default-deny rule set; rejection of impossible source addresses",
+    "Audit logs of rule changes and connection attempts (90 days retention and monthly sampling per text); communication disabled if log full",
+    "Configurable failed-connection threshold with operator notification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.8",
+   "text_sha256": "c2b382845839c5b5ea8731e9268d2c8d0a6a5b6f4f42ffa289ab44526eb933f6",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Regulator authorization for remote access and ability to disable it",
+    "Remote connections limited to those permitted by the firewall and system settings",
+    "No unauthorized remote user admin, database or OS access; automatic remote access activity log"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.4.9",
+   "text_sha256": "a0a2ad9b5c99632f1e322849f497fab9e7e2f5847c07643edf293d2241863faf",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Backup policy with records of regular backups and restore tests"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.5.1",
+   "text_sha256": "bfd0f8bc5da295cbae804315af2b3e108fc6e8958635a5a8a0df08d769de8c27",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Facility protection against fire, flood and other disasters",
+    "Security perimeters and entry controls limiting access to authorized personnel",
+    "Secure access log and intrusion detection with logging of unauthorized attempts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.5.2",
+   "text_sha256": "fd4cbcc595f34308fc560f5d1baf493f406a4f0f58a46b9500fd3e53901402d4",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Servers located in a secure area restricting unauthorized access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-26:5.5.3",
+   "text_sha256": "10e5b9ad1cc66bc88b3dab9b9e9d492e8f2a5bf92cdc0a8713acfbceacc8050e",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Adequate primary power and UPS for logic and data storage components",
+    "Cooling and fire protection",
+    "Protection of power and data cabling from interception or damage"
+   ],
+   "condition": null
+  }
+ ]
+}

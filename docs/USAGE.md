@@ -220,8 +220,25 @@ changed records, once two versions are imported.
 {"components": ["interactive_gaming", "cashless"], "online": true, "max_gig": "GIG2"}
 ```
 
-Components: `interactive_gaming`, `event_wagering`, `gaming_device`, `cashless`, `promotional_system`,
-`card_shuffler`. Every suggestion quotes the scope clause it is based on. It is a suggestion; the user confirms.
+Components and the standard each suggests:
+
+| Component | Standard | Component | Standard |
+| --- | --- | --- | --- |
+| `interactive_gaming` | GLI-19 | `kiosk` | GLI-20 |
+| `event_wagering` | GLI-33 | `client_server` | GLI-21 |
+| `gaming_device` | GLI-11 | `electronic_table_game` (no live dealer) | GLI-24 |
+| `cashless` | GLI-16 | `dealer_table_game` (live dealer) | GLI-25 |
+| `promotional_system` | GLI-18 | `wireless` (supplementary) | GLI-26 |
+| `card_shuffler` | GLI-29 | `player_user_interface` | GLI-28 |
+| `progressive_jackpot` | GLI-12 | `raffle_system` | GLI-31 |
+| `monitoring_system` | GLI-13 | `live_gaming_studio` | GLI-LGS |
+| `finite_ticket_system` | GLI-14 | `vendor_ancillary` | GLI-GSF-3 (with GSF-1) |
+| `bingo_keno` | GLI-15 | `change_management_program` | GLI-CMP (guide) |
+| `bonusing_system` | GLI-17 | `gli_submission` | GLI-CSR (what to send GLI) |
+
+GSF-1 is also suggested when the chosen standard's own text points to the Gaming Security Framework (GLI-12,
+GLI-13, GLI-16, GLI-19, GLI-33, GLI-LGS, GSF-3) or when `online` is given. Every suggestion quotes the scope clause it is
+based on. It is a suggestion; the user confirms. The five GLI policies are reference only and are never suggested.
 
 ### Assess and report
 

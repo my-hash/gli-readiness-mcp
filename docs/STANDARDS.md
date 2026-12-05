@@ -21,24 +21,24 @@ is built from the **English** PDFs only.
 | Standard | Title | Version | Languages | Interpretation notes |
 | --- | --- | --- | --- | --- |
 | GLI-11 | Gaming Devices | 3.0 | | Yes |
-| GLI-12 | Progressive Jackpots | 3.0 | EN/ES | Not yet |
-| GLI-13 | Monitoring and Control Systems and Validation Systems | 3.0 | | Not yet |
-| GLI-14 | Finite Scratch Ticket and Pull-Tab Systems | 2.2 | EN/ES/PT | Not yet |
-| GLI-15 | Electronic Bingo and Keno Systems | 1.3 | | Not yet |
+| GLI-12 | Progressive Jackpots | 3.0 | EN/ES | Yes |
+| GLI-13 | Monitoring and Control Systems and Validation Systems | 3.0 | | Yes |
+| GLI-14 | Finite Scratch Ticket and Pull-Tab Systems | 2.2 | EN/ES/PT | Yes |
+| GLI-15 | Electronic Bingo and Keno Systems | 1.3 | | Yes |
 | GLI-16 | Cashless Systems and Technologies | 3.0 | | Yes |
-| GLI-17 | Bonusing Systems in Casinos | 1.3 | | Not yet |
+| GLI-17 | Bonusing Systems in Casinos | 1.3 | | Yes |
 | GLI-18 | Promotional Systems in Casinos | 2.1 | | Yes |
 | GLI-19 | Interactive Gaming Systems | 4.0 | English only | Yes |
-| GLI-20 | Kiosks | 2.0 | | Not yet |
-| GLI-21 | Client-Server Systems | 2.2 | | Not yet |
-| GLI-24 | Electronic Table Game Systems | 1.3 | | Not yet |
-| GLI-25 | Dealer Controlled Electronic Table Games | 1.2 | | Not yet |
-| GLI-26 | Wireless Systems | 2.0 | | Not yet |
-| GLI-28 | Player User Interface Systems | 1.0 | | Not yet |
+| GLI-20 | Kiosks | 2.0 | | Yes |
+| GLI-21 | Client-Server Systems | 2.2 | | Yes |
+| GLI-24 | Electronic Table Game Systems | 1.3 | | Yes |
+| GLI-25 | Dealer Controlled Electronic Table Games | 1.2 | | Yes |
+| GLI-26 | Wireless Systems | 2.0 | | Yes |
+| GLI-28 | Player User Interface Systems | 1.0 | | Yes |
 | GLI-29 | Card Shufflers and Dealer Shoes | 1.0 | | Yes |
-| GLI-31 | Electronic Raffle Systems | 1.1 | | Not yet |
+| GLI-31 | Electronic Raffle Systems | 1.1 | | Yes |
 | GLI-33 | Event Wagering Systems | 2.0 | English only | Yes |
-| GLI-LGS | Live Gaming Studio Guide | 1.0 | | Not yet |
+| GLI-LGS | Live Gaming Studio Guide | 1.0 | | Yes |
 
 ## GLI Gaming Security Framework (GSF)
 
@@ -46,27 +46,31 @@ is built from the **English** PDFs only.
 | --- | --- | --- | --- | --- |
 | GLI-GSF-1 | GIS Common Controls Audit (with CIS Controls v8.1.2 safeguard wording) | 1.1 | EN/ES/PT | Yes |
 | GLI-GSF-2 | Gaming Technical Security (GTS) Assessment | 1.0 | EN/ES/PT | Yes |
-| GLI-GSF-3 | GIS Vendors Audit | 1.0 | EN/ES | Not yet |
+| GLI-GSF-3 | GIS Vendors Audit | 1.0 | EN/ES | Yes |
 | GLI-GSF-4 | GIS Land-based Audit | 1.0 | EN/ES | Yes |
 | GLI-GSF-5 | GIS Online Audit | 1.0 | EN/ES/PT | Yes |
 
 ## GLI guides and policies
 
-| Document | Catalogue key | Version | Languages |
-| --- | --- | --- | --- |
-| Change Management Program Guide | GLI-CMP | 1.0 | EN/ES |
-| Composite Submission Requirements | GLI-CSR (this tool's key: GLI gives the document no short designation) | 2.0 | EN/ES |
-| ISO/IEC 27001 Audit Process Policy | GLI-PC-PS-003 | revised 2026-03-12 | |
-| Impartiality Policy | GLI-PC-PS-001 | revised 2026-03-12 | |
-| Complaint and Appeals Procedure | GLI-WI-PS-008 | revised 2026-03-12 | |
-| Rules for use of Certification Mark and Logo | GLI-WI-PS-010 | revised 2023-12-14 | |
-| Candidate Privacy Notice | GLI-FM-HR-163 | dated 2022-03-30 | |
+| Document | Catalogue key | Version | Languages | Interpretation notes |
+| --- | --- | --- | --- | --- |
+| Change Management Program Guide | GLI-CMP | 1.0 | EN/ES | Yes |
+| Composite Submission Requirements | GLI-CSR (this tool's key: GLI gives the document no short designation) | 2.0 | EN/ES | Yes (see the clause-number caveat below) |
+| ISO/IEC 27001 Audit Process Policy | GLI-PC-PS-003 | revised 2026-03-12 | | No: reference only |
+| Impartiality Policy | GLI-PC-PS-001 | revised 2026-03-12 | | No: reference only |
+| Complaint and Appeals Procedure | GLI-WI-PS-008 | revised 2026-03-12 | | No: reference only |
+| Rules for use of Certification Mark and Logo | GLI-WI-PS-010 | revised 2023-12-14 | | No: reference only |
+| Candidate Privacy Notice | GLI-FM-HR-163 | dated 2022-03-30 | | No: reference only |
 
 The guides are imported like the standards. The five policies and notices have no clause or version numbers, so
 each is keyed by GLI's document ID and versioned by its revision date, and each headed paragraph is a record keyed
 `p<page>.<n>` (the PDF page and the order of the heading on it). They describe how GLI runs its ISO/IEC 27001
 certification and recruiting, so they are reference material rather than requirements a product is reviewed
 against, and `suggest_scope` never suggests them.
+
+Composite Submission Requirements notes describe what to include in a submission to GLI. 42 of its 52 clause
+numbers were inferred from their position (see below), so each note is keyed to the catalogue's number, not
+necessarily the number printed in the PDF: check the clause number against the PDF before citing it.
 
 ## Other
 

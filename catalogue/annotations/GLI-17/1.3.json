@@ -1,0 +1,335 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-17",
+ "version": "1.3",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-17:1.1.1",
+   "text_sha256": "d535517b8cd609ac98299b11ed156cc00cbe2891bee96a3c9e72db31a49776c4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: awards based on player account activity fall under GLI-18; parameters and eligibility set by the property per MICPs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.1.2",
+   "text_sha256": "352b6265ba4cfff7a9a13e06241d38049098ff10e5694cb815ff09e076155d1e",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Plan for both certification phases: lab testing with EGDs and equipment assembled, and on-site testing of communications and setup on the casino floor before go-live"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.2.1",
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.3.1",
+   "text_sha256": "4a2d7697c52785710eb1fa716d1dd23cc1679fb9caf28fa069764d941b89a662",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.3.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.3.3",
+   "text_sha256": "6c7324e738ec07fa40e8eb6f026142cf833de8fea5339f11edb3322bbd41967a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope: Bonusing Systems and device requirements needed for certification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.3.4",
+   "text_sha256": "85a4406649ec7ea07576cd51f0aa31f38a4d7cc37d163666b60141eb34dae32c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: cashless falls under GLI-16 and promotional systems under GLI-18"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:1.4.1",
+   "text_sha256": "ba88aafa2ff5a209ba434b3e56efd5fd385cb7bb4115a720254e6d4e8309c4c8",
+   "applicability": "informative",
+   "domain": "process",
+   "verification": [],
+   "evidence_needed": [
+    "Identify applicable GLI-11, GLI-13 and jurisdictional MICPs (not covered by this tool)",
+    "NOTE: bonuses should be formally submitted to the local regulator for written approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.1",
+   "text_sha256": "17039ff01e6265743d085490e26a847f6aad47067b1286d37825a9d56aa16acb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Bonus gaming devices must also meet GLI-11 and GLI-13 requirements"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.2",
+   "text_sha256": "9b4851fd6b384633fd1e495530ebab8c7d2a7938a511cbbe2e7652dc88f96e6b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the device meets the GLI-11 Configuration Setting requirements as referenced"
+   ],
+   "condition": "Gaming Device allows Bonusing as a selectable feature"
+  },
+  {
+   "id": "GLI-17:2.1.3",
+   "text_sha256": "6d6bfa1008d09621f396d777ad75732e8c6c182336dc166a0545caeb48ce1040",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recall of the last 25 monetary transactions received from the host (or a single 100-event log if cashless and/or host-promotional features are also enabled)",
+    "Displayed fields: transaction value, time and date"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.4",
+   "text_sha256": "3c75a04cf507271aa2999a015c009027da0e46c17f2686ffa4a3d923e711d535",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test Coins-Out does not reflect host-paid bonus wins",
+    "Machine Paid External Bonus Payout reflects bonus wins paid by the device",
+    "Attendant Paid External Bonus Payout reflects hand-paid bonuses only (not credit-meter); bonus transfers resulting in handpay increment it",
+    "If the protocol lacks that meter: alternative method to audit hand-paid bonus awards"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.5",
+   "text_sha256": "115709e967fc4ca7240cfd0d9423513516f200c6db5e56305975fbbd821fec4f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (should): patrons able to identify participating machines (method per jurisdiction, e.g. host message or sticker)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.6",
+   "text_sha256": "d77af3d3ad4d0d91c0e4281bf94949b1b3240cdeca1bc4dc3d4e6fb30e32bd88",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Gaming device displays the bonus win amount",
+    "Meters and logs reflect all bonus transactions",
+    "Notification method (host message, sounds, visuals) acceptable to the jurisdiction"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.1.7",
+   "text_sha256": "9cf9b11532e80d277d42c8d3adf3fe7bf739500c42ac200b00a2e061c9c0fa2d",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Display of qualifying parameters and/or event frequency and award-specific info (e.g. current multiplier)",
+    "Disclaimers as the jurisdiction requires"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.2.1",
+   "text_sha256": "8016149eab18acc6cfb8be71016203d2a107c826a8532235c07a7a840f3f3954",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure mechanism on the host for changing bonus parameters",
+    "Communications robust enough that failed bonus transactions are identified and logged for audit/reconciliation"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.2.2",
+   "text_sha256": "08d2d51ce565814a53b9d5f346abf8305d828105d7debb1f1865a9bc5094a667",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Communication-failure reason shown to patron or available in a game/system diagnostic function",
+    "System detects failed bonus payment and notifies casino personnel for manual payment procedures"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.2.3",
+   "text_sha256": "803d83efc7ba30d453fcaa95329183db3251ec558533f9973f1424c0c694e68e",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Log of changes to factors affecting bonus frequency or amount: who, parameter, time/date, before/after values, reason",
+    "Jurisdictional controls on critical parameter changes"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.2.4",
+   "text_sha256": "7180da15cfc94f57ae074e33f81f139ee978253fab4c1b3c5d02728f74b06257",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Network hubs in a locked/monitored room or area; node access needs valid login and password",
+    "Limited number of stations able to access critical bonusing applications or databases",
+    "Limited set of users with rights to adjust critical parameters"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.2.5",
+   "text_sha256": "6b45b7968a423424f823af283d35c734365125d65481c7b6dfa05a6807e1d72c",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Diagnostic activity at device/system attributed to specific individuals",
+    "Bonus diagnostic activity affecting machine meters auditable by the regulator"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.3.1",
+   "text_sha256": "44b1ebdc16453c6b682c8c41e8fb059e2d516fc62ed5afe12c68c307a7fcd045",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Logs of all completed bonus transactions with the same information as gaming machine audit logs",
+    "Log filters by machine number, time/date and type"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.4.1",
+   "text_sha256": "9d97150ccebec5d93927f30ea156d906233bf7c8bf9d2d57a196a2b5411d8580",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Bonus Summary and Detail reports (machine number, amount, date/time, bonus type)",
+    "Bonus Meter Reconciliation reports: device bonus meters vs host bonus activity",
+    "Auditing report of critical parameter modifications",
+    "Report or method comparing theoretical vs actual hold of bonusing devices"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-17:2.5.1",
+   "text_sha256": "276adb7796aa15d292104756daa483851ab1753024dbff5d7b2420c7700a12fe",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence against the GLI-11 Mechanical Based RNG Games requirements as referenced"
+   ],
+   "condition": "Bonus system uses an electro-mechanical system based RNG"
+  }
+ ]
+}

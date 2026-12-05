@@ -1,0 +1,569 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-25",
+ "version": "1.2",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-25:1.1.1",
+   "text_sha256": "655947e845aa1943d803f93007b9e9975a81a58d3540a7ee8e85beae7466071d",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.1.2",
+   "text_sha256": "bf89c5efbd8c3426b67d392b04036ab94faf41c6b2134a90a6694788cf381a6a",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.2.1",
+   "text_sha256": "97faf4ad7e40d1ce0883c4e9090b4ce11c9fb34cc7199ef762a540b3ae2d6957",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: electrical, health and safety testing are left to specialist labs and are the manufacturer/purchaser/operator's responsibility unless the standard says otherwise"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.2.2",
+   "text_sha256": "9388ad6aa7f1f8604005db8dcea62b4bcc35e68c39cc5b45c8cdc0913dc114b3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.3.1",
+   "text_sha256": "4fc6032b94c521793c30f529972478f75fab275814370140e11bbb16a3c31347",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: GLI-11, GLI-12, GLI-13, GLI-16, GLI-17 and GLI-18 may also apply depending on game features",
+    "GLI-25 covers dealer-controlled ETGs needing a live dealer; ETGS without a live dealer fall under GLI-24"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.4.1",
+   "text_sha256": "51465026dd0e85671aa2178e8e3144335f26029049d67fe00bbf87f18cdc98a0",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: use GLI-25 only where the electronic table game requires a live dealer; classification as table game vs gaming device (GLI-11) is left to the jurisdiction"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:1.5.1",
+   "text_sha256": "ce4833cdb38931383cb79ac674d80ad40878217bdf37fced1c5707271ab15dd3",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Plan for possible two-phase testing: laboratory testing and on-site testing after initial install to confirm security configuration"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.1",
+   "text_sha256": "8135a2435753d96460e09fcec4de2ddb689f4a60af0062a9ad71a3e93bc151b4",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Statement of whether the ETG runs as part of a standalone table game system (chapter applies) or with an external gaming system",
+    "If external: mapping to the game-level and communication requirements of the appropriate GLI standard"
+   ],
+   "condition": "Chapter applies when the ETG operates within a table game system independent of any external gaming system; ETGs operating with external systems must instead meet the appropriate GLI standard's game and communication requirements"
+  },
+  {
+   "id": "GLI-25:2.2.1",
+   "text_sha256": "98cbda61caefd991a01e14b52d8fe8672f79d636f962a307b14c679fdfa2c625",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "System clock showing current time (24hr format) and date",
+    "Evidence the clock is used to timestamp significant events and configuration changes and as the reporting reference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.2.2",
+   "text_sha256": "98e995125d780d2c4843c0afb5813a31333ec27c187cd98af51307de06e4a94e",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Clock synchronization facility across system components and test showing no conflicting time information"
+   ],
+   "condition": "Multiple clocks are supported in the system"
+  },
+  {
+   "id": "GLI-25:2.3.1",
+   "text_sha256": "3994f8a9578276a77aced7c68d062ed776d7a7a694cbbec7c03f29b5034b058d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Network diagram showing all communications, including remote access, pass through at least one approved application-level firewall",
+    "Evidence there is no alternate network path"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.3.2",
+   "text_sha256": "32d42e4e5ba1365e62fa9fbff22fb8f5ff3e4711e0526c265d9331179fbfd766",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Firewall audit log covering configuration changes, successful/unsuccessful connection attempts, and source/destination IP, port and MAC addresses",
+    "Test that a full audit log disables all communications and raises an error event"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.3.3",
+   "text_sha256": "c57b48ad26e26b4c56e92b0edc168631bc703a079b47e9eda6a3e1898ee04312",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration of on-line comprehensive search of the significant event log"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.3.4",
+   "text_sha256": "30f8821adf455b250b4c89cb9a004e32033544f2ba4147ac8e5d78ff1f06a907",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Role-based or user name/password (or PIN) access control design",
+    "Lockout or administrator notification/audit entry after a set number of failed logins; login attempt records (date/time, username, success/failure)",
+    "Evidence no generic user accounts exist on servers and significant logs cannot be altered without supervised access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.3.5",
+   "text_sha256": "40667aadec69fb0237a0ec59ea34deee9bb9500a4e5e73164e209e4e48b383da",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Supervised access controls preventing alteration of accounting and significant event data",
+    "Sample audit log for a financial data change showing element, before/after values, time/date and user"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.4.1",
+   "text_sha256": "e1661dbbad9f38b2c4bf2c4fb84572e8dee2a2fde66ab8e9bc388e608fd01cc1",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Definition: remote access is any access from a component outside the trusted network"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.4.2",
+   "text_sha256": "2a6ae5e1bd0286df3df3efcbb448141edf6963138eeabe6426769ce5a7b1b3b2",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "process_audit"
+   ],
+   "evidence_needed": [
+    "Remote access authentication settings for systems connecting via the firewall",
+    "Remote Access User Activity log kept by both property and manufacturer (authorized by, purpose, logon name, time/date, duration, activity)",
+    "Controls preventing unauthorized remote user administration, database and operating system access; firewall for continuous remote access subject to jurisdictional approval"
+   ],
+   "condition": "Remote access is permitted"
+  },
+  {
+   "id": "GLI-25:2.4.3",
+   "text_sha256": "80b83e250e62bc4611d80e7f6127f917427cc6933ddf781d3d65e69d717f8040",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Self-monitoring of critical interface elements (hosts, network devices, firewalls, third-party links) with administrator notification of non-catastrophic errors",
+    "Evidence monitoring runs at least once every 24-hour period and at each power-up and power reset"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.5.1",
+   "text_sha256": "7d2f8a4b131deb574d8945e4ad7d7b3ea279495951a1a692c924ac8652a41d4d",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Architecture showing redundancy so that a single component failure does not stop gaming",
+    "Redundant copies of log files and/or system database with backup and restore support"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.5.2",
+   "text_sha256": "5a334e013b779e0f9060ec4c8d511b9b0d5daa91479eb7c95177e968232c3adf",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Recovery procedure and test reloading from the last viable backup after catastrophic failure",
+    "Backup contents (recommended: significant events, accounting, auditing and site information)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.6.1",
+   "text_sha256": "fe5627e51e3007f824c97ded8038ba03bac9ef7d6dc4af7b637047db7b617a22",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation showing error detection and/or recovery mechanisms",
+    "Encryption used (DES or equivalent, with secure seeds or algorithms) or the alternative measure for regulator-approved case-by-case review"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.7.1",
+   "text_sha256": "ae8085b1575f29b189eba95f06c40432bf4af27b1aa6f0f36e403d9f7d3c3823",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Product safety compliance marks (lab may inspect for these; non-gaming compliance is the manufacturer's responsibility)",
+    "Evidence the RNG and selection process (if implemented) are impervious to external interference",
+    "ESD test results (maximum 27KV air discharge) showing recovery and completion of interrupted play without loss of critical data and without operator intervention"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.7.2",
+   "text_sha256": "6de8d9310d616f48d95e02de4bdab3bdd1cafddaeb5b03f86ba635bc1ef94b63",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Secure area for servers/system components with access limited to authorized personnel",
+    "Recommended: access logging outside the secure area with time, date and identity, retained for a minimum of 90 days"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.8.1",
+   "text_sha256": "55c4b1f7888d36694835cd06a2a453f20f2cb4f1b09a748edb5e5d1b7d5060c5",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG is statistically independent, conforms to the desired distribution, passes recognized statistical tests and is unpredictable"
+   ],
+   "condition": "Electronic table game uses an RNG"
+  },
+  {
+   "id": "GLI-25:2.8.2",
+   "text_sha256": "41db71ba42a64ae76539a87c0e8664614bddcc54f368537f179764e14d3db933",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence all outcome combinations are available for selection at each play (unless denoted by the game)",
+    "Evidence of no secondary decision after outcome selection (no near miss)",
+    "Protocols protecting the RNG and selection process from associated equipment"
+   ],
+   "condition": "Electronic table game uses an RNG"
+  },
+  {
+   "id": "GLI-25:2.8.3",
+   "text_sha256": "3126896ef808889642484389cf5db87fa560e801e90feaa88f4d63ded55b9cd4",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Note: the lab may apply recognized statistical tests (chi-square, gap, poker, runs, serial correlation, etc.) at a 99% confidence level"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.8.4",
+   "text_sha256": "959c4aabbbcb478130022bf3225204bd115184ffcabcaa5e8cca504de88b4dc8",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the RNG cycles continuously in the background between games and during play at an untimeable speed, with any interrupt-suspension gaps kept minimal"
+   ],
+   "condition": "Electronic table game uses an RNG"
+  },
+  {
+   "id": "GLI-25:2.8.5",
+   "text_sha256": "0c96f212a7710f63c2d5a871b76b086cbab2650fa58f290100dafc54d875855b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Seeding design: first seed from an uncontrolled event and a random change in the RNG process after every game",
+    "If no random seed is used: evidence that games will not synchronize"
+   ],
+   "condition": "Electronic table game uses an RNG"
+  },
+  {
+   "id": "GLI-25:2.8.6",
+   "text_sha256": "5cb826e69b643b78d7874d0168f9cd4cadb4c339b5ba762723b7dc00981bb157",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Probability analysis showing the simulated game matches live-game probabilities (e.g., single and double zero Roulette at 1 in 38), unless otherwise denoted on the display"
+   ],
+   "condition": "Game simulates a recognizable live game (Poker, Blackjack, Roulette, etc.) and uses an RNG"
+  },
+  {
+   "id": "GLI-25:2.8.7",
+   "text_sha256": "986d0a42bb2583bcfb2b28f852aa4bec123800390c2570a699d58ab21ac9f6c0",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Card dealing logic: fair draws from a randomly shuffled deck, replacement cards drawn only when needed (or pre-drawn and used sequentially)",
+    "Evidence removed cards are not returned except per game rules and are not discarded adaptively"
+   ],
+   "condition": "Game depicts cards being drawn from a deck"
+  },
+  {
+   "id": "GLI-25:2.9.1",
+   "text_sha256": "733f32e8dd688c31e5d0e7e40b32c5dbd72c77975a7744ee5a2da7db18e1e2cb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the critical memory error-identification methodology (signatures, checksums, multiple copies, timestamps, validity codes, etc.)",
+    "If alternate storage media is used: how equivalent critical data integrity is maintained"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.9.2",
+   "text_sha256": "e013fc0dc2d82d10e60eb7b9d98bb2ec0243cbfa1ddcab4b3e52d3490fe657c3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence comprehensive critical memory checks run after game initiation and before outcome display, with highly accurate failure detection",
+    "Recommended: continuous monitoring for corruption"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.9.3",
+   "text_sha256": "506e38f47937bf3a746f8742f87be5ce85b5ea779ec0e1ee47fd7f04621aa2c2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing unrecoverable critical memory corruption causes a tilt that does not auto-clear, stops the game and immediately halts external communication",
+    "Procedure for full NV memory clear by an authorized person"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.9.4",
+   "text_sha256": "5e547634f2c45f22feaa6905be1da7d6384632ff360f9dac8f308b961ece3d90",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: non-critical NV memory space need not be validated"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.10.1",
+   "text_sha256": "695b49738e54c9d3faeb8d7fa3b9dc1c0d58106e707e02331bd7328141659080",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Program storage devices housed in a fully enclosed, locked logic compartment",
+    "Software ID and revision marking (or attendant menu display for multi-program media)",
+    "Self-validation at each processor reset and on first use; optical media non-rewriteable with session closed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.11.1",
+   "text_sha256": "c8543c7fbbcfb80432f1c21878cdfe8dc1034efa613d549a9848264a1c8ecb39",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "EPROM storage: checksum at minimum (CRC of at least 16-bit recommended)",
+    "Non-EPROM storage: detection of unauthorized/corrupt elements on access using a hash with digest of at least 128 bits; failed authentication error requiring operator intervention to clear",
+    "Alterable media: unused-area and structure integrity checks, and a modification record of at least the last 10 changes with date/time, component, reason and validation info"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.11.2",
+   "text_sha256": "6f9a2dac448028fd64266361c61488d1a7c73b89d8497459e9c69c3dbf204f48",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Labels on non-modifiable program storage devices identifying software and revision level"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.11.3",
+   "text_sha256": "15de34d26e1ae585d7fffbdcb12e94f4ff79a549e51e73da908a5d12825ab814",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Independent integrity check method for servers and integrity-affecting components (third-party device, interface port, or removable media) for lab evaluation",
+    "If the authentication program is embedded in game software: written test lab approval obtained before submission"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-25:2.12.1",
+   "text_sha256": "8beb4cbc9c89f919f827ac10ae08a69c255abcb2838e6fe1f4df2006751da6ef",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "hardware_inspection",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Identification of thin or thick client architecture for player interface terminals",
+    "Mapping of terminals to jurisdictional gaming device hardware/software requirements (GLI-11 should be used where none exist)",
+    "Operational procedures, submitted to the test lab, for requirements that cannot be met because of live dealer manual intervention"
+   ],
+   "condition": null
+  }
+ ]
+}

@@ -1,0 +1,1228 @@
+{
+ "schema_version": "1.0",
+ "standard": "GLI-13",
+ "version": "3.0",
+ "label": "INTERPRETATION by Claude (AI). Not GLI text and not GLI guidance. Each entry is derived only from the wording of the record it annotates; check against the GLI text before relying on it.",
+ "annotated": "2026-12-05",
+ "vocab": {
+  "applicability": {
+   "requirement": "the text states a requirement (shall/must)",
+   "conditional": "a requirement that applies only when the quoted condition holds",
+   "informative": "background, scope or guidance; no requirement of its own"
+  },
+  "domain": {
+   "code": "mainly met in software",
+   "hardware": "mainly met in physical design",
+   "process": "mainly met by operator/supplier procedures or documentation",
+   "mixed": "needs more than one of these",
+   "n/a": "informative"
+  },
+  "verification": [
+   "code_review",
+   "functional_test",
+   "configuration_review",
+   "hardware_inspection",
+   "documentation_review",
+   "process_audit",
+   "report_review"
+  ]
+ },
+ "annotations": [
+  {
+   "id": "GLI-13:1.1.1",
+   "text_sha256": "d43a6175cb2a3ed93be03d65a9407d5e71805ca5b92028903d0107e234099f1c",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.1.2",
+   "text_sha256": "92ebd60f6b15f69437defce5e0026ed18bb71fde5c426d559aa61188a93b711f",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.1.3",
+   "text_sha256": "ed96b6ed0bead6c6f0be298af8af737aaf7e77a34394568b9343ce2092987a91",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.2.1",
+   "text_sha256": "d78ee25e9de9a4850157e47bb82cdab440a1a3b49ba481d86b90ecadcba8d1bc",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: operator internal controls (AML, financial, business processes) are left to operational audits, not lab testing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.2.2",
+   "text_sha256": "0aa6d9a3d19fc78acdbb571a68308c05c8edb3a97fecfd30ebfe5d4b6485f072",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Interpretive note: technology not mentioned is not thereby prohibited"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.2.3",
+   "text_sha256": "86a6bcd2370a9fe88917722a84d233f995bb78239156b4efe93944c5635367f3",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.3.1",
+   "text_sha256": "f082a3b56f8eacfd4df318ab1c20c4c2885ddaddc180ed505b6276f08aceac66",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: other GLI standards may apply depending on the system's technology"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.3.2",
+   "text_sha256": "91c7556c0e359efdc62fdce8304ffd258141f203fa125eef2c6991bb199ff113",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: regulator MICS govern internal processes and controls for the production environment (not covered by this standard)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.3.3",
+   "text_sha256": "82be0a6f9ad054a3a63544da87a69a29e2a35445e79ff1ed29c4902cf2b56017",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Guidance (strongly recommended): adhere to GLI-GSF; its security controls and testing are assessed in evaluations of the production environment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.4.1",
+   "text_sha256": "3622e3bd1e7cc6da34bf8a3ba7c1ef7cb6aa7b822cf62d79d3809b9ff65bc1ac",
+   "applicability": "conditional",
+   "domain": "process",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Component inventory identifying which parts monitor/control equipment, validate wagering instruments, or otherwise affect revenue reporting",
+    "Submission record to the test lab for each revenue-affecting component (e.g. player tracking features embedded in the system)"
+   ],
+   "condition": "A Gaming System component not specified in this document impacts revenue reporting"
+  },
+  {
+   "id": "GLI-13:1.4.2",
+   "text_sha256": "57e6074cca757717343ce71e4047a7aa793f740dab130a35817f5b01a4b0077c",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "documentation_review",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "The production configuration chosen by the operator, communicated to the test lab so it can build a functionally equivalent test environment",
+    "Agreement between supplier and operator on who meets which requirements (as decided by jurisdiction stakeholders)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.5.1",
+   "text_sha256": "08c9586f97aba1d54700af3931faba482d89727d57e9a22e40d18e0cc46c2cff",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: unaltered COTS components need no certification; for MOTS only the modifications are certified, unless the regulator directs otherwise",
+    "Note: on-site testing may be conducted on request or where the regulator requires"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:1.5.2",
+   "text_sha256": "1f2774176092de9d53f628426261c949b35fa48ff387f169ae32fc16d57f73fb",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: the regulator may require periodic internal controls audits (MICS) and technical security assessments (GLI-GSF)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.1.1",
+   "text_sha256": "50d2b979d56869fae1cec7d6e7ef89be5969549d2cb8e398b7a157e3a6ed9c75",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Architecture diagram of all sites and components and the communication between them",
+    "Evidence that the system as a whole, including inter-site communication, meets the applicable requirements"
+   ],
+   "condition": "The Gaming System is made up of multiple computer systems at various sites"
+  },
+  {
+   "id": "GLI-13:2.2.1",
+   "text_sha256": "bae6e75cfe210683a3922edfab9ba1d4444fc0091778eeaa70f82af0139d8fab",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence the internal clock time-stamps all transactions, configuration changes and significant events",
+    "Reports showing the system clock is used as their reference"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.2.2",
+   "text_sha256": "0b8458afaec11f497db51895919d12ff052978ee939d1be7fe51961465834283",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Description and configuration of the time synchronization mechanism across all system components",
+    "Test showing component clocks stay synchronized and correctly set"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.3.1",
+   "text_sha256": "35763a2377795fe1a1479bb01f026ece26f093bf448eba1048037cc36da3fb15",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "On-demand self-verification of critical control program components using a hash with a digest of at least 128 bits (or a method reviewed case by case)",
+    "List of components covered: executables, libraries, configurations, OS files, reporting components, database elements affecting operations",
+    "Test showing a verification failure indication when a component is altered"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.3.2",
+   "text_sha256": "79576047c30f96cc42906b2308f32b0ce4250f385db1db664b31e3165df944e8",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Documented independent third-party verification procedure for each critical control program component, independent of system process/security software",
+    "Integrity check method made available to the test lab for evaluation before approval"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.1",
+   "text_sha256": "56818ee94e2cb2c6ee6239082b6f38b37101b274c17e6b8e95b9c5a3a29b8ff5",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Description of error detection/recovery and the cryptography applied to data between critical components",
+    "Evidence that transmission failures are identified and logged, and that authentication data is protected from capture and manipulation",
+    "Test showing affected components cease related operations when communication is lost"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.2",
+   "text_sha256": "1d0b98bb365c4b878d463754223c889a932a8ee8de9d7facbe8a128f664dcbbb",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Database user audit trail covering front end and underlying databases",
+    "Access controls protecting the audit trail from unauthorized access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.3",
+   "text_sha256": "4733a2ad7c6a8109b8a35e615e2e7632d95278e76bbc2a18b51935390a1188b6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "If the Front-End Processor buffers/logs data: secure mechanism preventing loss of critical data",
+    "Test showing data is purged from the FEP, Data Collectors and Gaming Equipment only after it is stored in the databases"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.4",
+   "text_sha256": "2b00ec68490947eb0c0a54c922a63e71ee64f890529f8098fd1c7df3e7632421",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Secure logon (or regulator-approved process) for workstations performing regulated functions; configuration changes only via an authorized secure process",
+    "Session options tied to the user account; inactivity timeout of fifteen minutes (two minutes for mobile) or the regulator's period",
+    "Lockout after three successive failed attempts within thirty minutes (or regulator period), and any automatic release settings",
+    "Note: an off-the-shelf OS on the workstation may satisfy this"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.5",
+   "text_sha256": "d8da52aa29d9f1482659cf47aa4f0c71dd7472d762c4cc54c797b08b60f4117a",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing each connected Gaming Equipment instance gets a unique ID used for logging and tracking",
+    "Test showing the system rejects duplicate IDs"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.6",
+   "text_sha256": "74c8198e38418417303e48088603dd73c7ea24f96ccf46ccb4aff3809cda84b8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing an alert is generated when communication with Gaming Equipment is lost"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.4.7",
+   "text_sha256": "997fbc51ea5511a5ef729c325d2b9c52508616d54b87f522da7a4ab013b6cc24",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that sensitive information protected by the secure protocol is never viewable on any Gaming Equipment display"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.5.1",
+   "text_sha256": "9e992e07ec500fff1c37cd57644a8d7faaa6dbc4c24aac991267252fece37a85",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Backup configuration for all recorded information required by the standard (or documented hand-off to another Gaming System)",
+    "Demonstration of export in an analysis-friendly format (e.g. CSV, XLS, PDF)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.5.2",
+   "text_sha256": "54712eb6ba0246fb3956f639833f3df4373fbfc01141c6eb1cf45a162cd1b113",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Event log samples covering failed logins (with location), program/signature mismatches, critical component outages, voids/overrides/corrections",
+    "Logging of live data file changes, policy/parameter changes, master time server changes, irrecoverable loss of sensitive information and other user interventions",
+    "Backup of the significant event information"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.5.3",
+   "text_sha256": "48d5bd3c2297ddc2f90f07ab76a7a7d01589a53e4c55bc7e937f36f69b05c7c1",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "User account records: ID/username, name and title, permitted functions, created, last access (with location), last password change, disabled date, group membership, status",
+    "Backup of the user account information"
+   ],
+   "condition": "The Gaming System supports user account management"
+  },
+  {
+   "id": "GLI-13:2.6.1",
+   "text_sha256": "de81352fa3fe1d1341419d8a552de21465206cb085c123f20bf6f15708de2096",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Required reports producible on demand and for regulator-required intervals (e.g. DTD, MTD, YTD, LTD)",
+    "Report headers with operator name/identifier, report title, interval and generation date/time",
+    "'No Activity' indication for empty periods and clearly labeled fields"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:2.6.2",
+   "text_sha256": "e068a6e5d3f41b3260633af77f74881c8eb8aee5946710562dc095dc40189827",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Significant event/alteration report showing date/time, component, who performed/authorized, reason, and values before and after"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.1.1",
+   "text_sha256": "4373777cc6e3ce7cd0ddaf64b44466e91ecb738b973bc6e5407f72d5bb29fb98",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope check: advanced bi-directional protocols that transfer credits or funds (EFT, AFT, bonusing, promotional, progressives, RNG features) are not governed here"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.2.1",
+   "text_sha256": "81463b3b11b5cd21b30c4a3a32c10b1c02b9141e5a6b05e56566151fb411fdb2",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test showing every handpay message (attendant paid awards, cancelled credits) is captured and processed",
+    "Access controls governing authorization, alteration or deletion of values before payment",
+    "Where the regulator requires: taxable-winnings advisory, and user intervention to void a slip when winnings are returned to the equipment"
+   ],
+   "condition": "The Monitoring and Control System supports handpay processing"
+  },
+  {
+   "id": "GLI-13:3.2.2",
+   "text_sha256": "41166b0b63f652cfddc20c7e9d9c10c4409f11294830c9a0ad5818b4ef5b2bfc",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample handpay slips showing type, sequence number, date/time (shift if required), equipment ID, payout amount or merchandise",
+    "For attendant paid awards: amount wagered and outcome, tax advisory where required, pre-tax total and tax withheld, amount paid if different",
+    "Signature fields required by the regulator"
+   ],
+   "condition": "The Monitoring and Control System completes some or all handpay slip fields"
+  },
+  {
+   "id": "GLI-13:3.3.1",
+   "text_sha256": "8b2b0a5c33c934bccc960042319d518f6de2b364e509adb3eaf0281b4c44c6bd",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Test showing fills and credits are captured and processed",
+    "Access controls governing authorization, alteration or deletion of values before execution"
+   ],
+   "condition": "The Monitoring and Control System supports fills and credits"
+  },
+  {
+   "id": "GLI-13:3.3.2",
+   "text_sha256": "d13bec0972f3879c409a7216ad062622e8fb30bb12390819f22a7b082a2bacec",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Sample fill/credit slips showing type, sequence number, date/time (shift if required), equipment ID, amounts by denomination and total, meter readings",
+    "Signature fields required by the regulator"
+   ],
+   "condition": "The Monitoring and Control System completes some or all fill/credit slip fields"
+  },
+  {
+   "id": "GLI-13:3.4.1",
+   "text_sha256": "20c52906718e45b801a17355a2a48208334901427f522a86246acad56d28f55b",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "For each equipment type: whether equipment-management requirements are met directly or via an Interface Element compliant with the Interface Element chapter"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.4.2",
+   "text_sha256": "9d323c8a153e0209678bbd298a3c37166976c5bec0ce160d2485d8bda866d7da",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "GEAR database record per equipment: interface/asset ID, equipment ID, availability date, site (multi-venue), location, type, equipment and game configuration, theoretical RTP",
+    "GEAR also holds significant events, meters, installed critical control programs, status and decommission date",
+    "Controls ensuring accuracy of any parameters retrieved directly from the equipment"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.4.3",
+   "text_sha256": "23497a107f0b9fa45ab74f454428141d3b3167abe4d450a49104aae5a080f0a8",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Test showing significant events (date/time, equipment ID, event code, local-language text) are communicated and stored per the protocol, as defined in GLI-11",
+    "Test showing meters are communicated in local monetary units with clear labels, read directly or via delta function"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.4.4",
+   "text_sha256": "f3169a2374d402c23c11ee5ab98ac6c3259f59513068d2ee8b26c1f715237811",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "MEAL entries showing equipment ID, who entered, date/time, duration, reason and activity (areas accessed, changes)",
+    "Note: normal drop (stacker/drop box removal) needs no MEAL entry"
+   ],
+   "condition": "The system supports automatic recording of entry to Gaming Equipment (MEAL)"
+  },
+  {
+   "id": "GLI-13:3.5.1",
+   "text_sha256": "44e857dc79c835c82c62e9e2b77ce095740316f8a79d44b7f636f14d3ad44ccf",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Ability to produce the listed Monitoring and Control System reports (or documented hand-off to another Gaming System)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.5.2",
+   "text_sha256": "ec0cd33590f7705aa339abc3e494f11c26c739d2914bae12c76aeb8c5a1548be",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Metered vs. actual handpay and drop comparison reports per type/medium and aggregate, with currency and percentage variances",
+    "Theoretical vs. actual RTP comparison per game theme/paytable with percentage variance"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:3.5.3",
+   "text_sha256": "b60cdbafb1584267c3409007ad77d01e9f5f090aa69d5bf28bc0a83e197a948c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Game performance report per equipment: ID, availability date, game theme/type, theoretical and actual RTP, games played, amounts wagered and won, status"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.1.1",
+   "text_sha256": "a440e6732ff18692529a51525c9a46ccf0ea2e7a8fe8a0908602a7c6dfab7d08",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [
+    "Scope note: chapter mainly addresses bi-directional (TITO) Validation Systems; parts may not apply to single-directional systems"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.2.1",
+   "text_sha256": "636013070c2efc7969eb07adc32fd0ecd8aeb9fc66f4af8da95dbff24793fa0b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol test results showing wagering instrument transactions are processed correctly"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.2.2",
+   "text_sha256": "212e776a7723b663b6ad896215e357bf9a2c47930ce3fe30803a57bc1a691271",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Sample wagering instruments showing issue date/time, value, validation number (on leading edge if printed), barcode, issuing equipment ID, instrument type",
+    "Duplicate indication if duplicates can be printed; venue and expiry may be on ticket stock",
+    "Instruments redeemable without an attendant also print the alpha value and sequence number",
+    "Guidance (strongly recommended): 'no cash value' wording on non-cashable coupons/receipts"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.2.3",
+   "text_sha256": "5f827c4a706e834d2857dd224d37e2e2fc0f2177329f4ec2ac27e3a73f436f3c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Database record per instrument: validation number, issue date/time, value, issuing equipment, site (multi-venue), type, expiry",
+    "Redemption, void and expiration details (blank until known) and current status"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.3.1",
+   "text_sha256": "e6a0d65a99965144e8f011b0038c56c149e5008727122ef84aeb179d640f40c3",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Evidence equipment issues instruments only when linked to a Validation System, or via an approved alternative that detects duplicates",
+    "Supported alternate payment method when communication is lost"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.3.2",
+   "text_sha256": "a48fb2b2c1c0f6a2017a523f5c76261b83384cde20037ecec393af2d8af74de0",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing a payout above the configured credit/transaction limit results in a handpay lockup or tilt"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.3.3",
+   "text_sha256": "86ef36c95f5b4c6b4c811c0d2c5623c613f091882a2f9ff650721349371dc1d3",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Protocol trace showing issue date/time, value, validation number, equipment ID, site and expiry exchanged when issuing"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.3.4",
+   "text_sha256": "f9f2965e09f25a3e2ce882f92cc58988be83f523003623a2972a4d10c7f627e4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Description of where validation numbers are generated; if by the equipment, seed sent on enrolment (and optionally after each issuance)",
+    "Algorithm/seed method documentation showing repeated validation numbers are unlikely"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.3.5",
+   "text_sha256": "1e5765f089e7cd67e2888fbc21a72e60634ac7c0511150bde79fc28061460394",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Non-seeded method: test showing issuance stops when the link goes down",
+    "Seeded method: test showing at most two instruments issued after loss of communication and their data sent immediately on reconnection"
+   ],
+   "condition": "The Validation System and Gaming Equipment do not support offline wagering instrument issuance"
+  },
+  {
+   "id": "GLI-13:4.3.6",
+   "text_sha256": "62d02c9fdeccceed55c81d458d70c3b6b2a6199c644eece0b014c275749efa4b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Tests: offline issuance limited to local storage; no new validation numbers/seeds until offline data is uploaded; new set requested if compromised; numbers/seeds never displayed",
+    "Expiry and discard of unused validation numbers/seeds; seed randomness and pool of at least 10 to the power of 14 values",
+    "Offline authentication identifier printed on the line after the validation number, derived by a hash or crypto method of at least 128 bits from equipment ID, validation number, value and seed",
+    "Without a suitable identifier: test showing at most one instrument issued after communication loss"
+   ],
+   "condition": "Offline wagering instrument issuance is supported"
+  },
+  {
+   "id": "GLI-13:4.4.1",
+   "text_sha256": "13174537b4d79c09585d823d0d3bc1875e499e66659c8bbf7fe5ffd628e5aa2c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing the database records validation number, value, date/time of change and current status at each redemption phase"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.4.2",
+   "text_sha256": "0f05698dbe1431659e912f74564dccf17e863a61896443d86462ce117caa9e8f",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing the player is clearly notified of the partial redemption and a wagering instrument is issued for the remaining credits"
+   ],
+   "condition": "Redemption would exceed a configured Gaming Equipment or system limit"
+  },
+  {
+   "id": "GLI-13:4.4.3",
+   "text_sha256": "becba282414095ace1dc0860fda2593805cb8e00ae7b73c5c21949aae7edc0c7",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing no credits are placed on the equipment before the system confirms the instrument is valid"
+   ],
+   "condition": "Wagering instruments are redeemed at Gaming Equipment enrolled with a Validation System"
+  },
+  {
+   "id": "GLI-13:4.4.4",
+   "text_sha256": "dde2d1dc7591ed999b98f76f3d0e366c7aea9b33015c90289303fb28ddb38f98",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "functional_test",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Cashier Station enrolment for validation, and the system application that identifies and redeems offline instruments"
+   ],
+   "condition": "Offline wagering instruments are redeemed at a Cashier Station"
+  },
+  {
+   "id": "GLI-13:4.5.1",
+   "text_sha256": "fc4985dd5102f3db7d9e9d8f99c97c3d25e211bb63693d8460a69f03dd490426",
+   "applicability": "requirement",
+   "domain": "process",
+   "verification": [
+    "process_audit",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Cashier procedure: scan barcode or key in validation number and verify with the Validation System before paying"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.5.2",
+   "text_sha256": "1be9bb73eda7181366577159b1d93b56c3f0c7c4ad5b4acffa6cba5801dabb70",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Tests showing Cashier Station notifications for not found/expired, already paid/voided, and value mismatch (or display for confirmation)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.5.3",
+   "text_sha256": "c6eb001469901ae646a0c62bdaf6c191809e13d59ee9780124bb23474c8e655b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Sample receipt showing issuing equipment ID, validation number, redemption date/time, value and cashier station/user ID"
+   ],
+   "condition": "The Cashier Station prints a redemption receipt"
+  },
+  {
+   "id": "GLI-13:4.6.1",
+   "text_sha256": "36f298c0b770150689ce9cc99fe9f514a3f55629917e58fa9633889b518bb92b",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "configuration_review"
+   ],
+   "evidence_needed": [
+    "Demonstration that wagering instrument meters and logs are displayed on demand only via an authorized access method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.6.2",
+   "text_sha256": "5abbd852ea5049689b064937b07a8d8bb01222b90e787b5baddb10cafc0204d2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test",
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Meters of ten digits (eight integer, two sub-currency) that roll over to zero, clearly labeled",
+    "Voucher In/Out, Coupon Promotion In/Out and other meters needed to reconcile all instrument transactions",
+    "Test showing other mandatory meters are not directly impacted by instrument transactions"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.6.3",
+   "text_sha256": "9543db33da82a58941b41210ed7708f851dd39dc73e75c5725fc7051aa0800d6",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Transaction log display for the previous thirty-five meter-incrementing transactions",
+    "Fields: transaction type, instrument type, value, time (twenty-four hour, hours and minutes), date, validation number (only last four digits for unredeemed instruments)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.7.1",
+   "text_sha256": "5526577b8b879cc2faa5213f404b88986d6a08c471fb1c89bdc20dbea8518972",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Ability to produce the listed Validation System reports (or documented hand-off to another Gaming System)"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.7.2",
+   "text_sha256": "e0e8f14e847576a16156f7daff0aff60821a59f1b5536ffc83ebdca966ba9c0f",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Meter reconciliation report per equipment: Voucher In/Out and Coupon Promotion In/Out meters vs. system-recorded redemptions/issuances, plus any other reconciliation data"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.7.3",
+   "text_sha256": "cd405c4912d70bae01eb09f76809b0821d30989a4542fd5f45d0f6709c2e1a19",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Issuance, redemption, liability, expiration and void reports with the per-instrument fields listed"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:4.7.4",
+   "text_sha256": "bc20f22921e7f5ffbbb45162a85bacee59496781e125741eda1716cfdcebacb4",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "report_review"
+   ],
+   "evidence_needed": [
+    "Cashier session report: station ID, cashier, session start, balances, and per-transaction ID, type, instrument type, value and date/time"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.1.1",
+   "text_sha256": "243ee5f0617bf9e07557b04d967ebad9cbe4281da0f48f0693ad8540025853f2",
+   "applicability": "informative",
+   "domain": "n/a",
+   "verification": [],
+   "evidence_needed": [],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.2.1",
+   "text_sha256": "d3e4d6b24dfb1582c8c1ce292e17ecaf39f73d7b808cb6d23fa5744bfcf86063",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Inventory of Interface Element hardware classified as proprietary, MOTS (with modifications listed) or unaltered COTS"
+   ],
+   "condition": "Interface Element hardware is proprietary (unaltered COTS excluded; for MOTS only the modifications)"
+  },
+  {
+   "id": "GLI-13:5.2.2",
+   "text_sha256": "4494b5daaead56d3294b2a66cab2e18e2f62dadab4c747becef41c87248c01ef",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Design evidence that the hardware poses no physical hazard to players",
+    "ESD test results (8kV air / 4kV contact) showing recovery without loss of local control information or critical data"
+   ],
+   "condition": "Interface Element hardware has local critical NV memory and/or software able to influence regulated Gaming Equipment operations"
+  },
+  {
+   "id": "GLI-13:5.2.3",
+   "text_sha256": "fdec9773bee7039d9d0a5a816bac374fc58fe032237e6f7cbad1f2a18ce18300",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Each PCB marked with an alphanumeric ID and revision; revision changed for track cuts, patch wires or other alterations"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.2.4",
+   "text_sha256": "3df99aa2c0dcf7d9b75d97944f56336e6a5fa130239b05314ffc7f4f03c4bcde",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Full documentation of all switches and jumpers for the test lab"
+   ],
+   "condition": "Interface Element hardware contains switches and/or jumpers"
+  },
+  {
+   "id": "GLI-13:5.2.5",
+   "text_sha256": "78901f3a1a41a87104226c12a73a53d662a61337daaf2928afebaaa051d817cc",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Wired communication ports clearly labeled"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.2.6",
+   "text_sha256": "372452c42a8ebb48f816f9685d66a6a61e4e6301fbf69a05a141b60624846a0d",
+   "applicability": "conditional",
+   "domain": "hardware",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Touch accuracy test and calibration method (or automatic self-calibration)"
+   ],
+   "condition": "Interface Element hardware uses touch screen displays"
+  },
+  {
+   "id": "GLI-13:5.2.7",
+   "text_sha256": "f6f74433e0aa3115031fa8c366b4df168f426a8bcfdde28727968724b90252b4",
+   "applicability": "requirement",
+   "domain": "hardware",
+   "verification": [
+    "hardware_inspection"
+   ],
+   "evidence_needed": [
+    "Installation in a secure area of the equipment or another secure location with authorized-only access"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.3.1",
+   "text_sha256": "9ccf05ea555832516de517dac489fb1d2cda667b38f4aafa26cbbc6dd3719468",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Software name/version identification visible in the Interface Element software"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.3.2",
+   "text_sha256": "12d3dd359d4055603665f8eb09efb258ce51d365f73c2ab8cddea639c74f335c",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Authentication of critical software components at each load, and on demand where supported/required",
+    "Test showing the software ceases operation, displays an error where possible, and reports the failure to the system where supported"
+   ],
+   "condition": "Software is installed locally on the Interface Element"
+  },
+  {
+   "id": "GLI-13:5.3.3",
+   "text_sha256": "a43758ea3eb02ac775ee8858b36226d51ce11d21a1879c86fad29dd6b57809f6",
+   "applicability": "requirement",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Independent integrity check method (third-party application, third-party device, or removable media verified externally) for software affecting regulated operations",
+    "Method made available to the test lab for evaluation before certification"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.3.4",
+   "text_sha256": "e237080869a0cb00dbfede4b35614a4580eba89937a3cf9f67f2b36b2b6c6ad2",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "configuration_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Demonstration that setup/configuration menus require an authorized access method"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.3.5",
+   "text_sha256": "634815946dac804b088453f26d7d9fb327590d7395bbb3417760450db7a7d7a4",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Update requires authorized access; no loading of code not currently running without user intervention",
+    "Non-alterable audit log of update date/time, version(s) downloaded and initiating user",
+    "Secure, audited control of other program parameter updates"
+   ],
+   "condition": "The Gaming System supports updating Interface Element software"
+  },
+  {
+   "id": "GLI-13:5.4.1",
+   "text_sha256": "34def0902d181d97c5dfe1ea4191dd80fed7615504dd7754cdce5ee6be6aa626",
+   "applicability": "conditional",
+   "domain": "mixed",
+   "verification": [
+    "documentation_review"
+   ],
+   "evidence_needed": [
+    "Statement of whether the Interface Element relies on locally stored critical NV memory and what storage technology is used"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.4.2",
+   "text_sha256": "bb55316dbed8145ad09c354b65513d50981f5ef4044798e6e00e301f66ba3d31",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Backup/archive capability and a test of recovering critical NV memory after a failure"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.4.3",
+   "text_sha256": "df9c49f00d1aa3db07e27a5f58a18cccca177daad048f9908591808c9076e165",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence that no error or unauthorized user can cause loss of critical NV memory"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.4.4",
+   "text_sha256": "64a89a5ccd225a6f308d8065b24b723c62e2e5c462c5ce5e866dcf24dd94cea0",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review"
+   ],
+   "evidence_needed": [
+    "Description of the error-identification method (signatures, checksums, redundant copies, database checks, etc.)"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.4.5",
+   "text_sha256": "a616e6f5045a37be50a951104e5b5bf542a0add8852a81fbc41341b0fd00970b",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Evidence of comprehensive critical NV memory checks at each power up and program resumption"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.4.6",
+   "text_sha256": "4ef1249ab3676805d1efc663d9aeb5bd71d8fa9bd0613260b5d76a5fd5dd8e98",
+   "applicability": "conditional",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test of unrecoverable corruption: error raised, software ceases operation with error message, external communication stops"
+   ],
+   "condition": "Interface Element relies on locally stored critical NV memory (scope of this section)"
+  },
+  {
+   "id": "GLI-13:5.5.1",
+   "text_sha256": "953ba7865902f0663b2c3fcd1bfa722b675cc872847bf5ea6b8c923263bc38b1",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "code_review",
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Protocol documentation showing a secure mechanism where erroneous data cannot affect integrity and no external connection directly accesses equipment internals",
+    "Design evidence the Interface Element uses defined commands, segregated data areas, or isolation from equipment internals"
+   ],
+   "condition": null
+  },
+  {
+   "id": "GLI-13:5.5.2",
+   "text_sha256": "baad9cf3ca13f5268a3a6876d9bc028105ae05251b0d96ce4ab088dd59aca28c",
+   "applicability": "requirement",
+   "domain": "code",
+   "verification": [
+    "functional_test"
+   ],
+   "evidence_needed": [
+    "Test showing significant events, meters and issuance data are buffered during communication loss and relayed accurately on reconnection",
+    "Buffered data viewable on demand via authorized access; corruption check of storage; equipment disables before data is overwritten",
+    "Evidence data cannot be removed until transfer is acknowledged by the system"
+   ],
+   "condition": null
+  }
+ ]
+}
